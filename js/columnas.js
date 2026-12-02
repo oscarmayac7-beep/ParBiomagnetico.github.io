@@ -41,31 +41,39 @@
   function compacto(tr) {
     var ms = (window.RASTREO && window.RASTREO.motivo) ? window.RASTREO.motivo(tr) : [];
     var q = ((document.getElementById('q') || {}).value || '').trim();
-    var partes = [];
+    var nombre = '', terminos = [], campos = [], orden = '', grupo = '', agrupa = '';
+
     ms.forEach(function (m) {
       var mm;
       if ((mm = m.match(/^Búsqueda guardada: «(.+?)»/))) {
-        partes.push('búsqueda: «' + mm[1] + '»');
+        nombre = mm[1];
       } else if ((mm = m.match(/^«(.+?)» coincide en: (.+)\.$/))) {
-        partes.push('coincide en: ' + mm[2] + '. · «' + mm[1] + '»');
-      } else if ((mm = m.match(/^Coincide con el texto buscado «(.+?)»\.$/))) {
-        partes.push('coincide: «' + mm[1] + '»');
-      } else if ((mm = m.match(/^Sin búsqueda activa: se muestra por el orden actual \(«(.+?)»\)\.$/))) {
-        partes.push('orden: ' + mm[1]);
+        terminos.push(mm[1]);
+        mm[2].split(',').forEach(function (c) {
+          c = c.trim();
+          if (c && campos.indexOf(c) === -1) campos.push(c);
+        });
+      } else if ((mm = m.match(/^Sin búsqueda activa:.*«(.+?)»/))) {
+        orden = mm[1];
       } else if ((mm = m.match(/^Pertenece al grupo «(.+?)»\.$/))) {
-        partes.push('grupo: ' + mm[1]);
+        grupo = mm[1];
       } else if ((mm = m.match(/^Agrupa (.+?) pares con el mismo Par 1 \(«(.+?)»\)/))) {
-        partes.push('agrupa: ' + mm[1] + ' · «' + mm[2] + '»');
-      } else {
-        partes.push(m);
+        agrupa = mm[1] + ' · «' + mm[2] + '»';
       }
     });
+
     if (q) {
-      var solo = partes.filter(function (x) {
-        return x.indexOf('coincide') === 0 || x.indexOf('búsqueda') === 0;
-      });
-      if (solo.length) return solo.join(' · ');
+      var etiqueta = nombre || q;
+      var donde = campos.length ? campos.join(', ').toLowerCase() : 'ficha';
+      var lista = terminos.slice(0, 6).map(function (t) { return '«' + t + '»'; }).join(', ');
+      if (terminos.length > 6) lista += ', etc.';
+      return 'búsqueda: «' + etiqueta + '», coincide en ' + donde + ': [' + lista + ']';
     }
+
+    var partes = [];
+    if (orden) partes.push('orden: ' + orden);
+    if (grupo) partes.push('grupo: ' + grupo);
+    if (agrupa) partes.push('agrupa: ' + agrupa);
     return partes.join(' · ');
   }
 
