@@ -993,3 +993,22 @@ footer { font-size: .72rem; }
 	table th.th-sistema, table th.th-vertebra, table th.th-fuente,
 	table th.th-falta, table th.th-fact, table th.th-img, table th.th-pque { width: auto !important; }
 }
+
+/* Zoom de las listas */
+.zoom-ctrl { display: inline-flex; align-items: center; gap: .15rem; margin-left: .4rem;
+             background: var(--parbiomag-panel); border: 1px solid var(--parbiomag-linea);
+             border-radius: 8px; padding: .12rem; }
+.zoom-btn, .zoom-nivel { border: 0; background: transparent; color: var(--parbiomag-texto);
+                         cursor: pointer; border-radius: 6px; font: inherit; }
+.zoom-btn { width: 1.6rem; height: 1.6rem; font-size: 1rem; line-height: 1; font-weight: 700; }
+.zoom-nivel { min-width: 3rem; font-size: .72rem; font-weight: 700; padding: 0 .35rem; }
+.zoom-btn:hover, .zoom-nivel:hover { background: var(--parbiomag-panel-2); }
+.zoom-btn:active, .zoom-nivel:active { transform: translateY(1px); }
+@media (max-width: 820px) {
+  .zoom-ctrl { margin-left: 0; }
+  .zoom-btn { width: 1.9rem; height: 1.9rem; }
+  .zoom-nivel { min-width: 3.2rem; font-size: .78rem; }
+}
+
+/* Al ampliar (zoom > 100 %) la tabla se puede desplazar */
+.table-wrap.zoom-scroll { overflow-x: auto !important; -webkit-overflow-scrolling: touch; }
