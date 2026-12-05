@@ -23,13 +23,33 @@
 	<script src="CSS/cambiarCSS5.js" type="text/javascript">
 </script>
 
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"></head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><style>/* RESPONSIVO-FICHA */
+@media (max-width: 900px) {
+  .anchura { min-width: 0 !important; max-width: 100% !important; overflow: visible !important; }
+  .cuerpo { padding: 0 8px 40px !important; }
+  .principal { float: none !important; width: auto !important; max-width: 100% !important;
+               margin: 0 !important; padding: 0 4px !important; }
+  .lateral { display: block !important; position: static !important; float: none !important;
+             width: auto !important; min-width: 0 !important; max-width: 100% !important;
+             right: auto !important; top: auto !important; margin: 12px 0 20px !important; }
+  .recuadro1 { display: block !important; max-width: 100% !important; }
+  .graficos { float: none !important; min-width: 0 !important; max-width: 100% !important;
+              max-height: none !important; text-align: center !important; }
+  .graficos img, .recuadro1 img, .general img { max-width: 100% !important; height: auto !important; }
+  iframe { max-width: 100% !important; }
+  .titulo1 { font-size: 1.25rem !important; }
+}
+@media (max-width: 820px) {
+  .dispo { grid-template-columns: 1fr !important; }
+  .lateral-fuente { position: static !important; }
+  .cab h1 { font-size: 1.25rem !important; }
+  main { padding: 0 .7rem !important; }
+}
+</style>
+</head>
 <body onLoad="nuevoCss()">
 
-
-
 <div class="anchura" id="anchura">
-
 
 <a name="inicio"></a><div class="vacio"></div>
 <div class="cuerpo">
@@ -54,18 +74,8 @@
   <p class="texto"> Principalmente en Europa ha aparecido una nueva cepa de la bacteria E-coli que es resistente a diversos medicamentos, a&uacute;n los m&aacute;s potentes como la colistina.  Algunos investigadores sospechan que esta bacteria ha sido creada en alg&uacute;n laboratorio ya que no se explica que en forma natural pueda haber alcanzado tal resistencia. La bacteria es mas peligrosa, sobre todo cuando se presenta junto con la <a href="enterobacter_pn.html">enterobacter pneumoniae</a>, en cuyo caso puede resultar mortal. Rastrear escrupulosamente todos los pares, de un paciente a otro se presentan cuadros muy distintos.</p>
   <p class="cabeza1">S&iacute;ntomas:</p>
   <p class="texto"> Se pueden presentar alteraciones g&aacute;stricas, principalmente diarrea, se puede confundir con Salmonella. Tambi&eacute;n puede infectar v&iacute;as urinarias o deprimir al sistema inmune.</p>
-  <p class="margen plecamedia"><input class="show-hidde" name="mostrar" type="image" value="mostrar" src="../iconos/show.png" onClick="mostrar();"></p>
+  
 
-
-<div id="uno" class="ocult"> 
- <p class="texto">En noviembre de 2015  cient&iacute;ficos brit&aacute;nicos y chinos detectaron en carne de cerdo por primera vez una enterobacteria resistente a varios tipos de antibi&oacute;ticos. M&aacute;s tarde, en     2016 fue identificada en Estados Unidos una nueva cepa de E-Coli resistente a 8 antibi&oacute;ticos distintos, entre ellos, el m&aacute;s potente conocido: la colistina, que se administra como &uacute;ltimo recurso en cuadros infecciosos agudos; es decir que estamos ante una bacteria virtualmente imposible de detener. Dado que las bacterias tienen la capacidad de propagar su c&oacute;digo gen&eacute;tico a otras cepas y especies, esto ha puesto a los m&eacute;dicos y cient&iacute;ficos en alerta m&aacute;xima ya que podr&iacute;a ser el final de la era de los antibi&oacute;ticos. El ser humano quedar&iacute;a indefenso ante diversos tipos de pat&oacute;genos - Claro, sin considerar al par biomagn&eacute;tico -.</p>
- <p class="texto">Algunos expertos sugieren que la &uacute;nica forma en que una bacteria puede adquirir tal resistencia es a trav&eacute;s de una exposici&oacute;n a los antibi&oacute;ticos en forma deliberada y controlada dentro de alg&uacute;n laboratorio. Pero &iquest;cu&aacute;l ser&iacute;a el objetivo de crear tal resistencia? Algunos piensan que es una forma de crear terror entre la poblaci&oacute;n para evitar el consumo de productos cultivados por los peque&ntilde;os agricultores o ganaderos y de esta forma tener un mayor control en la producci&oacute;n y distribuci&oacute;n de alimentos, favoreciendo a los grandes monopolios. Eso podr&iacute;a explicar porque la bacteria se ha exparcido en Europa, precisamente donde hay m&aacute;s grupos que est&aacute;n en contra de los organismos transg&eacute;nicos y los agrot&oacute;xicos.   </p>
- <p class="texto">Otra versi&oacute;n sugiere que la ingenier&iacute;a gen&eacute;tica, al tratar de crear verduras transg&eacute;nicas ha tomado genes de insectos y el resultado accidental ha sido la creaci&oacute;n de esta bacteria super resistente. </p>
- <p class="margen plecamedia"><input class="show-hidde" name="ocultar" type="image" value="ocultar" src="../iconos/hidde.png" onClick="ocultar();"></p>
-               
- </div>
-
-<!--Termina sección oculta -->
 <p class="cabeza1">Transmisión</p>
           <p class="texto">Se transmite principalmente por alimentos contaminados.  Extremar medidas de higiene en la preparaci&oacute;n de alimentos. Ver E-Coli.</p> 
  </div>

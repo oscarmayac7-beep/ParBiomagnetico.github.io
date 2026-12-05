@@ -24,13 +24,33 @@
 </script>
 
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>/* RESPONSIVO-FICHA */
+@media (max-width: 900px) {
+  .anchura { min-width: 0 !important; max-width: 100% !important; overflow: visible !important; }
+  .cuerpo { padding: 0 8px 40px !important; }
+  .principal { float: none !important; width: auto !important; max-width: 100% !important;
+               margin: 0 !important; padding: 0 4px !important; }
+  .lateral { display: block !important; position: static !important; float: none !important;
+             width: auto !important; min-width: 0 !important; max-width: 100% !important;
+             right: auto !important; top: auto !important; margin: 12px 0 20px !important; }
+  .recuadro1 { display: block !important; max-width: 100% !important; }
+  .graficos { float: none !important; min-width: 0 !important; max-width: 100% !important;
+              max-height: none !important; text-align: center !important; }
+  .graficos img, .recuadro1 img, .general img { max-width: 100% !important; height: auto !important; }
+  iframe { max-width: 100% !important; }
+  .titulo1 { font-size: 1.25rem !important; }
+}
+@media (max-width: 820px) {
+  .dispo { grid-template-columns: 1fr !important; }
+  .lateral-fuente { position: static !important; }
+  .cab h1 { font-size: 1.25rem !important; }
+  main { padding: 0 .7rem !important; }
+}
+</style>
 </head>
 <body onLoad="nuevoCss()">
 
-
-
 <div class="anchura" id="anchura">
-
 
 <a name="inicio"></a><div class="vacio"></div>
 <div class="cuerpo">
@@ -39,7 +59,8 @@
 
 <div class="principal">
 
-      <div class="tit-tipo"><span class="titulo2">Tipo:</span> <span class="titulo2bold">Virus</span></div><div><input type="button" value ="Related topics" class="mastemas" onclick="toggle_visibility('mastemas');"> </div>             
+      <div class="tit-tipo"><span class="titulo2">Tipo:</span> <span class="titulo2bold">Virus</span></div>
+<div><input type="button" value ="Related topics" class="mastemas" onclick="toggle_visibility('mastemas');"> </div>             
  <div class="recuadro1">       
    <div class="pares posicion">
      <p class="cabeza1">Pares</p>
@@ -59,7 +80,7 @@ Muy común, síntomas traqueales y bronquiales, se trasmite por lácteos (yogurt
   <p class="texto">Checar pares para hongos.</p>
   <br>
   <p class="cabeza1">Transmisión</p>
-  <p class="texto">Por vía aerea.<!--Comienza sección oculta -->
+  <p class="texto">Por vía aerea.
   </p>
   </div>
 </div>
@@ -72,13 +93,52 @@ Muy común, síntomas traqueales y bronquiales, se trasmite por lácteos (yogurt
   </li>
 </ul>
 <p><input type="button" value ="ocultar" class="cerrar" onclick="toggle_visibility('mastemas');"></p>
-</div>
+<style>/* FICHA-FUENTE */
+.ficha-fuente{margin:14px 0 0;border:1px solid #cfe0fb;border-radius:10px;background:#f7fbff;
+  padding:.6rem .7rem;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.ficha-fuente .ff-tit{margin:0;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:#6b7f95}
+.ficha-fuente .ff-nombre{margin:.1rem 0 0;font-weight:800;color:#1b5fd6;font-size:.82rem;line-height:1.2}
+.ficha-fuente .ff-sub{margin:.05rem 0 .5rem;font-size:.68rem;color:#7b8ea3}
+.ficha-fuente .ff-par{border-top:1px dashed #cfe0fb;padding-top:.4rem;margin-top:.4rem}
+.ficha-fuente .ff-par-tit{margin:.1rem 0 .25rem;font-weight:700;color:#12447e;font-size:.74rem;line-height:1.25}
+.ficha-fuente .ff-par p{margin:.1rem 0;font-size:.7rem;line-height:1.35;color:#33465c}
+.ficha-fuente .ff-par b{color:#1b5fd6}
+</style>
+<div class="ficha-fuente">
+  <p class="ff-tit">Fuente</p>
+  <p class="ff-nombre">Lib-Pares-biomagnetismo</p>
+  <p class="ff-sub">Biblioteca de pares</p>
+  <div class="ff-par">
+    <p class="ff-par-tit">Par: carina – carina</p>
+    <p><b>Localización 1:</b> Entre el pezón y el esternón. Donde se abren los bronquios. (bilateral)</p>
+    <p><b>Localización 2:</b> Entre el pezón y el esternón</p>
+    <p><b>Sintomatología:</b> Aftosa, fiebre. Aftas en la boca. Síntomas traqueales y braquiales (cierra la tráquea y asma). Inflamación cardias. Hongos vaginales.</p>
+  </div>
+  <div class="ff-par">
+    <p class="ff-par-tit">Par: dorsal 4 – dorsal 4</p>
+    <p><b>Sintomatología:</b> Aftosa, fiebre</p>
+  </div>
+</div></div>
 </div>
 <div>
 
 <br />
 	 <div class="pie"><a href="../index-2.html" target="_top">Inicio</a> | <a href="../celmenu.html" target="_self">MENU</a> | <a href="#inicio" target="_self">TOP</a> </div>
 </div>
+<style>
+.ficha-fuente{margin:26px 0 34px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.ficha-fuente .ff-cab{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;
+  background:#eaf2ff;border:1px solid #cfe0fb;border-radius:10px 10px 0 0;padding:.5rem .8rem}
+.ficha-fuente .ff-cab b{color:#1b5fd6;font-size:.85rem}
+.ficha-fuente .ff-marca{margin-left:auto;background:#1b5fd6;color:#fff;border-radius:999px;
+  padding:.1rem .6rem;font-size:.72rem;font-weight:700}
+.ficha-fuente .ff-cuerpo{border:1px solid #dbe6f6;border-top:0;border-radius:0 0 10px 10px;
+  padding:.7rem .9rem;background:#fff}
+.ficha-fuente .ff-par{border-left:3px solid #1b5fd6;padding:.15rem 0 .15rem .6rem;margin:.45rem 0}
+.ficha-fuente .ff-par p{margin:.12rem 0;font-size:.86rem;line-height:1.45;color:#243b53}
+.ficha-fuente .ff-par .ff-par-tit{font-weight:700;color:#1b5fd6;font-size:.9rem}
+</style>
+
 </body>
 
 <!-- Mirrored from www.guia-biomagnetismo.net/padecimientos/aftosa.htm by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 29 Apr 2021 04:42:43 GMT -->

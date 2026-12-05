@@ -23,13 +23,33 @@
 	<script src="CSS/cambiarCSS5.js" type="text/javascript">
 </script>
 
+<style>/* RESPONSIVO-FICHA */
+@media (max-width: 900px) {
+  .anchura { min-width: 0 !important; max-width: 100% !important; overflow: visible !important; }
+  .cuerpo { padding: 0 8px 40px !important; }
+  .principal { float: none !important; width: auto !important; max-width: 100% !important;
+               margin: 0 !important; padding: 0 4px !important; }
+  .lateral { display: block !important; position: static !important; float: none !important;
+             width: auto !important; min-width: 0 !important; max-width: 100% !important;
+             right: auto !important; top: auto !important; margin: 12px 0 20px !important; }
+  .recuadro1 { display: block !important; max-width: 100% !important; }
+  .graficos { float: none !important; min-width: 0 !important; max-width: 100% !important;
+              max-height: none !important; text-align: center !important; }
+  .graficos img, .recuadro1 img, .general img { max-width: 100% !important; height: auto !important; }
+  iframe { max-width: 100% !important; }
+  .titulo1 { font-size: 1.25rem !important; }
+}
+@media (max-width: 820px) {
+  .dispo { grid-template-columns: 1fr !important; }
+  .lateral-fuente { position: static !important; }
+  .cab h1 { font-size: 1.25rem !important; }
+  main { padding: 0 .7rem !important; }
+}
+</style>
 </head>
 <body onLoad="nuevoCss()">
 
-
-
 <div class="anchura" id="anchura">
-
 
 <a name="inicio"></a><div class="vacio"></div>
 <div class="cuerpo">
@@ -56,18 +76,9 @@
 	  <p class="cabeza1">Artritis reumatoide:</p>
           <p class="texto">La artritis reumatoide es una enfermedad inflamatoria sistémica autoinmune, crónico-degenerativa, caracterizada por provocar una sinovitis (inflamación, desgaste y destrucción) persistente de las articulaciones, típicamente en manos, pies, muñecas, tobillos, rodillas, que se da en forma simétrica. Se presenta con más frecuencia en personas de la tercera edad, o de edad media. Los síntomas e inflamación avanzan lentamente; con el tiempo, generando distintos grados de deformidad e incapacidad funcional.</p>
 
-<!--Comienza sección oculta --></p>
-  <p class="margen plecamedia"><input class="show-hidde" name="mostrar" type="image" value="mostrar" src="../iconos/show.png" onClick="mostrar();"></p>
+</p>
+  
 
-
-<div id="uno" class="oculto"> 
- 
-          
-          <p class="margen plecamedia"><input class="show-hidde" name="ocultar" type="image" value="ocultar" src="../iconos/hidde.png" onClick="ocultar();"></p>
-               
- </div>
-
-<!--Termina sección oculta -->
  </div>
 </div>
 <div>

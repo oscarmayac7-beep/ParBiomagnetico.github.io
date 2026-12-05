@@ -28,13 +28,33 @@
 .Estilo11 {font-family: Arial, Helvetica, sans-serif}
 -->
 </style>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"></head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><style>/* RESPONSIVO-FICHA */
+@media (max-width: 900px) {
+  .anchura { min-width: 0 !important; max-width: 100% !important; overflow: visible !important; }
+  .cuerpo { padding: 0 8px 40px !important; }
+  .principal { float: none !important; width: auto !important; max-width: 100% !important;
+               margin: 0 !important; padding: 0 4px !important; }
+  .lateral { display: block !important; position: static !important; float: none !important;
+             width: auto !important; min-width: 0 !important; max-width: 100% !important;
+             right: auto !important; top: auto !important; margin: 12px 0 20px !important; }
+  .recuadro1 { display: block !important; max-width: 100% !important; }
+  .graficos { float: none !important; min-width: 0 !important; max-width: 100% !important;
+              max-height: none !important; text-align: center !important; }
+  .graficos img, .recuadro1 img, .general img { max-width: 100% !important; height: auto !important; }
+  iframe { max-width: 100% !important; }
+  .titulo1 { font-size: 1.25rem !important; }
+}
+@media (max-width: 820px) {
+  .dispo { grid-template-columns: 1fr !important; }
+  .lateral-fuente { position: static !important; }
+  .cab h1 { font-size: 1.25rem !important; }
+  main { padding: 0 .7rem !important; }
+}
+</style>
+</head>
 <body onLoad="nuevoCss()">
 
-
-
 <div class="anchura" id="anchura">
-
 
 <a name="inicio"></a><div class="vacio"></div>
 <div class="cuerpo">
@@ -58,17 +78,10 @@
  <div class="general">
       <p class="cabeza1">Generalidades:</p>
   <p class="texto"> <span class="Estilo11">S&iacute;ntomas gastrointestinales, fiebre, n&aacute;useas, dolor abdominal, distensi&oacute;n, dispepsia</span>
-    <!--Comienza sección oculta -->
+    
 </p>
-  <p class="margen plecamedia"><input class="show-hidde" name="mostrar" type="image" value="mostrar" src="../iconos/show.png" onClick="mostrar();"></p>
-
-
-<div id="uno" class="oculto"> 
   
-  <p class="margen plecamedia"><input class="show-hidde" name="ocultar" type="image" value="ocultar" src="../iconos/hidde.png" onClick="ocultar();"></p>
- </div>
 
-<!--Termina sección oculta -->
 <p class="cabeza1">Transmisión</p>
           <p class="texto"><span class="Estilo11">Por frutas con c&aacute;scara (manzana), garrapatas, pulgas, moscas de arena, mosquitos, ratas, gatos, perros, etc.</span></p> 
  </div>
