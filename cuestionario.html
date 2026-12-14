@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cuestionario médico · Par Biomagnético</title>
-<link rel="stylesheet" href="CSS/tema_parbiomag.css?v=20270117">
+<link rel="stylesheet" href="CSS/tema_parbiomag.css?v=20270119">
 <style>
 	* { box-sizing: border-box; }
 	body {
@@ -77,6 +77,10 @@
 	button.ok { background: var(--parbiomag-ok); border-color: var(--parbiomag-ok); }
 	button:hover { filter: brightness(1.06); }
 	.estado { font-size: .74rem; color: var(--parbiomag-ok); font-weight: 700; margin-left: auto; }
+	.imc-nota { font-size: .74rem; color: var(--parbiomag-texto-tenue); margin: .45rem 0 0; }
+	.imc-nota b { color: var(--parbiomag-texto-suave); }
+	.dolor-fila { display: flex; align-items: center; gap: .6rem; }
+	.dolor-fila input[type="range"] { flex: 1; accent-color: var(--parbiomag-azul); }
 	.sv-tabla { width: 100%; border-collapse: collapse; margin-top: .6rem; font-size: .84rem; }
 	.sv-tabla th, .sv-tabla td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(--parbiomag-linea); vertical-align: middle; }
 	.sv-tabla th { font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; color: var(--parbiomag-texto-tenue); background: var(--parbiomag-panel-2); }
@@ -102,9 +106,9 @@
 		.fila { gap: .5rem; }
 	}
 </style>
-<script src="js/tema.js?v=20270117"></script>
-<script src="js/config.js?v=20270117"></script>
-<script src="js/marcados.js?v=20270117"></script>
+<script src="js/tema.js?v=20270119"></script>
+<script src="js/config.js?v=20270119"></script>
+<script src="js/marcados.js?v=20270119"></script>
 </head>
 <body>
 
@@ -195,6 +199,34 @@
 		</div>
 
 		<div class="bloque">
+			<h2>Antropometría y dolor</h2>
+			<div class="fila">
+				<div class="campo" style="flex:1 1 150px">
+					<label for="cPeso">Peso corporal (kg)</label>
+					<input type="number" id="cPeso" min="0" max="400" step="0.1" placeholder="70.0">
+				</div>
+				<div class="campo" style="flex:1 1 150px">
+					<label for="cEstatura">Estatura (m)</label>
+					<input type="number" id="cEstatura" min="0" max="2.6" step="0.01" placeholder="1.70">
+				</div>
+				<div class="campo" style="flex:1 1 170px">
+					<label for="cIMC">Índice de masa corporal (IMC)</label>
+					<input type="text" id="cIMC" readonly placeholder="Se calcula automáticamente">
+				</div>
+			</div>
+			<p class="imc-nota" id="imcNota">IMC = peso ÷ estatura². Referencia: bajo peso &lt; 18.5 · normal 18.5 – 24.9 · sobrepeso 25 – 29.9 · obesidad ≥ 30.</p>
+			<div class="fila">
+				<div class="campo" style="flex:1 1 220px">
+					<label for="cDolor">Nivel de dolor (escala de 0 a 10)</label>
+					<div class="dolor-fila">
+						<input type="range" id="cDolorRango" min="0" max="10" step="1" value="0" aria-label="Nivel de dolor de 0 a 10">
+						<input type="number" id="cDolor" min="0" max="10" step="1" value="0" style="max-width:90px">
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bloque">
 			<h2>Antecedentes patológicos</h2>
 			<div class="campo">
 				<label for="cPersonal">Personales</label>
@@ -231,7 +263,8 @@
 	var CLAVE = 'ficha-medica';
 	var campos = ['cNombre', 'cEdad', 'cCorreo', 'cNacimiento',
 		'cTemp', 'cFC', 'cFR', 'cPA', 'cSpO2',
-		'cGlucosa', 'cGlucosaPP', 'cSVNotas',
+		'cGlucosa', 'cGlucosaPP',
+		'cPeso', 'cEstatura', 'cIMC', 'cDolor', 'cSVNotas',
 		'cPersonal', 'cPadres', 'cHermanos'];
 	var estado = document.getElementById('estado');
 
@@ -254,8 +287,33 @@
 	var datos = leer();
 	campos.forEach(function (id) {
 		var el = document.getElementById(id);
-		if (el && datos[id]) el.value = datos[id];
+		if (el && datos[id] !== undefined && datos[id] !== '') el.value = datos[id];
 	});
+
+	function clasificarIMC(v) {
+		if (!v) return '';
+		if (v < 18.5) return 'bajo peso';
+		if (v < 25) return 'normal';
+		if (v < 30) return 'sobrepeso';
+		return 'obesidad';
+	}
+
+	function calcularIMC() {
+		var peso = parseFloat(document.getElementById('cPeso').value);
+		var est = parseFloat(document.getElementById('cEstatura').value);
+		var campo = document.getElementById('cIMC');
+		var nota = document.getElementById('imcNota');
+		if (peso > 0 && est > 0.3) {
+			var imc = peso / (est * est);
+			campo.value = imc.toFixed(1);
+			var c = clasificarIMC(imc);
+			nota.innerHTML = 'IMC <b>' + imc.toFixed(1) + '</b> · ' + c +
+				'. Referencia: bajo peso &lt; 18.5 · normal 18.5 – 24.9 · sobrepeso 25 – 29.9 · obesidad ≥ 30.';
+		} else {
+			campo.value = '';
+			nota.innerHTML = 'IMC = peso ÷ estatura². Referencia: bajo peso &lt; 18.5 · normal 18.5 – 24.9 · sobrepeso 25 – 29.9 · obesidad ≥ 30.';
+		}
+	}
 
 	var t = null;
 	campos.forEach(function (id) {
@@ -265,6 +323,25 @@
 			t = setTimeout(function () { guardar(true); }, 400);
 		});
 	});
+
+	['cPeso', 'cEstatura'].forEach(function (id) {
+		document.getElementById(id).addEventListener('input', function () {
+			calcularIMC();
+			guardar(true);
+		});
+	});
+
+	var rango = document.getElementById('cDolorRango');
+	var numDolor = document.getElementById('cDolor');
+	rango.addEventListener('input', function () { numDolor.value = rango.value; guardar(true); });
+	numDolor.addEventListener('input', function () {
+		var v = Math.max(0, Math.min(10, parseInt(numDolor.value, 10) || 0));
+		rango.value = v;
+		guardar(true);
+	});
+
+	numDolor.value = rango.value;
+	calcularIMC();
 
 	document.getElementById('btnGuardar').addEventListener('click', function () { guardar(false); });
 
@@ -302,6 +379,12 @@
 			'  Glucosa en ayunas: ' + (d.cGlucosa || '—') + ' (normal 70 – 100 mg/dL)',
 			'  Glucosa 2 h posprandial: ' + (d.cGlucosaPP || '—') + ' (normal < 140 mg/dL)',
 			'  Observaciones: ' + (d.cSVNotas || '—'),
+			'',
+			'Antropometría:',
+			'  Peso: ' + (d.cPeso ? d.cPeso + ' kg' : '—'),
+			'  Estatura: ' + (d.cEstatura ? d.cEstatura + ' m' : '—'),
+			'  IMC: ' + (d.cIMC || '—') + (d.cIMC ? ' (' + clasificarIMC(parseFloat(d.cIMC)) + ')' : ''),
+			'  Nivel de dolor: ' + (d.cDolor !== '' && d.cDolor != null ? d.cDolor + ' / 10' : '—'),
 			'',
 			'Antecedentes personales: ' + (d.cPersonal || '—'),
 			'Antecedentes de los padres: ' + (d.cPadres || '—'),
