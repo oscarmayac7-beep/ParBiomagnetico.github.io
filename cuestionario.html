@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cuestionario médico · Par Biomagnético</title>
-<link rel="stylesheet" href="CSS/tema_parbiomag.css?v=20261211">
+<link rel="stylesheet" href="CSS/tema_parbiomag.css?v=20270115">
 <style>
 	* { box-sizing: border-box; }
 	body {
@@ -77,6 +77,19 @@
 	button.ok { background: var(--parbiomag-ok); border-color: var(--parbiomag-ok); }
 	button:hover { filter: brightness(1.06); }
 	.estado { font-size: .74rem; color: var(--parbiomag-ok); font-weight: 700; margin-left: auto; }
+	.sv-tabla { width: 100%; border-collapse: collapse; margin-top: .6rem; font-size: .84rem; }
+	.sv-tabla th, .sv-tabla td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(--parbiomag-linea); vertical-align: middle; }
+	.sv-tabla th { font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; color: var(--parbiomag-texto-tenue); background: var(--parbiomag-panel-2); }
+	.sv-tabla td:nth-child(2) { white-space: nowrap; color: var(--parbiomag-texto-suave); }
+	.sv-tabla td:last-child { width: 34%; }
+	.sv-tabla input { padding: .35rem .5rem; font-size: .84rem; }
+	@media (max-width: 560px) {
+		.sv-tabla, .sv-tabla thead, .sv-tabla tbody, .sv-tabla tr, .sv-tabla th, .sv-tabla td { display: block; width: 100%; }
+		.sv-tabla thead { display: none; }
+		.sv-tabla tr { border-bottom: 1px solid var(--parbiomag-linea); padding: .35rem 0; }
+		.sv-tabla td { border: 0; padding: .18rem .1rem; }
+		.sv-tabla td:nth-child(2) { font-size: .78rem; }
+	}
 	.aviso {
 		margin-top: 1rem;
 		font-size: .74rem;
@@ -89,9 +102,9 @@
 		.fila { gap: .5rem; }
 	}
 </style>
-<script src="js/tema.js?v=20261211"></script>
-<script src="js/config.js?v=20261211"></script>
-<script src="js/marcados.js?v=20261211"></script>
+<script src="js/tema.js?v=20270115"></script>
+<script src="js/config.js?v=20270115"></script>
+<script src="js/marcados.js?v=20270115"></script>
 </head>
 <body>
 
@@ -122,6 +135,52 @@
 			<div class="campo">
 				<label for="cNacimiento">Lugar de nacimiento</label>
 				<input type="text" id="cNacimiento" autocomplete="off" placeholder="Ciudad, estado, país">
+			</div>
+		</div>
+
+		<div class="bloque">
+			<h2>Signos vitales</h2>
+			<table class="sv-tabla">
+				<thead>
+					<tr>
+						<th scope="col">Signo vital</th>
+						<th scope="col">Valor normal</th>
+						<th scope="col">Registrado</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Temperatura corporal</td>
+						<td>36.0 – 37.5 °C</td>
+						<td><input type="text" id="cTemp" autocomplete="off" placeholder="°C"></td>
+					</tr>
+					<tr>
+						<td>Frecuencia cardíaca (pulso)</td>
+						<td>60 – 100 latidos/min</td>
+						<td><input type="text" id="cFC" autocomplete="off" placeholder="lat/min"></td>
+					</tr>
+					<tr>
+						<td>Frecuencia respiratoria</td>
+						<td>12 – 20 respiraciones/min</td>
+						<td><input type="text" id="cFR" autocomplete="off" placeholder="resp/min"></td>
+					</tr>
+					<tr>
+						<td>Presión arterial</td>
+						<td>Aproximadamente 120/80 mmHg</td>
+						<td><input type="text" id="cPA" autocomplete="off" placeholder="mmHg"></td>
+					</tr>
+					<tr>
+						<td>Saturación de oxígeno (SpO₂)</td>
+						<td>95 – 100 %</td>
+						<td><input type="text" id="cSpO2" autocomplete="off" placeholder="%"></td>
+					</tr>
+				</tbody>
+			</table>
+			<div class="fila" style="margin-top:.6rem">
+				<div class="campo">
+					<label for="cSVNotas">Observaciones de los signos vitales</label>
+					<textarea id="cSVNotas" placeholder="Hora de la toma, condiciones, equipo utilizado…"></textarea>
+				</div>
 			</div>
 		</div>
 
@@ -160,7 +219,9 @@
 <script>
 (function () {
 	var CLAVE = 'ficha-medica';
-	var campos = ['cNombre', 'cEdad', 'cCorreo', 'cNacimiento', 'cPersonal', 'cPadres', 'cHermanos'];
+	var campos = ['cNombre', 'cEdad', 'cCorreo', 'cNacimiento',
+		'cTemp', 'cFC', 'cFR', 'cPA', 'cSpO2', 'cSVNotas',
+		'cPersonal', 'cPadres', 'cHermanos'];
 	var estado = document.getElementById('estado');
 
 	function leer() {
@@ -220,6 +281,14 @@
 			'Edad: ' + (d.cEdad ? d.cEdad + ' años' : '—'),
 			'Lugar de nacimiento: ' + (d.cNacimiento || '—'),
 			'Correo: ' + (d.cCorreo || '—'),
+			'',
+			'Signos vitales:',
+			'  Temperatura corporal: ' + (d.cTemp || '—') + ' (normal 36.0 – 37.5 °C)',
+			'  Frecuencia cardíaca: ' + (d.cFC || '—') + ' (normal 60 – 100 latidos/min)',
+			'  Frecuencia respiratoria: ' + (d.cFR || '—') + ' (normal 12 – 20 respiraciones/min)',
+			'  Presión arterial: ' + (d.cPA || '—') + ' (normal ~120/80 mmHg)',
+			'  Saturación de oxígeno (SpO₂): ' + (d.cSpO2 || '—') + ' (normal 95 – 100 %)',
+			'  Observaciones: ' + (d.cSVNotas || '—'),
 			'',
 			'Antecedentes personales: ' + (d.cPersonal || '—'),
 			'Antecedentes de los padres: ' + (d.cPadres || '—'),

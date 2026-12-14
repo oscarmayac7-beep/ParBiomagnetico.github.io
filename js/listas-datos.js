@@ -74,7 +74,8 @@
     var sis = '<td class="sistema"><span class="' + chipSistema(g.s) + '">' + esc(g.s) + '</span></td>';
     var zona = '<td class="zona"><span>' + esc(g.z) + '</span></td>';
     var name = '<td class="name">' + enlace(p) + '</td>';
-    var pares = '<td class="par-a">' + esc(p.p1) + '</td><td class="par-b">' + esc(p.p2) + '</td>';
+    var pares = '<td class="par-a">' + esc(p.p1) + '</td><td class="par-b">' + esc(p.p2) +
+      '</td><td class="ubicacion"></td>';
     if (formato === 'milpares') {
       return '<tr data-fuente="' + esc(fuenteDato) + '"' + datosCol + '><td class="clasif"><span class="c-' + claseClasif(p.c) + '">' + esc(p.c) + '</span></td>' +
         pares + name + zona + sis + '</tr>';

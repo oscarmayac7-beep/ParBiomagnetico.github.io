@@ -49,6 +49,19 @@ window.BUSQUEDA = (function () {
       nombre: 'Equilibrio sistema inmunodeprimido',
       terminos: 'Candidiasis, Micosis, onicomicosis, neumonía, criptococosis, aspergilosis, Herpes, gripe, influenza, COVID-19, bronquitis, neumonía, VPH, Papiloma Humano, IVU, Forúnculos, foliculitis, Tuberculosis, Gastroenteritis, Toxoplasmosis, Campylobacter, Giardia lamblia, Cryptosporidium'
     }
+        ,{
+      nombre: 'Equilibrio articulaciones y huesos',
+      terminos: 'Radiculopatía, endurecimiento de la articulación, líquido sinovial, articulación, túnel carpiano, lumbalgia, dolor de cadera, Espondiolitis, Esclerosis , Cuadriplejía, Trastornos articulares, artritis reumatoide, Reumatismo, exceso de tensión, Artrosis, artrosis, osteoporosis, fracturas, luxaciones, esguinces, tendinitis, bursitis, gota, fibromialgia, escoliosis, lordosis, cifosis, osteopenia, osteomielitis, osteonecrosis, osteoartritis'
+    }
+        ,{
+      nombre: 'Equilibrio convulsivas',
+      terminos: 'convulsivas, epilepsias'
+    }
+        ,{
+      nombre: 'Equilibrio dermatológico',
+      terminos: 'Acné, Dermatitis, Psoriasis, Eczema, Urticaria, Rosácea, Vitiligo, Melasma, Hiperpigmentación, Hipopigmentación, Alopecia, Hirsutismo, Foliculitis, Queratosis pilaris, Verrugas, Lunares, Cáncer de piel'
+    }
+    
   ];
 
   

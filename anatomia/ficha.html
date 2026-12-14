@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficha de anatomía · El Par Biomagnético</title>
+<link rel="stylesheet" href="../CSS/tema_parbiomag.css?v=20270113">
+<style>
+	body { margin: 0; background: #edf3fb; }
+	.ana-wrap { max-width: 1080px; margin: 0 auto; padding: 1.2rem 1rem 2.5rem; }
+	.ana-volver { display: inline-flex; align-items: center; gap: .4rem; font-size: .82rem; font-weight: 700;
+	              color: #1b5fd6; text-decoration: none; margin-bottom: .8rem; }
+	.ana-volver:hover { text-decoration: underline; }
+	.ana-card { background: #fff; border: 1px solid #cfe0fb; border-radius: 16px;
+	            box-shadow: 0 18px 40px -30px rgba(9,20,36,.5); overflow: hidden; }
+	.ana-cab { padding: 1rem 1.2rem .8rem; border-bottom: 1px solid #e4eefb; }
+	.ana-kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: #6b7f95; font-weight: 800; }
+	.ana-tit { margin: .15rem 0 0; font-size: 1.45rem; color: #11407e; line-height: 1.2; }
+	.ana-meta { margin-top: .35rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+	.ana-chip { font-size: .7rem; font-weight: 700; padding: .16rem .55rem; border-radius: 999px;
+	            background: #eaf2ff; color: #1b5fd6; border: 1px solid #cfe0fb; }
+	.ana-cuerpo { display: grid; grid-template-columns: minmax(0, 38%) minmax(0, 1fr); gap: 1.1rem; padding: 1.1rem 1.2rem 1.3rem; }
+	.ana-fig { margin: 0; }
+	.ana-fig img { width: 100%; height: auto; border-radius: 12px; border: 1px solid #d9e6f8; background: #f7faff; }
+	.ana-fig figcaption { margin-top: .45rem; font-size: .72rem; color: #6b7f95; }
+	.ana-tabla { width: 100%; border-collapse: collapse; font-size: .82rem; }
+	.ana-tabla th, .ana-tabla td { text-align: left; vertical-align: top; padding: .55rem .6rem; border-bottom: 1px solid #e6effb; }
+	.ana-tabla th { background: #f4f8ff; color: #11407e; font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; }
+	.ana-tabla td:first-child { font-weight: 700; color: #1d2f45; width: 22%; }
+	.ana-vacio { font-size: .82rem; color: #6b7f95; padding: .6rem 0; }
+	@media (max-width: 720px) {
+		.ana-cuerpo { grid-template-columns: 1fr; }
+		.ana-tit { font-size: 1.2rem; }
+	}
+</style>
+</head>
+<body>
+<div class="ana-wrap">
+	<a class="ana-volver" href="index.html">← Todas las fichas de anatomía</a>
+	<article class="ana-card">
+		<header class="ana-cab">
+			<div class="ana-kicker">Ficha de anatomía</div>
+			<h1 class="ana-tit" id="ana-titulo">Anatomía</h1>
+			<div class="ana-meta" id="ana-meta"></div>
+		</header>
+		<div class="ana-cuerpo">
+			<figure class="ana-fig">
+				<img id="ana-img" alt="Imagen anatómica" hidden>
+				<figcaption id="ana-pie">Imagen de referencia de la carpeta ubicación.</figcaption>
+			</figure>
+			<div>
+				<table class="ana-tabla">
+					<thead>
+						<tr><th>Estructura</th><th>Origen / Destino</th><th>Función anatómica</th></tr>
+					</thead>
+					<tbody id="ana-filas"></tbody>
+				</table>
+				<p class="ana-vacio" id="ana-vacio" hidden>Sin datos anatómicos detallados para este par.</p>
+			</div>
+		</div>
+	</article>
+</div>
+<script src="../datos/anatomia.js?v=20270113"></script>
+<script src="../ubicacion/indice.js?v=20270113"></script>
+<script src="../js/anatomia-ficha.js?v=20270113"></script>
+</body>
+</html>

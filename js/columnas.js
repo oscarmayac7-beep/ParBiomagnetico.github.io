@@ -4,14 +4,22 @@
    Se muestran u ocultan desde Configuración.
    ============================================================ */
 (function () {
-  var BASE = 9; /* # · ✓ · Clasif. · Par 1 · Par 2 · Nombre · Zona · Sistema · Vértebra */
+  var BASE = 6; /* # · ✓ · Clasif. · Par 1 · Par 2 · Ubicación */
   var OPC = [
+    { k: 'colNombre', c: 'name' },
+    { k: 'colZona', c: 'zona' },
+    { k: 'colSistema', c: 'sistema' },
+    { k: 'colVertebra', c: 'vertebra' },
     { k: 'colFuente1', c: 'fuente' },
     { k: 'colFechaAlta', c: 'f-alta' },
     { k: 'colFechaAct', c: 'f-act' },
     { k: 'colPorQue', c: 'p-que' },
-    { k: 'colImg', c: 'img-par' }
+    { k: 'colImg', c: 'img-par' },
+    { k: 'colAnatomia', c: 'anat' }
   ];
+
+  var ANA = {};
+  Object.keys(window.ANATOMIA || {}).forEach(function (k) { ANA[plano(k)] = window.ANATOMIA[k]; });
 
   function activa(k) {
     return window.CONFIG ? window.CONFIG.get(k) !== false : true;
@@ -63,18 +71,98 @@
     });
 
     if (q) {
-      var etiqueta = nombre || q;
-      var donde = campos.length ? campos.join(', ').toLowerCase() : 'ficha';
-      var lista = terminos.slice(0, 6).map(function (t) { return '«' + t + '»'; }).join(', ');
-      if (terminos.length > 6) lista += ', etc.';
-      return 'búsqueda: «' + etiqueta + '», coincide en ' + donde + ': [' + lista + ']';
+      var lista = terminos.map(function (t) { return '"' + t + '"'; });
+      if (!lista.length) lista = ['"' + (nombre || q) + '"'];
+      return lista.join(', ');
     }
+    return '';
 
     var partes = [];
     if (orden) partes.push('orden: ' + orden);
     if (grupo) partes.push('grupo: ' + grupo);
     if (agrupa) partes.push('agrupa: ' + agrupa);
     return partes.join(' · ');
+  }
+
+  function cap(s) {
+    return String(s || '').charAt(0).toUpperCase() + String(s || '').slice(1);
+  }
+
+  function anatomiaDe(p1) {
+    var k = plano(p1);
+    if (!k) return [];
+    if (ANA[k]) return ANA[k];
+    var b = k.replace(/\s*\([^)]*\)/g, '').trim();
+    if (ANA[b]) return ANA[b];
+    var m;
+    if ((m = k.match(/^dorsal\s+(\d+)/))) {
+      return [{ e: 'Vértebra dorsal ' + m[1] + ' (T' + m[1] + ')', o: 'Columna torácica',
+                f: 'Soporte, protección medular y movilidad del tronco' }];
+    }
+    if ((m = k.match(/^cervical\s+(\d+)/))) {
+      return [{ e: 'Vértebra cervical ' + m[1] + ' (C' + m[1] + ')', o: 'Columna cervical',
+                f: 'Sostiene el cráneo y permite el movimiento del cuello' }];
+    }
+    if ((m = k.match(/^lumbar\s+(\d+)/))) {
+      return [{ e: 'Vértebra lumbar ' + m[1] + ' (L' + m[1] + ')', o: 'Columna lumbar',
+                f: 'Soporte de carga y movilidad del tronco' }];
+    }
+    if (/nervio|plexo|ganglio|vago/.test(k)) {
+      return [{ e: cap(p1), o: 'Sistema nervioso', f: 'Conducción de impulsos nerviosos' }];
+    }
+    if (/arteria|vena|carotida|porta/.test(k)) {
+      return [{ e: cap(p1), o: 'Sistema circulatorio', f: 'Transporte de sangre' }];
+    }
+    if (/musculo|^[a-z]+ (mayor|menor|medio|interno|externo|superior|inferior)$/.test(k)) {
+      return [{ e: cap(p1), o: 'Inserción en huesos vecinos', f: 'Contracción y movimiento articular' }];
+    }
+    if (/costilla|hueso|maxilar|malar|palatino|vomer|hioides|escapula|escapula/.test(k)) {
+      return [{ e: cap(p1), o: 'Sistema esquelético', f: 'Soporte y protección' }];
+    }
+    if (/ligamento|tendon|fascia/.test(k)) {
+      return [{ e: cap(p1), o: 'Une estructuras vecinas', f: 'Estabilidad y transmisión de fuerzas' }];
+    }
+    if (/conducto/.test(k)) {
+      return [{ e: cap(p1), o: 'Conducto anatómico', f: 'Transporte de líquidos o secreciones' }];
+    }
+    if (/glandula|prostata|tiroides|paratiroides|suprarrenal/.test(k)) {
+      return [{ e: cap(p1), o: 'Glándula endocrina', f: 'Secreción hormonal' }];
+    }
+    return [{ e: cap(p1), o: '—', f: 'Estructura anatómica' }];
+  }
+
+  function iconoAnatomia() {
+    return '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" ' +
+      'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/>' +
+      '<path d="M4 20.5V5.5"/><path d="M8 7h8M8 10.5h5"/></svg>';
+  }
+
+  function fichaUrl(p1) {
+    return 'anatomia/ficha.html?p=' + encodeURIComponent(String(p1 || '').trim());
+  }
+
+  function actualizarAnatomia(tabla) {
+    Array.prototype.forEach.call(tabla.querySelectorAll('tbody tr:not(.section-row)'), function (tr) {
+      var celda = tr.querySelector('td.anat');
+      if (!celda || celda.dataset.listo) return;
+      var p1 = (tr.dataset && tr.dataset.par1) || '';
+      if (!p1) {
+        var a = tr.querySelector('td.par-a');
+        p1 = a ? a.textContent.trim() : '';
+      }
+      if (!p1) return;
+      celda.dataset.listo = '1';
+      var enlace = document.createElement('a');
+      enlace.className = 'anat-link';
+      enlace.href = fichaUrl(p1);
+      enlace.target = '_blank';
+      enlace.rel = 'noopener';
+      enlace.title = 'Ficha de anatomía de ' + p1;
+      enlace.setAttribute('aria-label', 'Ficha de anatomía de ' + p1);
+      enlace.innerHTML = iconoAnatomia();
+      celda.appendChild(enlace);
+    });
   }
 
   function actualizarPorQue(tabla) {
@@ -114,10 +202,13 @@
       pm.textContent = tr.dataset.pm || '';
       var img = document.createElement('td');
       img.className = 'img-par';
+      var anat = document.createElement('td');
+      anat.className = 'anat';
       tr.appendChild(fa);
       tr.appendChild(fu);
       tr.appendChild(img);
       tr.appendChild(pm);
+      tr.appendChild(anat);
     });
   }
 
@@ -134,7 +225,6 @@
       if (on && o.c !== 'fuente') extra++;
     });
 
-    /* Con columnas extra la tabla se ajusta al ancho (sin barra horizontal) */
     tabla.classList.toggle('tabla-ancha', extra > 0);
 
     Array.prototype.forEach.call(tabla.querySelectorAll('tbody tr.section-row'), function (tr) {
@@ -142,6 +232,7 @@
     });
 
     asegurarCeldas(tabla);
+    actualizarAnatomia(tabla);
     actualizarPorQue(tabla);
     rellenarImagenes(tabla);
   }
