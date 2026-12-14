@@ -578,10 +578,12 @@ paginas.push(ops);
   }
 
   function montar() {
-    tbody = document.querySelector('tbody');
+    tbody = document.querySelector('#paresTable tbody') ||
+            document.querySelector('table[data-clasif] tbody');
     if (!tbody) return;
 
-    var thead = document.querySelector('thead tr');
+    var tablaPares = tbody.closest('table');
+    var thead = tablaPares ? tablaPares.querySelector('thead tr') : null;
     if (thead && !thead.querySelector('.th-chk')) {
       var th = document.createElement('th');
       th.className = 'th-chk';

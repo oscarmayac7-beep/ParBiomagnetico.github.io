@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cuestionario médico · Par Biomagnético</title>
-<link rel="stylesheet" href="CSS/tema_parbiomag.css?v=20270115">
+<link rel="stylesheet" href="CSS/tema_parbiomag.css?v=20270117">
 <style>
 	* { box-sizing: border-box; }
 	body {
@@ -102,9 +102,9 @@
 		.fila { gap: .5rem; }
 	}
 </style>
-<script src="js/tema.js?v=20270115"></script>
-<script src="js/config.js?v=20270115"></script>
-<script src="js/marcados.js?v=20270115"></script>
+<script src="js/tema.js?v=20270117"></script>
+<script src="js/config.js?v=20270117"></script>
+<script src="js/marcados.js?v=20270117"></script>
 </head>
 <body>
 
@@ -174,6 +174,16 @@
 						<td>95 – 100 %</td>
 						<td><input type="text" id="cSpO2" autocomplete="off" placeholder="%"></td>
 					</tr>
+					<tr>
+						<td>Glucosa en ayunas</td>
+						<td>70 – 100 mg/dL</td>
+						<td><input type="text" id="cGlucosa" autocomplete="off" placeholder="mg/dL"></td>
+					</tr>
+					<tr>
+						<td>Glucosa 2 h posprandial</td>
+						<td>Menos de 140 mg/dL</td>
+						<td><input type="text" id="cGlucosaPP" autocomplete="off" placeholder="mg/dL"></td>
+					</tr>
 				</tbody>
 			</table>
 			<div class="fila" style="margin-top:.6rem">
@@ -220,7 +230,8 @@
 (function () {
 	var CLAVE = 'ficha-medica';
 	var campos = ['cNombre', 'cEdad', 'cCorreo', 'cNacimiento',
-		'cTemp', 'cFC', 'cFR', 'cPA', 'cSpO2', 'cSVNotas',
+		'cTemp', 'cFC', 'cFR', 'cPA', 'cSpO2',
+		'cGlucosa', 'cGlucosaPP', 'cSVNotas',
 		'cPersonal', 'cPadres', 'cHermanos'];
 	var estado = document.getElementById('estado');
 
@@ -288,6 +299,8 @@
 			'  Frecuencia respiratoria: ' + (d.cFR || '—') + ' (normal 12 – 20 respiraciones/min)',
 			'  Presión arterial: ' + (d.cPA || '—') + ' (normal ~120/80 mmHg)',
 			'  Saturación de oxígeno (SpO₂): ' + (d.cSpO2 || '—') + ' (normal 95 – 100 %)',
+			'  Glucosa en ayunas: ' + (d.cGlucosa || '—') + ' (normal 70 – 100 mg/dL)',
+			'  Glucosa 2 h posprandial: ' + (d.cGlucosaPP || '—') + ' (normal < 140 mg/dL)',
 			'  Observaciones: ' + (d.cSVNotas || '—'),
 			'',
 			'Antecedentes personales: ' + (d.cPersonal || '—'),
