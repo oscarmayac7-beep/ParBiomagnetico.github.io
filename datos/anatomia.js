@@ -14,14 +14,20 @@ window.ANATOMIA = {
     { e: "Corpúsculos de Hassall", o: "Médula tímica", f: "Diferenciación de células T reguladoras" }
   ],
   "hipófisis": [
-    { e: "Adenohipófisis (lóbulo anterior)", o: "Bolsa de Rathke (ectodermo faríngeo)", f: "Secreta GH, prolactina, ACTH, TSH, FSH y LH" },
-    { e: "Neurohipófisis (lóbulo posterior)", o: "Diencéfalo (infundíbulo)", f: "Almacena y libera ADH y oxitocina" }
+    { e: "Hipófisis (glándula pituitaria)", o: "Glándula del tamaño de un guisante en la silla turca del esfenoides", f: "Conectada al hipotálamo por el infundíbulo" },
+    { e: "Lóbulos", o: "Adenohipófisis (anterior) y neurohipófisis (posterior, almacena oxitocina y ADH)", f: "Glándula maestra del sistema endocrino" },
+    { e: "Funciones", o: "Regula crecimiento, función tiroidea, respuesta suprarrenal, reproducción y lactancia", f: "Homeostasis hormonal del organismo" },
+    { e: "Importancia clínica", o: "Adenomas, déficits hormonales y diabetes insípida", f: "Efecto de masa sobre el quiasma óptico" }
   ],
   "pineal": [
-    { e: "Glándula pineal", o: "Techo del diencéfalo (epitálamo)", f: "Secreta melatonina; regula el ritmo circadiano" }
+    { e: "Glándula pineal (epífisis)", o: "Glándula impar en la línea media del epitálamo, techo del tercer ventrículo, entre los colículos", f: "Pinealocitos; se calcifica con la edad" },
+    { e: "Funciones", o: "Sintetiza y secreta melatonina, sobre todo en la oscuridad", f: "Sincroniza el ritmo circadiano (sueño-vigilia)" },
+    { e: "Importancia clínica", o: "Trastornos del sueño y jet lag; tumores pineales (pinealomas)", f: "El crecimiento tumoral puede obstruir el acueducto y causar hidrocefalia" }
   ],
   "colon (transv.)": [
-    { e: "Colon transverso", o: "Continúa del colon ascendente y sigue al descendente", f: "Absorción de agua y electrolitos; tránsito de heces" }
+    { e: "Colon transverso", o: "Porción más larga y móvil del intestino grueso, de la flexura hepática a la esplénica; suspendido por el mesocolon transverso", f: "Curva variable hacia el ombligo o suprapúbico" },
+    { e: "Funciones", o: "Reabsorción de agua y sales minerales; movimientos haustrales y peristálticos", f: "Transición entre el territorio mesentérico superior e inferior" },
+    { e: "Importancia clínica", o: "Vólvulo del colon transverso; relación con la transcavidad de los epiplones", f: "Colecciones pancreáticas pueden extenderse a la bolsa omental" }
   ],
   "píloro": [
     { e: "Región pilórica", o: "Porción distal del estómago, en la línea media o a la derecha, a la altura de L1", f: "Conecta el estómago con la primera porción del duodeno" },
@@ -43,7 +49,9 @@ window.ANATOMIA = {
     { e: "Funciones principales", o: "Capacidad de 1 a 1.5 litros; pH 1.5-3.5", f: "Almacenamiento temporal, digestión mecánica y química, defensa antimicrobiana y absorción de vitamina B12" }
   ],
   "colon (desc.)": [
-    { e: "Colon descendente", o: "Desde el ángulo esplénico hasta el sigmoides", f: "Absorción de agua; almacenamiento y propulsión de heces" }
+    { e: "Colon descendente", o: "Segmento vertical desde la flexura esplénica hasta el sigmoide, por el flanco izquierdo", f: "Retroperitoneal secundario, fijado por la fascia de Toldt izquierda" },
+    { e: "Funciones", o: "Reabsorción de agua y electrolitos; compactación de las heces", f: "Da consistencia semisólida antes de pasar al sigmoide" },
+    { e: "Importancia clínica", o: "Diverticulosis y diverticulitis; estenosis o cáncer colorrectal izquierdo", f: "Menor calibre y heces más sólidas favorecen la obstrucción temprana" }
   ],
   "corazón": [
     { e: "Aurículas y ventrículos", o: "Venas cavas y pulmonares → arteria aorta y pulmonar", f: "Bombea la sangre a la circulación pulmonar y sistémica" },
@@ -59,7 +67,9 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Pancreatitis aguda y crónica, cáncer de páncreas, diabetes", f: "La autodigestión y la obstrucción ductal causan inflamación y dolor" }
   ],
   "apéndice": [
-    { e: "Apéndice cecal", o: "Fondo del ciego", f: "Tejido linfoide asociado al intestino" }
+    { e: "Apéndice vermiforme", o: "Divertículo tubular ciego de 6-10 cm, nace de la pared posteromedial del ciego", f: "Tiene su propio mesoapéndice con la arteria apendicular" },
+    { e: "Funciones", o: "Órgano linfoide asociado al intestino (GALT): maduración de linfocitos B e IgA secretora", f: "Reservorio de microbiota intestinal beneficiosa" },
+    { e: "Importancia clínica", o: "Apendicitis aguda; variabilidad posicional (retrocecal, pélvica, subcecal, retroileal)", f: "Es la urgencia quirúrgica abdominal más frecuente" }
   ],
   "duodeno": [
     { e: "Duodeno (4 porciones)", o: "1.ª bulbo (5 cm), 2.ª descendente (7-10 cm), 3.ª horizontal (6-8 cm) y 4.ª ascendente (5 cm)", f: "Primera porción del intestino delgado; recibe bilis y jugo pancreático" },
@@ -79,7 +89,9 @@ window.ANATOMIA = {
     { e: "Apófisis mastoides", o: "Porción petrosa del hueso temporal", f: "Inserción muscular y neumatización del oído medio" }
   ],
   "parietal": [
-    { e: "Hueso parietal", o: "Bóveda craneal, entre frontal y occipital", f: "Protege los hemisferios cerebrales" }
+    { e: "Lóbulo parietal", o: "Región superoposterior del hemisferio, detrás de la cisura de Rolando y encima de la de Silvio", f: "Giro poscentral y lobulillos parietales superior e inferior" },
+    { e: "Funciones", o: "Sensibilidad somática consciente (tacto, temperatura, dolor, presión, propiocepción)", f: "Orientación espacial, esquema corporal, coordinación visomotora y cálculo" },
+    { e: "Importancia clínica", o: "Síndrome de heminegligencia (parietal derecho)", f: "Síndrome de Gerstmann (parietal izquierdo): agrafia, acalculia, agnosia digital" }
   ],
   "bazo": [
     { e: "Bazo", o: "Hipocondrio izquierdo, bajo el diafragma, costillas 9.ª a 11.ª, detrás del estómago", f: "Órgano linfoide secundario más grande del cuerpo" },
@@ -106,10 +118,13 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Lesión en esplenectomía, tumores neuroendocrinos y pseudoquistes hacia el bazo", f: "Puede lesionarse al extirpar el bazo" }
   ],
   "colon (asc.)": [
-    { e: "Colon ascendente", o: "Ciego → ángulo hepático", f: "Absorción de agua y electrolitos" }
+    { e: "Colon ascendente", o: "Segmento vertical desde el ciego (fosa ilíaca derecha) hasta la flexura hepática, por el flanco derecho", f: "Retroperitoneal secundario, fijado por la fascia de Toldt" },
+    { e: "Funciones", o: "Absorción de agua y electrolitos; microbiota intestinal; mezcla y propulsión lenta", f: "Transforma el contenido líquido del ciego en heces semisólidas" },
+    { e: "Importancia clínica", o: "Colitis y trastornos del tránsito; cáncer de colon derecho", f: "Los tumores del colon derecho suelen detectarse tarde y con anemia" }
   ],
   "lengua": [
-    { e: "Músculos linguales", o: "Suelo de la boca, hueso hioides y mandíbula", f: "Gusto, masticación, deglución y habla" }
+    { e: "Lengua", o: "Órgano muscular impar, móvil y altamente vascularizado situado en el suelo de la cavidad oral. Se compone de músculos intrínsecos y extrínsecos, y su dorso está cubierto por papilas gustativas.", f: "Percibe los sabores básicos (gusto), mezcla el alimento con la saliva formando el bolo alimenticio, impulsa la deglución y es indispensable para la articulación del lenguaje." },
+    { e: "Importancia clínica", o: "Glositis, úlceras y desviación hipoglosa: Cambios de color o textura reflejan carencias nutricionales (hierro, vitamina B12); si al sacarla se desvía hacia un lado, sugiere lesión del nervio hipogloso (XII par).", f: "—" }
   ],
   "nervio inguinal": [
     { e: "Nervio ilioinguinal", o: "Rama de L1 → región inguinal y genital", f: "Sensibilidad de la ingle y escroto/labios mayores" }
@@ -154,7 +169,9 @@ window.ANATOMIA = {
     { e: "Cuerpo y cuello uterinos", o: "Trompas → vagina", f: "Implantación y gestación; menstruación" }
   ],
   "válvula iliocecal": [
-    { e: "Válvula ileocecal", o: "Íleon → ciego", f: "Evita el reflujo del contenido del colon al intestino delgado" }
+    { e: "Válvula ileocecal", o: "Unión entre el íleon terminal y el ciego (fosa ilíaca derecha), con dos labios mucosos", f: "Regula el vaciamiento del quimo del íleon al ciego" },
+    { e: "Funciones", o: "Vaciamiento gradual y controlado; impide el reflujo de contenido bacteriano y fecal al íleon", f: "Permite la absorción de nutrientes y sales biliares" },
+    { e: "Importancia clínica", o: "Sobrecrecimiento bacteriano (SIBO); invaginación ileocecal; enfermedad de Crohn", f: "Su incompetencia favorece el paso de bacterias colónicas al íleon" }
   ],
   "ano": [
     { e: "Canal anal y esfínteres", o: "Recto → exterior", f: "Continencia y defecación" }
@@ -173,7 +190,8 @@ window.ANATOMIA = {
     { e: "Nervio vago (X par craneal)", o: "Bulbo raquídeo → vísceras torácicas y abdominales", f: "Función parasimpática: digestión, frecuencia cardíaca y respiración" }
   ],
   "pómulo": [
-    { e: "Hueso cigomático", o: "Cara lateral, con maxilar y frontal", f: "Protección del ojo y punto de inserción muscular" }
+    { e: "Pómulo", o: "Prominencia facial lateral y superior de la mejilla, situada por debajo y afuera del ojo, formada por el hueso cigomático (malar) y cubierta por piel, grasa malar y músculos faciales.", f: "Define el contorno y proyección del tercio medio facial, protege la órbita ocular lateral e inferior y absorbe impactos laterales." },
+    { e: "Importancia clínica", o: "Traumatismos faciales: Zona expuesta a contusiones y fracturas que pueden generar hematomas periorbitarios («ojo morado») o asimetría facial.", f: "—" }
   ],
   "pulmón": [
     { e: "Lóbulos pulmonares", o: "Bronquios principales → alveolos", f: "Intercambio gaseoso (hematosis)" }
@@ -214,10 +232,13 @@ window.ANATOMIA = {
     { e: "Glándulas paratiroides", o: "Cara posterior de la tiroides", f: "Regulan el calcio y el fósforo sanguíneos" }
   ],
   "parótida": [
-    { e: "Glándula parótida", o: "Cara, delante del oído → conducto de Stenon", f: "Secreción de saliva serosa" }
+    { e: "Parótida", o: "Es la glándula salival mayor más grande del cuerpo; se sitúa en la región lateral de la cara, por delante y debajo de la oreja, cubriendo la rama mandibular. Su conducto (de Stenon) desemboca frente al segundo molar superior.", f: "Produce saliva acuosa (serosa) rica en amilasa salival, indispensable para humedecer el alimento y comenzar la digestión de los carbohidratos durante la masticación." },
+    { e: "Importancia clínica", o: "Parotiditis (paperas) y tumores: Su inflamación causa hinchazón dolorosa detrás de la mandíbula; el nervio facial la atraviesa, por lo que las cirugías parotídeas requieren extremo cuidado para no dañar la movilidad facial.", f: "—" }
   ],
   "pre pineal": [
-    { e: "Glándula pineal (región prepineal)", o: "Techo del diencéfalo, delante de la pineal", f: "Secreta melatonina; regula el ritmo circadiano" }
+    { e: "Prepineal (región prepineal)", o: "Espacio inmediatamente anterior a la glándula pineal, epitálamo y techo posterosuperior del tercer ventrículo", f: "Referente topográfico; no es una glándula independiente" },
+    { e: "Funciones", o: "Integración de vías olfatorias, límbicas y emocionales en la región habenular", f: "Punto de rastreo en biomagnetismo frente a la pineal" },
+    { e: "Importancia clínica", o: "Lesiones quísticas o tumorales que bloquean el LCR hacia el acueducto", f: "Pueden generar hipertensión intracraneal" }
   ],
   "trocanter mayor": [
     { e: "Trocánter mayor del fémur", o: "Cara lateral del fémur proximal", f: "Inserción de glúteos y rotadores; movimiento de cadera" }
@@ -237,7 +258,8 @@ window.ANATOMIA = {
     { e: "Región interilíaca", o: "Entre ambas crestas ilíacas", f: "Zona de referencia de la pelvis" }
   ],
   "ojo": [
-    { e: "Globo ocular", o: "Órbita; nervio óptico hacia el encéfalo", f: "Visión" }
+    { e: "Ojo", o: "Órgano sensorial esférico alojado y protegido dentro de la cavidad ósea orbitaria. Se compone de tres capas: externa fibrosa (esclerótica y córnea), media vascular (coroides, cuerpo ciliar e iris) e interna nerviosa (retina).", f: "Capta y enfoca la luz a través de la córnea y el cristalino para proyectar imágenes sobre la retina, donde los fotorreceptores las convierten en señales eléctricas que viajan por el nervio óptico hacia el cerebro." },
+    { e: "Importancia clínica", o: "Cataratas, glaucoma y defectos refractivos: Opacidad del cristalino, elevación de la presión intraocular o alteraciones de enfoque (miopía, hipermetropía, astigmatismo) son las causas más frecuentes de pérdida visual.", f: "—" }
   ],
   "punta de páncreas": [
     { e: "Punta de páncreas (extremo distal de la cola)", o: "Hipocondrio izquierdo, T12-L1, por delante del riñón izquierdo, dentro del ligamento esplenorrenal", f: "Porción terminal móvil e intraperitoneal de la glándula" },
@@ -248,9 +270,9 @@ window.ANATOMIA = {
     { e: "Recto", o: "Sigma → conducto anal", f: "Almacena las heces antes de la defecación" }
   ],
   "uretero": [
-    { e: "Uréter (uretero)", o: "Conducto muscular par de 25-30 cm, retroperitoneal, de la pelvis renal a la vejiga", f: "Conduce la orina por peristalsis" },
-    { e: "Porciones", o: "Abdominal, pélvica e intramural", f: "Trayecto desde el riñón hasta el trígono vesical" },
-    { e: "Importancia clínica", o: "Litiasis ureteral y cólico renal", f: "Los cálculos se impactan en los estrechamientos" }
+    { e: "Uréter (uretero)", o: "Conducto muscular par de 25-30 cm, retroperitoneal, desde la pelvis renal (L2) sobre el psoas mayor hasta la vejiga", f: "Transporta la orina mediante ondas peristálticas" },
+    { e: "Estrechamientos fisiológicos", o: "Unión pieloureteral, cruce de los vasos ilíacos y unión ureterovesical", f: "Puntos donde se impactan los cálculos" },
+    { e: "Importancia clínica", o: "Litiasis ureteral y cólico nefrítico; reflujo vesicoureteral", f: "El mecanismo valvular intramural evita el reflujo" }
   ],
   "bulbo raquídeo": [
     { e: "Médula oblongada", o: "Continúa la médula espinal hacia el puente", f: "Centros de respiración, presión arterial y reflejos vitales" }
@@ -262,7 +284,9 @@ window.ANATOMIA = {
     { e: "Calcáneo", o: "Hueso del tarso, en el talón", f: "Soporte del peso e inserción del tendón de Aquiles" }
   ],
   "ceja": [
-    { e: "Región superciliar", o: "Arco superciliar del hueso frontal", f: "Protección ocular y expresión facial" }
+    { e: "Ceja (región ciliar)", o: "Región arqueada sobre el borde supraorbitario del hueso frontal, encima de los párpados", f: "Piel, folículos pilosos y músculos frontal, corrugador y orbicular" },
+    { e: "Funciones", o: "Protege los ojos del sudor, el agua y la luz directa", f: "Expresión facial y referencia topográfica" },
+    { e: "Importancia clínica", o: "Laceraciones y heridas faciales", f: "Referencia para la exploración de la órbita" }
   ],
   "cerebelo": [
     { e: "Cerebelo", o: "Fosa posterior, bajo el occipital", f: "Coordinación motora y equilibrio" }
@@ -287,10 +311,13 @@ window.ANATOMIA = {
     { e: "Relación con las vías biliares", o: "Hígado → conductos hepáticos → hepático común → colédoco → duodeno", f: "La bilis producida en el hígado se conduce hacia el intestino" }
   ],
   "interciliar": [
-    { e: "Región interciliar", o: "Entre ambas cejas", f: "Zona de referencia facial" }
+    { e: "Interciliar (glabela)", o: "Región superficial y ósea de la línea media de la frente, entre ambas cejas y sobre la raíz nasal", f: "En profundidad se relaciona con el seno frontal y la lámina cribosa" },
+    { e: "Funciones", o: "Referencia craneométrica y clínica de la línea media facial", f: "Punto de referencia para la exploración" },
+    { e: "Importancia clínica", o: "Traumatismos y cirugía de la línea media frontal", f: "Relación con el seno frontal" }
   ],
   "maxilar superior": [
-    { e: "Maxilar superior", o: "Tercio medio de la cara", f: "Sostiene los dientes y forma parte de la órbita" }
+    { e: "Maxilar superior", o: "Hueso bilateral que conforma la mayor parte del tercio medio facial, situándose entre las órbitas oculares y la cavidad oral, y delimitando el borde inferior y lateral de la nariz.", f: "Aloja las piezas dentales superiores, da soporte estructural a los pómulos y mejillas, y contiene la cavidad neumática del seno maxilar." },
+    { e: "Importancia clínica", o: "Reabsorción ósea y patología periapical: Tras la pérdida dental prolongada, el proceso alveolar se reabsorbe dificultando la colocación de implantes o prótesis.", f: "—" }
   ],
   "palma": [
     { e: "Palma de la mano", o: "Cara anterior de la mano", f: "Prensión y sensibilidad táctil" }
@@ -350,7 +377,9 @@ window.ANATOMIA = {
     { e: "Vértebra lumbar 4 (L4)", o: "Columna lumbar", f: "Soporte de carga y movilidad del tronco" }
   ],
   "ciego": [
-    { e: "Ciego", o: "Íleon → colon ascendente", f: "Recibe el quilo y absorbe agua" }
+    { e: "Ciego", o: "Primera porción sacular del intestino grueso, en la fosa ilíaca derecha; mide 6-7.5 cm", f: "Recibe el íleon por el orificio ileocecal y da origen al apéndice" },
+    { e: "Funciones", o: "Recibe el quimo líquido; absorbe agua, sodio y electrolitos; fermentación bacteriana inicial", f: "Reservorio de transición hacia el colon ascendente" },
+    { e: "Importancia clínica", o: "Apendicitis aguda (punto de McBurney); diverticulitis cecal y tumores del ciego", f: "Los tumores cecales se manifiestan con anemia ferropénica" }
   ],
   "espina del homóplato": [
     { e: "Espina de la escápula", o: "Cara posterior de la escápula", f: "Inserción de músculos del hombro" }
@@ -387,7 +416,9 @@ window.ANATOMIA = {
     { e: "Seno ventricular", o: "Cavidad cardíaca", f: "Aloja sangre en el corazón" }
   ],
   "supraciliar": [
-    { e: "Región supraciliar", o: "Hueso frontal", f: "Referencia facial" }
+    { e: "Región supraciliar (arco superciliar)", o: "Relieve óseo y cutáneo por encima de las cejas, entre el arco superciliar y la frente", f: "Relacionada con el borde superior de la órbita" },
+    { e: "Funciones", o: "Protección estructural del borde orbitario; inserción de músculos de la mímica", f: "Punto clásico de rastreo en biomagnetismo" },
+    { e: "Importancia clínica", o: "Traumatismos faciales y referencia quirúrgica", f: "Zona de paso de vasos y nervios" }
   ],
   "tensor fascia lata": [
     { e: "Músculo tensor de la fascia lata", o: "Ilion → tibia", f: "Abducción y flexión de la cadera" }
@@ -416,7 +447,9 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Pancreatitis obstructiva, litiasis ductal y páncreas divisum", f: "La obstrucción eleva la presión intraductal y activa las enzimas" }
   ],
   "contraciego": [
-    { e: "Válvula ileocecal", o: "Íleon → ciego", f: "Evita el reflujo al intestino delgado" }
+    { e: "Contraciego", o: "Zona anatómica opuesta o simétrica al ciego en la fosa ilíaca izquierda", f: "Referente topográfico del biomagnetismo; no es una estructura oficial" },
+    { e: "Función topográfica", o: "En la fosa ilíaca izquierda el colon distal almacena y compacta las heces antes del sigmoide y el recto", f: "Punto de rastreo contralateral frente al ciego" },
+    { e: "Importancia clínica", o: "Diagnóstico diferencial del dolor en fosa ilíaca izquierda; par Ciego–Contraciego", f: "Contrasta diverticulitis sigmoidea o litiasis ureteral izquierda" }
   ],
   "coronarias": [
     { e: "Arterias coronarias", o: "Aorta → miocardio", f: "Riego sanguíneo del corazón" }
@@ -434,7 +467,8 @@ window.ANATOMIA = {
     { e: "Fosa supraesternal", o: "Cuello, base del cuello", f: "Referencia anatómica" }
   ],
   "lacrimal": [
-    { e: "Glándula lagrimal", o: "Órbita", f: "Lubricación ocular" }
+    { e: "Lacrimal", o: "Incluye el hueso lagrimal (pequeño hueso par en la pared medial de la órbita) y el aparato lagrimal, cuya glándula principal se ubica en la esquina superolateral de la órbita.", f: "Produce, distribuye y drena la película lagrimal, esencial para nutrir, oxigenar, lubricar y proteger la córnea contra microorganismos y cuerpos extraños." },
+    { e: "Importancia clínica", o: "Ojo seco y dacrioadenitis: La producción insuficiente de lágrimas causa ardor, irritación y daño corneal; la inflamación glandular produce dolor y aumento de volumen en el párpado superior externo.", f: "—" }
   ],
   "laringe": [
     { e: "Laringe", o: "Cuello", f: "Fonación y paso del aire" }
@@ -464,12 +498,14 @@ window.ANATOMIA = {
     { e: "Relación con las vías biliares", o: "Hígado → conductos hepáticos → hepático común → colédoco → duodeno", f: "La bilis producida en el hígado se conduce hacia el intestino" }
   ],
   "Porta hepática": [
-    { e: "Porta hepática (hilio hepático)", o: "Hendidura transversal en la cara inferior del hígado", f: "Permite el paso de vasos sanguíneos, conductos biliares, nervios y vasos linfáticos hacia y desde el hígado" },
-    { e: "Contenido del hilio", o: "Vena porta hepática, arteria hepática propia, conductos hepáticos, vasos linfáticos y nervios hepáticos", f: "Entrada de sangre y salida de bilis, linfa y nervios" }
+    { e: "Porta hepática (hilio hepático)", o: "Fisura transversal en la cara visceral del hígado, entre los lóbulos cuadrado y caudado; límite anterior del foramen omental (Winslow)", f: "Paso de los vasos, conductos y nervios del hígado" },
+    { e: "Tríada portal", o: "Vena porta hepática (posterior, 75-80 % del flujo), arteria hepática propia (anterior e izquierda, 20-25 %) y conducto hepático común (anterior y derecha)", f: "Irrigación dual del hígado y salida de la bilis" },
+    { e: "Estructuras asociadas", o: "Plexos nerviosos autónomos, vasos y ganglios linfáticos hepáticos", f: "Conducción neurovascular y drenaje linfático" },
+    { e: "Importancia clínica", o: "Hipertensión portal, maniobra de Pringle, compresión biliar o vascular", f: "La cirrosis produce várices esofágicas, esplenomegalia y ascitis" }
   ],
   "vena porta": [
-    { e: "Vena porta hepática", o: "Unión de las venas esplénica y mesentérica superior", f: "Lleva al hígado sangre rica en nutrientes absorbidos del tubo digestivo (~75 % del flujo sanguíneo hepático)" },
-    { e: "Porta hepática (hilio hepático)", o: "Hendidura en la cara inferior del hígado", f: "Punto de entrada de la vena porta, la arteria hepática y los nervios, y de salida de los conductos biliares" }
+    { e: "Vena porta hepática", o: "Forma la parte posterior de la tríada portal en el hilio hepático", f: "Aporta el 75-80 % del flujo sanguíneo al hígado, rico en nutrientes del tubo digestivo y el bazo" },
+    { e: "Porta hepática (hilio hepático)", o: "Fisura en la cara visceral del hígado", f: "Entrada de la vena porta y la arteria hepática; salida de la bilis" }
   ],
   "suprahepático": [
     { e: "Venas hepáticas (suprahepáticas)", o: "Drenan el hígado directamente en la vena cava inferior", f: "Retornan la sangre ya filtrada hacia la circulación sistémica" },
@@ -537,9 +573,10 @@ window.ANATOMIA = {
     { e: "Funciones", o: "Protección y amortiguación de la glándula en grasa perirrenal", f: "Sostén frente a presiones y movimientos respiratorios" }
   ],
   "ureter": [
-    { e: "Uréter", o: "Conducto muscular par de 25-30 cm, retroperitoneal, de la pelvis renal a la vejiga", f: "Conduce la orina por peristalsis" },
-    { e: "Porciones", o: "Abdominal (sobre el psoas), pélvica (cruza los vasos ilíacos) e intramural (trígono vesical)", f: "Trayecto anatómico de referencia" },
-    { e: "Estrechamientos fisiológicos", o: "Unión pieloureteral, cruce de los vasos ilíacos y unión ureterovesical", f: "Puntos donde se enclavan los cálculos" }
+    { e: "Uréter (uretero)", o: "Conducto muscular par de 25-30 cm, retroperitoneal, desde la pelvis renal (L2) sobre el psoas mayor hasta la vejiga", f: "Transporta la orina mediante ondas peristálticas" },
+    { e: "Estrechamientos fisiológicos", o: "Unión pieloureteral, cruce de los vasos ilíacos y unión ureterovesical", f: "Puntos donde se impactan los cálculos" },
+    { e: "Funciones", o: "Peristalsis independiente de la postura; trayecto intramural valvular que evita el reflujo", f: "Protege el riñón de la presión vesical" },
+    { e: "Importancia clínica", o: "Litiasis ureteral y cólico nefrítico; reflujo vesicoureteral", f: "El reflujo predispone a infecciones renales recurrentes" }
   ],
   "cisterna de quilo": [
     { e: "Cisterna de quilo (de Pecquet)", o: "Retroperitoneo, delante de L1-L2, a la derecha de la aorta y bajo el hiato aórtico", f: "Reservorio linfático que origina el conducto torácico" },
@@ -550,5 +587,369 @@ window.ANATOMIA = {
     { e: "Intestino delgado", o: "Región central e inferior del abdomen, del píloro a la válvula ileocecal, sostenido por el mesenterio", f: "Porción más larga del tubo digestivo (6-7 m)" },
     { e: "Segmentos", o: "Duodeno (25-30 cm, fijo), yeyuno (~2.5 m) e íleon (~3.5 m, con placas de Peyer)", f: "Digestión y absorción de nutrientes" },
     { e: "Adaptaciones y funciones", o: "Pliegues circulares, vellosidades y microvellosidades", f: "Digestión terminal y absorción de carbohidratos, proteínas y lípidos" }
+  ],
+  "mesenterio": [
+    { e: "Mesenterio", o: "Pliegue doble de peritoneo que une el yeyuno y el íleon a la pared posterior del abdomen", f: "Mantiene el intestino en su posición y facilita su movimiento" },
+    { e: "Contenido", o: "Arterias y venas mesentéricas, vasos y ganglios linfáticos, nervios", f: "Transporta vasos y nervios hacia el intestino" },
+    { e: "Estructuras relacionadas", o: "Peritoneo, yeyuno, íleon y arteria mesentérica superior", f: "Soporte y conexión del intestino delgado" }
+  ],
+  "peritoneo": [
+    { e: "Peritoneo", o: "Membrana serosa que recubre la cavidad abdominal y los órganos digestivos", f: "Protege y recubre los órganos abdominales" },
+    { e: "Partes", o: "Peritoneo parietal (pared abdominal), peritoneo visceral (superficie de los órganos) y cavidad peritoneal", f: "El líquido peritoneal lubrica y reduce la fricción entre vísceras" },
+    { e: "Funciones", o: "Lubricación, movimiento de las vísceras y soporte de vasos, nervios y linfáticos", f: "El mesenterio está formado por dos capas de peritoneo" }
+  ],
+  "yeyuno": [
+    { e: "Yeyuno", o: "Segunda porción del intestino delgado, entre el duodeno y el íleon, unido por el mesenterio", f: "Absorción de nutrientes y digestión química" },
+    { e: "Estructura", o: "Pliegues circulares, vellosidades y microvellosidades", f: "Aumentan la superficie de absorción" },
+    { e: "Funciones", o: "Absorbe aminoácidos, azúcares, vitaminas y minerales; mueve el contenido por peristalsis", f: "Transfiere los nutrientes a la circulación sanguínea y linfática" }
+  ],
+  "intestino medio": [
+    { e: "Intestino medio (embriología)", o: "Segmento del tubo digestivo irrigado por la arteria mesentérica superior, desde el duodeno distal hasta los dos tercios proximales del colon transverso", f: "Comprende yeyuno, íleon, ciego, apéndice, colon ascendente y transverso proximal" },
+    { e: "Funciones", o: "Digestión enzimática, absorción de nutrientes, agua y electrolitos; deshidratación inicial del contenido fecal", f: "Alberga tejido linfoide y microbiota comensal" },
+    { e: "Importancia clínica", o: "Malrotación intestinal y vólvulo del intestino medio; isquemia mesentérica aguda", f: "El compromiso de la arteria mesentérica superior afecta extensos segmentos" }
+  ],
+  "sigmoides": [
+    { e: "Sigmoides (colon sigmoideo)", o: "Segmento en «S» de ~40 cm, intraperitoneal y móvil, en la fosa ilíaca izquierda y pelvis menor", f: "Suspendido por el mesocolon sigmoide" },
+    { e: "Funciones", o: "Reservorio que moldea y deshidrata las heces; contracciones propulsivas para la defecación", f: "Inicia el reflejo de la defecación" },
+    { e: "Importancia clínica", o: "Enfermedad diverticular y diverticulitis; vólvulo sigmoideo", f: "Localización más habitual de divertículos; el vólvulo causa obstrucción mecánica" }
+  ],
+  "íleon": [
+    { e: "Íleon", o: "Tercer tramo del intestino delgado (~3.5 m), en el cuadrante inferior derecho; termina en el ciego", f: "Paredes más delgadas y pliegues menos marcados que el yeyuno" },
+    { e: "Estructura", o: "Placas de Peyer (agregados linfoides) en la mucosa", f: "Vigilancia inmunitaria de antígenos y microorganismos" },
+    { e: "Funciones", o: "Absorción de nutrientes residuales, agua y electrolitos; absorción de vitamina B12 y sales biliares", f: "Termina en la válvula ileocecal" },
+    { e: "Importancia clínica", o: "Enfermedad de Crohn (ileítis terminal); déficit de vitamina B12 y diarrea por sales biliares", f: "La resección del íleon terminal causa anemia megaloblástica" }
+  ],
+  "flanco": [
+    { e: "Flanco (región lateral o lumbar)", o: "Región topográfica lateral del abdomen, entre la línea medioclavicular y la línea axilar, derecha e izquierda", f: "Incluye músculos oblicuos, transverso, colon y bordes renales" },
+    { e: "Funciones", o: "Contención muscular, estabilidad del tronco y protección lateral de las vísceras", f: "Referencia clínica para palpación, dolor y abordajes laterales" },
+    { e: "Importancia clínica", o: "Dolor en el flanco (litiasis renal o ureteral, pielonefritis, colon); signo de Grey Turner", f: "La equimosis lumbar sugiere pancreatitis necrohemorrágica o rotura vascular" }
+  ],
+  "capitis": [
+    { e: "Capitis (cuero cabelludo)", o: "Tejidos blandos que cubren la bóveda craneal: piel, tejido conectivo denso, aponeurosis epicraneal, tejido areolar y pericranio (SCALP)", f: "Primera barrera mecánica y térmica de protección del cráneo" },
+    { e: "Funciones", o: "Densa red vascular y folículos pilosos", f: "Protección externa, termorregulación cefálica e inmunidad" },
+    { e: "Importancia clínica", o: "Laceraciones con sangrado profuso; espacio subaponeurótico («capa de peligro»)", f: "Facilita la propagación de infecciones o hematomas" }
+  ],
+  "cerebro": [
+    { e: "Cerebro", o: "Porción más grande del encéfalo, en las fosas craneales anterior y media, sobre la tienda del cerebelo", f: "Centro de las funciones cognitivas superiores" },
+    { e: "Estructura", o: "Dos hemisferios unidos por el cuerpo calloso; superficie de corteza cerebral", f: "Procesa información sensitiva y origina órdenes motoras" },
+    { e: "Funciones", o: "Pensamiento, lenguaje, memoria, planificación, percepción consciente", f: "Integración sensitivo-motora voluntaria" },
+    { e: "Importancia clínica", o: "Accidente cerebrovascular (isquemia o hemorragia); epilepsia y enfermedades neurodegenerativas", f: "Los déficits dependen del lóbulo afectado" }
+  ],
+  "coronilla": [
+    { e: "Coronilla (vértex)", o: "Región más alta de la bóveda craneal, en la parte media-posterior del cuero cabelludo", f: "Punto de referencia topográfica y craneométrica" },
+    { e: "Proyección profunda", o: "Porción superior de los lóbulos parietales y seno sagital superior", f: "Referencia de la línea media craneal en biomagnetismo" },
+    { e: "Importancia clínica", o: "Fontanela anterior del lactante (ligeramente por delante); traumatismos de vértex; alopecia", f: "Los golpes en la coronilla se transmiten hacia la columna cervical" }
+  ],
+  "hipocampo": [
+    { e: "Hipocampo", o: "Estructura bilateral de sustancia gris en el lóbulo temporal medial; parte del sistema límbico", f: "Se continúa con el fórnix hacia los cuerpos mamilares" },
+    { e: "Funciones", o: "Consolidación de la memoria declarativa (episódica y semántica)", f: "Navegación espacial y modulación emocional de los recuerdos" },
+    { e: "Importancia clínica", o: "Enfermedad de Alzheimer (atrofia temprana); epilepsia del lóbulo temporal y amnesia", f: "La esclerosis hipocampal es causa frecuente de epilepsia focal" }
+  ],
+  "nucleo acumbens": [
+    { e: "Núcleo accumbens", o: "Pequeña estructura bilateral en el prosencéfalo basal, en la unión de la cabeza del caudado y el putamen anterior", f: "Centro del sistema mesolímbico de recompensa" },
+    { e: "Funciones", o: "Motivación, placer, refuerzo positivo, saliencia y aprendizaje", f: "Puente entre el sistema límbico y el motor extrapiramidal" },
+    { e: "Importancia clínica", o: "Adicciones y trastornos por sustancias; depresión y anhedonia", f: "La dopamina en el accumbens refuerza la búsqueda de recompensa" }
+  ],
+  "nucleos basales": [
+    { e: "Núcleos basales (ganglios basales)", o: "Masas pares de sustancia gris profundas en los hemisferios, laterales al tálamo y alrededor de la cápsula interna", f: "Cuerpo estriado (caudado y putamen), globo pálido, subtalámico y sustancia negra" },
+    { e: "Funciones", o: "Modulan y suavizan el control motor voluntario; inician movimientos e inhiben los no deseados", f: "Aprendizaje procedimental, tono muscular y funciones cognitivo-emocionales" },
+    { e: "Importancia clínica", o: "Enfermedad de Parkinson; enfermedad de Huntington y trastornos del movimiento", f: "La lesión de la sustancia negra produce temblor, rigidez y bradicinesia" }
+  ],
+  "polígono de willis": [
+    { e: "Polígono de Willis (círculo arterial cerebral)", o: "Anillo arterial en la base del cerebro, en la cisterna interpeduncular, alrededor del quiasma óptico", f: "Anastomosis entre el sistema carotídeo y el vertebrobasilar" },
+    { e: "Funciones", o: "Vía de circulación colateral esencial para el encéfalo", f: "Compensa la obstrucción de carótidas o vertebrales" },
+    { e: "Importancia clínica", o: "Aneurismas y hemorragia subaracnoidea; variaciones anatómicas", f: "La hipoplasia de segmentos reduce la compensación ante un infarto" }
+  ],
+  "suprasensorial": [
+    { e: "Suprasensorial (áreas de asociación)", o: "Corteza de asociación parieto-temporo-occipital y prefrontal dorsolateral", f: "Integran múltiples modalidades sensoriales simultáneas" },
+    { e: "Funciones", o: "Construcción de una percepción coherente del entorno y del propio cuerpo", f: "En biomagnetismo, punto de referencia en la parte alta del cráneo" },
+    { e: "Importancia clínica", o: "Agnosias y síndrome de negligencia por daño en cortezas de asociación", f: "Se usa junto al eje hipofisario/pineal en protocolos de rastreo" }
+  ],
+  "tálamo": [
+    { e: "Tálamo", o: "Masa ovalada par de sustancia gris en el diencéfalo, a cada lado del tercer ventrículo y sobre el hipotálamo", f: "Conectado por la adherencia intertalámica" },
+    { e: "Funciones", o: "Estación de relevo sensorial y motora del sistema nervioso central", f: "Regula conciencia, atención, alerta y ciclo sueño-vigilia" },
+    { e: "Importancia clínica", o: "Dolor talámico (síndrome de Déjerine-Roussy); alteraciones de la conciencia y temblor", f: "Lesiones bilaterales graves producen somnolencia o coma" }
+  ],
+  "borde calloso (der./izq.)": [
+    { e: "Borde calloso (der./izq.)", o: "Zona peritrabecular y marginal que rodea la cara superior y los bordes laterales del cuerpo calloso", f: "Interfaz entre el cuerpo calloso y el sistema límbico" },
+    { e: "Funciones", o: "Conecta la corteza cingulada con las fibras comisurales", f: "Modulación emocional, atención dirigida, dolor y memoria" },
+    { e: "Importancia clínica", o: "Alteraciones motivacionales y de atención (apatía, abulia)", f: "Se usa en el rastreo topográfico de la línea media superior" }
+  ],
+  "cisura media": [
+    { e: "Cisura media (fisura longitudinal cerebral)", o: "Gran hendidura vertical y medial que divide el cerebro en dos hemisferios", f: "Contiene la hoz del cerebro, los senos sagitales y las arterias cerebrales anteriores" },
+    { e: "Fondo", o: "Cuerpo calloso", f: "Separa ambos hemisferios y sostiene el drenaje venoso medial" },
+    { e: "Importancia clínica", o: "Meningiomas de la hoz y hematomas interhemisféricos", f: "Comprimen la cara medial de los lóbulos frontal y parietal" }
+  ],
+  "cisura rolando": [
+    { e: "Cisura de Rolando (surco central)", o: "Surco profundo de la cara superolateral que desciende hacia la cisura de Silvio", f: "Frontera entre el lóbulo frontal (motor) y el parietal (somatosensorial)" },
+    { e: "Funciones", o: "Separa la corteza motora primaria (giro precentral) de la somatosensorial (giro poscentral)", f: "Aloja el homúnculo motor y el sensorial" },
+    { e: "Importancia clínica", o: "Referencia neuroquirúrgica (mapeo cortical); eventos cerebrovasculares", f: "Un infarto en la zona produce hemiparesia o pérdida sensitiva contralateral" }
+  ],
+  "cisura silvio": [
+    { e: "Cisura de Silvio (surco lateral)", o: "Surco más largo y profundo de la cara lateral del cerebro", f: "Separa los lóbulos frontal y parietal del temporal" },
+    { e: "Estructuras profundas", o: "Lóbulo de la ínsula y trayecto de la arteria cerebral media", f: "Áreas del lenguaje: Broca y Wernicke en la región perisilviana" },
+    { e: "Importancia clínica", o: "Aneurismas y ACV de la arteria cerebral media; afasias", f: "Lesiones perisilvianas del hemisferio dominante afectan el lenguaje" }
+  ],
+  "cuerpo calloso": [
+    { e: "Cuerpo calloso", o: "Mayor comisura de sustancia blanca (~200 millones de axones), en el fondo de la fisura longitudinal", f: "Comunicación interhemisférica rápida y bidireccional" },
+    { e: "Porciones", o: "Pico (rostrum), rodilla, cuerpo (tronco) y esplenio (rodete)", f: "Integra información motora, sensorial y cognitiva" },
+    { e: "Importancia clínica", o: "Síndrome de desconexión callosa (callosotomía o agenesia)", f: "Se pierde la transferencia de información entre hemisferios" }
+  ],
+  "frontoparietal": [
+    { e: "Región frontoparietal", o: "Zona de transición entre el lóbulo frontal posterior y el parietal anterior", f: "Red de control ejecutivo frontoparietal" },
+    { e: "Funciones", o: "Atención dirigida, memoria de trabajo, flexibilidad cognitiva y planificación motora", f: "Coordinación sensoriomotora" },
+    { e: "Importancia clínica", o: "Apraxia ideomotora; alteraciones ejecutivas y atencionales", f: "Dificultad para planificar gestos sin parálisis" }
+  ],
+  "parietal (der.) posterior": [
+    { e: "Parietal derecho posterior", o: "Porción posterior del lóbulo parietal derecho, tras el surco poscentral", f: "Corteza de asociación multimodal" },
+    { e: "Funciones", o: "Percepción espacial tridimensional y mapa del propio cuerpo", f: "Atención espacial del hemicuerpo contralateral" },
+    { e: "Importancia clínica", o: "Heminegligencia espacial izquierda y apraxia constructiva", f: "Dificulta copiar dibujos y reconocer el hemicuerpo izquierdo" }
+  ],
+  "parietal inf (der.)": [
+    { e: "Parietal inferior derecho", o: "Porción inferior del lóbulo parietal derecho, bajo el surco intraparietal y detrás de la cisura de Silvio", f: "Comprende los giros supramarginal y angular" },
+    { e: "Funciones", o: "Atención espacial bilateral, integración multisensorial y prosodia emocional", f: "Reconocimiento de gestos y relaciones geométricas" },
+    { e: "Importancia clínica", o: "Desorientación espacial y negligencia contralateral", f: "El daño vascular o tumoral altera la atención al lado izquierdo" }
+  ],
+  "tallo": [
+    { e: "Tallo encefálico (tronco cerebral)", o: "Estructura cilíndrica en la fosa craneal posterior, delante del cerebelo y bajo el diencéfalo", f: "Conecta los hemisferios con la médula espinal" },
+    { e: "Porciones", o: "Mesencéfalo, puente (protuberancia) y bulbo raquídeo", f: "Contiene los núcleos de los pares craneales III al XII" },
+    { e: "Funciones", o: "Control de funciones vitales: respiración, frecuencia cardíaca, presión arterial, deglución, tos y vómito", f: "Autopista de vías sensitivas ascendentes y motoras descendentes" },
+    { e: "Importancia clínica", o: "Compresión y herniación del tronco por hipertensión intracraneal", f: "Compromete de forma grave la respiración y la conciencia" }
+  ],
+  "tallo parietal": [
+    { e: "Tallo parietal (radiaciones parietales)", o: "Fibras de sustancia blanca que unen el tálamo con la corteza parietal", f: "Vías ascendentes y descendentes de proyección" },
+    { e: "Funciones", o: "Conduce la información somatosensorial al giro poscentral", f: "Devuelve señales corticales hacia centros subcorticales" },
+    { e: "Importancia clínica", o: "Hemihipoestesia contralateral", f: "Una lesión vascular o desmielinizante interrumpe las señales sensitivas" }
+  ],
+  "adenohipófisis": [
+    { e: "Adenohipófisis (hipófisis anterior)", o: "Lóbulo anterior de la hipófisis, en la silla turca del esfenoides, bajo el hipotálamo y el quiasma óptico", f: "Origen epitelial (bolsa de Rathke); conectada por el sistema porta hipofisario" },
+    { e: "Funciones", o: "Secreta GH, prolactina, TSH, ACTH, FSH y LH", f: "Regula el crecimiento, el tiroides, las suprarrenales y las gónadas" },
+    { e: "Importancia clínica", o: "Adenomas hipofisarios y alteraciones hormonales", f: "Comprimen el quiasma óptico y alteran la visión" }
+  ],
+  "antecuerno": [
+    { e: "Antecuerno (asta anterior del ventrículo lateral)", o: "En el interior del lóbulo frontal, por delante del agujero de Monro", f: "Limitado por el cuerpo calloso, el septum pellucidum y la cabeza del caudado" },
+    { e: "Funciones", o: "Parte del sistema ventricular; conduce líquido cefalorraquídeo", f: "Punto topográfico de la región frontal superior lateral en biomagnetismo" },
+    { e: "Importancia clínica", o: "Dilatación ventricular y hidrocefalia", f: "Referencia en imagen y cirugía" }
+  ],
+  "cortex prefrontal (der.)": [
+    { e: "Córtex prefrontal derecho", o: "Porción anterior de la corteza frontal derecha, por delante de las áreas motora y premotora", f: "Áreas dorsolateral, ventromedial y orbitofrontal derechas" },
+    { e: "Funciones", o: "Autorregulación emocional, control de impulsos, atención sostenida", f: "Percepción del riesgo, cognición social, empatía y flexibilidad" },
+    { e: "Importancia clínica", o: "Alteraciones conductuales y del control emocional", f: "Lesiones traumáticas o vasculares frontales" }
+  ],
+  "cortex prefrontal (izq.)": [
+    { e: "Córtex prefrontal izquierdo", o: "Porción anterior de la corteza frontal izquierda, por delante del área premotora y de Broca", f: "Áreas dorsolateral y orbitofrontal izquierdas" },
+    { e: "Funciones", o: "Planificación lógica y secuencial, lenguaje interior y memoria de trabajo verbal", f: "Resolución analítica de problemas y regulación del estado de ánimo" },
+    { e: "Importancia clínica", o: "Déficits del lenguaje y de la ejecución", f: "Alteración de la planificación y el razonamiento" }
+  ],
+  "corteza cerebral": [
+    { e: "Corteza cerebral", o: "Capa externa de sustancia gris de 2-4 mm que recubre ambos hemisferios", f: "Plegada en giros y surcos; neocorteza de seis capas" },
+    { e: "Funciones", o: "Sede de la conciencia, la percepción sensorial elaborada y el control motor voluntario", f: "Lenguaje, memoria, razonamiento y personalidad" },
+    { e: "Distribución", o: "Lóbulos frontal, parietal, temporal, occipital e ínsula", f: "Cada lóbulo con funciones especializadas" }
+  ],
+  "craneal": [
+    { e: "Región craneal (neurocráneo)", o: "Bóveda y base del cráneo; 8 huesos: frontal, 2 parietales, 2 temporales, occipital, esfenoides y etmoides", f: "Envuelve las meninges y el encéfalo" },
+    { e: "Funciones", o: "Protección mecánica rígida del encéfalo y de los vasos intracraneales", f: "Protege los órganos sensoriales de la cabeza" },
+    { e: "Importancia clínica", o: "Traumatismo cráneo-encefálico y fracturas", f: "Compromiso de estructuras intracraneales" }
+  ],
+  "frontal (der.)": [
+    { e: "Frontal derecho", o: "Mitad derecha del lóbulo frontal, detrás del hueso frontal y delante de la cisura de Rolando", f: "Sobre la fosa craneal anterior derecha" },
+    { e: "Funciones", o: "Motricidad voluntaria del hemicuerpo izquierdo (giro precentral)", f: "Atención visoespacial, regulación emocional y control conductual" },
+    { e: "Importancia clínica", o: "Lesiones motoras contralaterales y alteraciones conductuales", f: "Déficit de atención espacial" }
+  ],
+  "frontal( izq.)": [
+    { e: "Frontal izquierdo", o: "Mitad izquierda del lóbulo frontal, delante de la cisura de Rolando", f: "Hemisferio dominante en la mayoría de las personas" },
+    { e: "Funciones", o: "Motricidad voluntaria del hemicuerpo derecho; producción del lenguaje articulado", f: "Aloja el área de Broca y la planificación verbal" },
+    { e: "Importancia clínica", o: "Afasia motora (Broca) y hemiparesia derecha", f: "Lesiones vasculares o tumorales frontales" }
+  ],
+  "frontopolo": [
+    { e: "Frontopolo (polo frontal)", o: "Extremo más anterior y redondeado de cada hemisferio (área 10 de Brodmann)", f: "Apoyado sobre la lámina orbitaria del frontal" },
+    { e: "Funciones", o: "Metacognición, multitarea y planificación a largo plazo", f: "Región más evolucionada del cerebro humano" },
+    { e: "Importancia clínica", o: "Alteraciones de la conciencia de sí mismo y del juicio", f: "Síndromes frontales por lesión frontopolar" }
+  ],
+  "hipotálamo": [
+    { e: "Hipotálamo", o: "Región del diencéfalo bajo el tálamo; suelo y paredes inferiores del tercer ventrículo", f: "Puente entre el sistema nervioso y el endocrino" },
+    { e: "Funciones", o: "Homeostasis: temperatura, hambre, saciedad, sed, sueño y ritmos circadianos", f: "Hormonas liberadoras e inhibidoras para la hipófisis" },
+    { e: "Otras funciones", o: "Sintetiza oxitocina y vasopresina (ADH)", f: "Regulación del sistema nervioso autónomo" },
+    { e: "Importancia clínica", o: "Alteraciones neuroendocrinas por lesiones hipotalámicas", f: "Disfunción hídrica, térmica y del apetito" }
+  ],
+  "lóbulo prefrontal": [
+    { e: "Lóbulo prefrontal (corteza prefrontal bilateral)", o: "Parte anterior del lóbulo frontal de ambos hemisferios, detrás de la frente y delante de las áreas motoras", f: "Funciones ejecutivas de alto nivel" },
+    { e: "Funciones", o: "Planificación, toma de decisiones, razonamiento abstracto y control inhibitorio", f: "Memoria de trabajo, personalidad y conducta social" },
+    { e: "Importancia clínica", o: "Síndrome prefrontal y alteraciones del carácter", f: "Déficits ejecutivos tras lesiones frontales" }
+  ],
+  "lóbulo prefrontal (der.)": [
+    { e: "Lóbulo prefrontal derecho", o: "Región anterior del lóbulo frontal del hemisferio derecho, detrás del hueso frontal", f: "Corteza prefrontal derecha" },
+    { e: "Funciones", o: "Regulación emocional, control inhibitorio y atención sostenida", f: "Interpretación de claves sociales y evaluación de riesgos" },
+    { e: "Importancia clínica", o: "Impulsividad y desinhibición conductual", f: "Alteración de la cognición social" }
+  ],
+  "lóbulo prefrontal (izq.)": [
+    { e: "Lóbulo prefrontal izquierdo", o: "Región anterior del lóbulo frontal del hemisferio izquierdo, detrás del hueso frontal", f: "Corteza prefrontal izquierda" },
+    { e: "Funciones", o: "Planificación verbal y secuencial, razonamiento lógico", f: "Memoria de trabajo e iniciativa conductual" },
+    { e: "Importancia clínica", o: "Alteraciones del lenguaje y la planificación", f: "Lesiones por infarto o traumatismo" }
+  ],
+  "mácula": [
+    { e: "Mácula (mácula lútea)", o: "Zona ovalada y amarillenta en el centro posterior de la retina, temporal al disco óptico", f: "En su centro está la fóvea central" },
+    { e: "Funciones", o: "Visión central de alta resolución: leer, conducir, reconocer rostros y colores", f: "Discriminación de detalles finos" },
+    { e: "Importancia clínica", o: "Degeneración macular y edema macular", f: "Causa pérdida de la visión central" }
+  ],
+  "macula (der.,izq.)": [
+    { e: "Mácula derecha e izquierda", o: "Estructuras retinianas pares en el polo posterior de ambos globos oculares", f: "Proyectadas sobre la parte profunda de la órbita" },
+    { e: "Funciones", o: "Visión central binocular, estereopsis y discriminación cromática", f: "Alineación de la mirada fina" },
+    { e: "Importancia clínica", o: "Alteraciones binoculars por lesión macular", f: "Pérdida de detalles finos y percepción de profundidad" }
+  ],
+  "quiasma": [
+    { e: "Quiasma óptico", o: "Estructura en «X» en la base del cerebro, delante del hipotálamo y sobre la silla turca", f: "Convergencia de los dos nervios ópticos" },
+    { e: "Funciones", o: "Cruce parcial de las fibras nasales para la visión binocular", f: "Ambos hemisferios reciben imágenes combinadas de ambos ojos" },
+    { e: "Importancia clínica", o: "Compresión por adenoma hipofisario; hemianopsia bitemporal", f: "Lesiones del quiasma alteran el campo visual" }
+  ],
+  "seno frontal": [
+    { e: "Seno frontal", o: "Cavidades neumáticas pares dentro del hueso frontal, detrás de los arcos superciliares", f: "Separadas por un tabique óseo" },
+    { e: "Funciones", o: "Aligeran el cráneo, contribuyen a la resonancia de la voz", f: "Humidifican y calientan el aire inspirado" },
+    { e: "Importancia clínica", o: "Sinusitis frontal y traumatismos", f: "Amortiguador en traumatismos frontales" }
+  ],
+  "seno frontal (izq.)": [
+    { e: "Seno frontal izquierdo", o: "Cavidad neumática de la mitad izquierda del hueso frontal, sobre la órbita y ceja izquierda", f: "Separado del derecho por un tabique óseo" },
+    { e: "Funciones", o: "Humidificación y calentamiento del aire, aligeramiento óseo", f: "Resonancia vocal del lado izquierdo" },
+    { e: "Importancia clínica", o: "Sinusitis y colecciones del seno", f: "Referencia en cirugía endoscópica" }
+  ],
+  "angulo": [
+    { e: "Angulo", o: "Punto y región ósea donde el cuerpo horizontal de la mandíbula se encuentra con su rama ascendente vertical, ubicado en la parte posterolateral e inferior de la mejilla, justo por debajo y delante del lóbulo de la oreja.…", f: "Proporciona soporte estructural al tercio inferior del rostro y actúa como palanca mecánica fundamental para la masticación y el cierre potente de la boca." },
+    { e: "Importancia clínica", o: "Fracturas mandibulares y disfunción de ATM: Es una de las zonas más frecuentes de fractura ante traumatismos faciales; además, suele presentar dolor o tensión muscular en casos de bruxismo o trastornos temporomandibulares.", f: "—" }
+  ],
+  "canto del ojo": [
+    { e: "Canto del ojo", o: "Son las dos esquinas o ángulos donde se unen el párpado superior y el párpado inferior: el canto medial (interno), cercano a la raíz de la nariz y al saco lagrimal, y el canto lateral (externo), próximo al hueso cigomático.", f: "Mantienen la forma, tensión y alineación de la hendidura palpebral, protegiendo la superficie ocular y dirigiendo la película lagrimal hacia el punto y conducto lagrimal en el canto medial." },
+    { e: "Importancia clínica", o: "Dacriocistitis y lesiones canthales: El canto medial es un punto clave en la obstrucción o infección del sistema lagrimal; además, las laceraciones en esta zona requieren reparación cuidadosa para evitar epífora (lagrimeo crónico).", f: "—" }
+  ],
+  "comisura": [
+    { e: "Comisura", o: "Es el ángulo lateral de la boca donde se unen el labio superior y el labio inferior, situado sobre el modiolo (nodo muscular donde convergen fibras del orbicular de los labios, buccinador y elevadores/depresores).", f: "Permite la apertura, cierre y sellado hermético de la cavidad oral, fundamentales para la masticación, la deglución, la fonación y las expresiones faciales (como la sonrisa)." },
+    { e: "Importancia clínica", o: "Queilitis angular (boqueras) y parálisis facial: La inflamación o infección fúngica/bacteriana de la comisura causa fisuras dolorosas; su caída unilateral es un signo clásico de parálisis del nervio facial (VII par) o evento cerebrovascular.", f: "—" }
+  ],
+  "conducto lacrimal": [
+    { e: "Conducto lacrimal", o: "Conducto membranoso y óseo que desciende desde el saco lagrimal (ubicado en la fosa lagrimal de la órbita medial) a través del hueso maxilar hasta desembocar en el meato inferior de la cavidad nasal.", f: "Drena el exceso de lágrimas desde la superficie ocular hacia la nariz, manteniendo un equilibrio adecuado de lubricación sin desbordamiento." },
+    { e: "Importancia clínica", o: "Obstrucción nasolagrimal (epífora): Frecuente en recién nacidos y adultos mayores; impide el drenaje normal provocando lagrimeo constante y riesgo de infecciones del saco lagrimal (dacriocistitis).", f: "—" }
+  ],
+  "cuerda bucal": [
+    { e: "Cuerda bucal", o: "Aunque coloquialmente se les llama «cuerdas bucales», su término anatómico correcto es cuerdas vocales (pliegues vocales). Se ubican en el interior de la laringe (no en la boca),…", f: "Vibran al pasar el aire espirado para producir la fonación (voz), y se cierran durante la deglución para proteger las vías respiratorias inferiores de la aspiración de alimentos o líquidos." },
+    { e: "Importancia clínica", o: "Disfonía, nódulos y laringitis: El uso excesivo de la voz, el reflujo o las infecciones virales inflaman las cuerdas vocales generando ronquera o afonía.", f: "—" }
+  ],
+  "dentadura": [
+    { e: "Dentadura", o: "Conjunto completo de piezas dentales implantadas en los procesos alveolares del maxilar superior y la mandíbula, organizadas en dos arcos (superior e inferior): incisivos, caninos, premolares y molares.", f: "Realiza la masticación mecánica (corte, desgarro y trituración de alimentos), contribuye a la articulación del habla y mantiene la dimensión vertical y estética facial." },
+    { e: "Importancia clínica", o: "Caries, enfermedad periodontal y maloclusión: La pérdida o desalineación de piezas altera la digestión inicial, favorece infecciones sistémicas y sobrecarga la articulación temporomandibular.", f: "—" }
+  ],
+  "dental": [
+    { e: "Dental", o: "Estructura mineralizada dura alojada en el alvéolo dentario. Se compone de corona (visible, cubierta de esmalte), cuello y raíz (fijada por el ligamento periodontal y cubierta de cemento), con dentina interna y una cámara pulpar central con vasos y nervios.", f: "Participa en la fragmentación mecánica de los alimentos y transmite estímulos de presión, temperatura y dolor a través de su pulpa e inervación trigeminal." },
+    { e: "Importancia clínica", o: "Pulpitis y absceso dental: Las caries profundas que alcanzan la pulpa generan dolor intenso y pueden propagar infecciones hacia el maxilar, la mandíbula o los espacios profundos de la cara y el cuello.", f: "—" }
+  ],
+  "glándula palatina": [
+    { e: "Glándula palatina", o: "Conjunto de numerosas glándulas salivales menores de tipo mucoso situadas en la submucosa del paladar duro posterior y del paladar blando.", f: "Secretan saliva rica en mucina de manera continua para lubricar el paladar, proteger la mucosa oral y facilitar la formación y deslizamiento del bolo alimenticio durante la deglución." },
+    { e: "Importancia clínica", o: "Tumores de glándulas salivales menores: El paladar es el sitio más común de neoplasias de glándulas salivales menores (como el adenoma pleomorfo).", f: "—" }
+  ],
+  "glándula salivar": [
+    { e: "Glándula salivar", o: "Estructuras exocrinas distribuidas alrededor de la cavidad oral. Se dividen en tres pares mayores (parótidas, submandibulares y sublinguales) y cientos de glándulas menores en labios, mejillas, paladar y lengua.", f: "Producen y secretan saliva, esencial para humedecer la mucosa oral, iniciar la digestión enzimática de los almidones (amilasa salival), proteger los dientes (amortiguación de pH y calcio) y defender frente a bacterias (lisozima, IgA)." },
+    { e: "Importancia clínica", o: "Sialolitiasis y xerostomía: La formación de cálculos obstruye los conductos provocando dolor e hinchazón al comer; la disminución de saliva (boca seca) favorece caries e infecciones orales.", f: "—" }
+  ],
+  "hueco maxilar": [
+    { e: "Hueco maxilar", o: "Cavidad neumática par más grande de los senos paranasales, con forma piramidal, excavada dentro del cuerpo del hueso maxilar superior, por debajo de la órbita y por encima de las raíces de los molares y premolares superiores.", f: "Aligera el peso del cráneo facial, calienta y humidifica el aire inspirado, contribuye a la resonancia de la voz y amortigua golpes en la mejilla." },
+    { e: "Importancia clínica", o: "Sinusitis maxilar y origen odontogénico: Su suelo está muy cerca de las raíces dentales superiores, por lo que una infección molar puede extenderse fácilmente hacia el seno maxilar.", f: "—" }
+  ],
+  "labio": [
+    { e: "Labio", o: "Pliegues musculomembranosos móviles que delimitan la abertura oral. Están formados por el músculo orbicular de la boca, revestidos externamente por piel, internamente por mucosa y unidos por la zona de transición rojiza (bermellón).", f: "Cierran la boca durante la masticación y deglución, intervienen en la succión, permiten articular consonantes bilabiales y labiodentales (*p, b, m, f, v*) y expresan emociones." },
+    { e: "Importancia clínica", o: "Herpes labial, queilitis y labio leporino: Zona sensible a infecciones virales (VHS-1), daño solar crónico (queilitis actínica) y alteraciones congénitas del desarrollo facial.", f: "—" }
+  ],
+  "labio (sup)": [
+    { e: "Labio (sup)", o: "Pliegue musculomucoso superior de la boca, extendido desde la base de la nariz hasta la hendidura oral. En su línea media presenta un surco vertical denominado filtrum y el arco de Cupido en el bermellón.", f: "Proporciona sellado oral anterior, participa en la pronunciación de sonidos bilabiales y labiodentales, y define la estética de la sonrisa y el tercio inferior del rostro." },
+    { e: "Importancia clínica", o: "Fisura labial (labio leporino) y triángulo de peligro: Es la ubicación más común de fisuras faciales congénitas; además, infecciones en el labio superior pueden drenar hacia el seno cavernoso por las venas faciales sin válvulas.", f: "—" }
+  ],
+  "lengua (izq.)": [
+    { e: "Lengua (izq.)", o: "Hemicuerpo izquierdo de la lengua, separado de la mitad derecha por el tabique fibroso lingual medio. Está inervado motoramente por el nervio hipogloso izquierdo y sensitivamente por el trigémino y el nervio facial (cuerda del tímpano) en sus dos tercios anter…", f: "Contribuye de forma simétrica al empuje del bolo alimenticio, la pronunciación precisa y la percepción gustativa y táctil del lado izquierdo de la boca." },
+    { e: "Importancia clínica", o: "Lesiones laterales e inervación unilateral: Los bordes laterales de la lengua son zonas frecuentes de traumatismo dental o lesiones neoplásicas; la atrofia o desviación hacia la izquierda indica afectación del nervio hipogloso izquierdo.", f: "—" }
+  ],
+  "lunar": [
+    { e: "Lunar", o: "Lesión cutánea benigna formada por una agrupación localizada de melanocitos (células productoras de melanina) en la epidermis o la dermis de la piel facial.", f: "No cumple una función fisiológica esencial; representa una variación localizada de pigmentación cutánea. *(En biomagnetismo, un lunar en el rostro suele considerarse como referencia cutánea de rastreo).*" },
+    { e: "Importancia clínica", o: "Vigilancia dermatológica (regla ABCDE): En la cara, por la exposición solar crónica, debe vigilarse cualquier cambio en Asimetría, Bordes, Color, Diámetro o Evolución para descartar melanoma.", f: "—" }
+  ],
+  "malar": [
+    { e: "Malar", o: "Hueso par, compacto e irregular que forma la prominencia de la mejilla y parte del suelo y pared lateral de la órbita ocular. Se articula con los huesos frontal, temporal, maxilar y esfenoides.", f: "Da forma y proyección lateral al rostro, protege el globo ocular y sirve de inserción al músculo masetero para la masticación." },
+    { e: "Importancia clínica", o: "Fractura del complejo cigomático-malar: Frecuente en traumatismos faciales directos; puede causar hundimiento del pómulo, visión doble (diplopía) y adormecimiento de la mejilla por lesión del nervio infraorbitario.", f: "—" }
+  ],
+  "mandíbula": [
+    { e: "Mandíbula", o: "Es el hueso más grande, fuerte y el único hueso móvil del cráneo facial. Tiene forma de herradura (cuerpo horizontal) con dos ramas ascendentes que se articulan con el hueso temporal formando la articulación temporomandibular (ATM).", f: "Sostiene los dientes inferiores, permite los movimientos de apertura, cierre, protrusión y lateralidad para la masticación y el habla, e inserta los músculos masticatorios y del suelo de la boca." },
+    { e: "Importancia clínica", o: "Trastornos de ATM, bruxismo y luxaciones: El dolor mandibular, chasquidos articulares o limitación de apertura son comunes en el estrés o mala oclusión; los golpes frontales suelen causar fracturas en el cuerpo o los cóndilos.", f: "—" }
+  ],
+  "maxilar (inf)": [
+    { e: "Maxilar (inf)", o: "Término clásico para la mandíbula, situada en el tercio inferior del rostro y unida al cráneo a través de las articulaciones temporomandibulares (ATM).", f: "Aloja la arcada dental inferior y ejecuta la mecánica principal de trituración de los alimentos junto con los músculos masticatorios." },
+    { e: "Importancia clínica", o: "Patología articular y fracturas: Zona clave en odontología, ortodoncia y cirugía maxilofacial para corregir maloclusiones, fracturas o quistes mandibulares.", f: "—" }
+  ],
+  "maxilar (sup)": [
+    { e: "Maxilar (sup)", o: "Hueso par y central del esqueleto facial medio que se fusiona en la línea media. Forma el techo de la boca (paladar duro), el suelo de las órbitas, las paredes laterales de la cavidad nasal y aloja en su interior al seno maxilar.", f: "Sostiene los dientes superiores, estructura la parte media del rostro y distribuye las fuerzas masticatorias hacia la base del cráneo." },
+    { e: "Importancia clínica", o: "Fracturas de Le Fort y sinusitis: Traumatismos faciales severos pueden fracturar este hueso comprometiendo la mordida y las órbitas; las infecciones dentales superiores pueden perforar hacia el seno maxilar.", f: "—" }
+  ],
+  "maxilar superior (der.)": [
+    { e: "Maxilar superior (der.)", o: "Mitad derecha del hueso maxilar superior, situada por debajo de la órbita derecha, lateral a la fosa nasal derecha y por encima de la arcada dental superior derecha.", f: "Sostiene los dientes superiores derechos, aloja el seno maxilar derecho y canaliza el nervio infraorbitario derecho (sensibilidad de la mejilla y labio superior derecho)." },
+    { e: "Importancia clínica", o: "Sinusitis maxilar derecha y neuralgia: El dolor localizado bajo el ojo derecho o en los molares superiores derechos suele originarse en el seno maxilar derecho o en raíces dentales del mismo lado.", f: "—" }
+  ],
+  "mejilla": [
+    { e: "Mejilla", o: "Pared lateral blanda de la cavidad oral y región central lateral de la cara. Está formada por piel, tejido subcutáneo (incluyendo la bolsa adiposa de Bichat), el músculo buccinador y mucosa oral interna.", f: "Mantiene el alimento entre las arcadas dentales durante la masticación, ayuda a soplar o succionar y participa en la expresión facial." },
+    { e: "Importancia clínica", o: "Aftas, mordedura crónica y parotiditis: La mucosa interna sufre frecuentemente lesiones por fricción dental; el aumento de volumen externo puede reflejar infecciones dentales o inflamación de la glándula parótida.", f: "—" }
+  ],
+  "mentón": [
+    { e: "Mentón", o: "Prominencia ósea y cutánea anterior en la línea media inferior de la mandíbula (sínfisis y protuberancia mentoniana), cubierta por el músculo mentoniano.", f: "Otorga proyección y equilibrio estético al tercio inferior del rostro, sirve de inserción muscular para elevar y evertir el labio inferior y resiste fuerzas de impacto frontal." },
+    { e: "Importancia clínica", o: "Traumatismos indirectos: Un golpe directo en el mentón transmite fuerza hacia atrás pudiendo fracturar los cóndilos mandibulares cerca de la oreja.", f: "—" }
+  ],
+  "mordida": [
+    { e: "Mordida", o: "Relación de contacto y encaje dinámico entre los dientes de la arcada superior (maxilar) y la arcada inferior (mandíbula) cuando se cierra la boca.", f: "Distribuye de manera equilibrada las fuerzas de masticación, protege las encías y los dientes del desgaste excesivo y mantiene la estabilidad de la articulación temporomandibular (ATM)." },
+    { e: "Importancia clínica", o: "Maloclusión y bruxismo: Una mordida desalineada genera desgaste dental prematuro, dolores de cabeza, tensión cervical y disfunción de la ATM.", f: "—" }
+  ],
+  "nariz": [
+    { e: "Nariz", o: "Estructura piramidal situada en el centro del rostro, formada por un esqueleto superior óseo (huesos nasales) y un armazón inferior cartilaginoso (cartílagos laterales y alares), dividida internamente en dos fosas nasales por el tabique nasal.", f: "Permite el ingreso del aire respiratorio filtrándolo, calentándolo y humidificándolo; además, alberga el epitelio olfatorio en su techo para el sentido del olfato y actúa como cámara de resonancia vocal." },
+    { e: "Importancia clínica", o: "Desviación septal, rinitis y epistaxis: La obstrucción nasal dificulta la respiración y el sueño; el plexo vascular anterior (de Kiesselbach) es el origen más común de los sangrados nasales.", f: "—" }
+  ],
+  "nervio facial": [
+    { e: "Nervio facial", o: "Nervio craneal mixto que nace en el puente (protuberancia), atraviesa el hueso temporal (conducto facial) y emerge por el foramen estilomastoideo, penetrando en la glándula parótida donde se divide en cinco ramas principales hacia los músculos de la cara.", f: "Motora: Controla todos los músculos de la expresión facial (cerrar ojos, sonreír, fruncir el ceño). Sensitiva/Especial: Recoge el gusto de los dos tercios anteriores de la lengua." },
+    { e: "Importancia clínica", o: "Parálisis de Bell: Inflamación aguda del nervio que produce parálisis repentina de un lado del rostro (incapacidad para cerrar el ojo, caída de la comisura labial y pérdida del gusto anterior).", f: "—" }
+  ],
+  "nervio facial (der./izq.)": [
+    { e: "Nervio facial (der./izq.)", o: "Par bilateral del VII par craneal que se distribuye de forma simétrica hacia la hemicara derecha e izquierda tras atravesar la respectiva glándula parótida.", f: "Asegura la simetría facial, la oclusión ocular bilateral protectora, la expresión emocional equilibrada y la secreción lagrimal y salival en ambos lados." },
+    { e: "Importancia clínica", o: "Asimetría diagnóstica: Evaluar ambos lados permite diferenciar una parálisis facial periférica (afecta toda la hemicara, incluida la frente) de una central (como un ACV, donde suele conservarse el movimiento de la frente).", f: "—" }
+  ],
+  "nervio trigémino": [
+    { e: "Nervio trigémino", o: "Es el nervio craneal sensitivo más grande; nace en el puente y forma el ganglio de Gasser, desde donde se divide en tres ramas: oftálmica (V1) (frente y ojo), maxilar (V2) (mejilla, labio superior y dientes superiores) y mandibular (V3) (mandíbula,…", f: "Sensitiva: Transmite casi toda la sensibilidad táctil, térmica y dolorosa de la cara, córnea, mucosas y dientes. Motora (rama V3): Controla los músculos de la masticación (masetero, temporal y pterigoideos)." },
+    { e: "Importancia clínica", o: "Neuralgia del trigémino: Trastorno doloroso severo caracterizado por descargas eléctricas breves e intensas en la cara, desencadenadas incluso por estímulos leves como hablar, masticar o tocarse.", f: "—" }
+  ],
+  "ojo (der./izq.)": [
+    { e: "Ojo (der./izq.)", o: "Par de globos oculares alojados simétricamente en las órbitas derecha e izquierda, controlados por seis músculos extraoculares cada uno.", f: "Permiten la visión binocular y estereoscópica (percepción de profundidad y distancia), fusionando las imágenes de ambos ojos en la corteza visual." },
+    { e: "Importancia clínica", o: "Estrabismo y diplopía: La desalineación muscular o parálisis nerviosa unilateral impide la fusión de ambas imágenes generando visión doble o ambliopía en la infancia.", f: "—" }
+  ],
+  "párpado": [
+    { e: "Párpado", o: "Pliegues musculocutáneos móviles situados por delante del globo ocular, reforzados por láminas fibrosas (tarso) que contienen las glándulas de Meibomio.", f: "Protegen mecánicamente al ojo, bloquean el exceso de luz durante el sueño y distribuyen la película lagrimal con cada parpadeo para evitar la resequedad corneal." },
+    { e: "Importancia clínica", o: "Orzuelo, chalazión y ptosis: La obstrucción o infección de las glándulas palpebrales genera bultos dolorosos; la caída del párpado superior (ptosis) puede indicar afectación neurológica o muscular.", f: "—" }
+  ],
+  "piso orbital": [
+    { e: "Piso orbital", o: "Pared inferior delgada de la cavidad orbitaria, formada principalmente por la cara orbitaria del hueso maxilar superior, junto con porciones de los huesos cigomático y palatino. Separa el globo ocular del seno maxilar.", f: "Sostiene y soporta el peso del globo ocular, la grasa periorbitaria y el músculo recto inferior." },
+    { e: "Importancia clínica", o: "Fractura en estallido (*blowout*): Un golpe directo en el ojo suele romper este delgado suelo óseo hacia el seno maxilar, pudiendo atrapar el músculo recto inferior y provocar visión doble al mirar hacia arriba.", f: "—" }
+  ],
+  "pómulo (der.)": [
+    { e: "Pómulo (der.)", o: "Prominencia malar del lado derecho de la cara, ubicada bajo el reborde orbitario inferior derecho y por encima del seno maxilar derecho.", f: "Protege el cuadrante inferolateral de la órbita derecha y sirve de anclaje para la musculatura de la sonrisa y masticación derecha." },
+    { e: "Importancia clínica", o: "Evaluación focal: La asimetría o sensibilidad localizada en el pómulo derecho permite orientar el diagnóstico hacia fractura cigomática derecha, sinusitis maxilar derecha o neuralgia infraorbitaria.", f: "—" }
+  ],
+  "retronasal": [
+    { e: "Retronasal", o: "Región posterior a las fosas nasales (nasofaringe o cavum), ubicada detrás de las coanas, encima del paladar blando y debajo de la base del cráneo (esfenoides).", f: "Conduce el aire inspirado hacia la garganta y pulmones, ventila el oído medio a través de la trompa de Eustaquio y participa en la percepción aromática de los alimentos (olfato retronasal)." },
+    { e: "Importancia clínica", o: "Goteo retronasal y adenoides: El exceso de moco que cae hacia la garganta causa tos crónica e irritación faríngea; en niños, el agrandamiento de las adenoides obstruye la respiración nasal.", f: "—" }
+  ],
+  "seno esfenoidal": [
+    { e: "Seno esfenoidal", o: "Cavidad neumática par (generalmente asimétrica) situada profundamente dentro del cuerpo del hueso esfenoides, en el centro de la base del cráneo, justo detrás de la nariz y por debajo de la silla turca (hipófisis) y del quiasma óptico.", f: "Reduce el peso del cráneo, participa en la resonancia vocal y climatización del aire y ofrece un corredor quirúrgico seguro hacia la hipófisis." },
+    { e: "Importancia clínica", o: "Abordaje transesfenoidal y sinusitis: Es la vía estándar utilizada en neurocirugía para operar tumores de la hipófisis; su inflamación puede causar dolor profundo en el centro o detrás de la cabeza y complicaciones visuales.", f: "—" }
+  ],
+  "seno etmoidal": [
+    { e: "Seno etmoidal", o: "Conjunto de pequeñas cavidades aéreas (de 3 a 18 celdillas por lado) ubicadas dentro del hueso etmoides, exactamente entre ambos ojos (pared medial de las órbitas) y por debajo de la base del lóbulo frontal.", f: "Aligera la estructura facial media, humidifica el aire y sirve de barrera térmica y mecánica entre la cavidad nasal y las órbitas oculares." },
+    { e: "Importancia clínica", o: "Etmoiditis y celulitis orbitaria: Debido a que solo una finísima lámina ósea (*lámina papirácea*) lo separa del ojo, una sinusitis etmoidal en niños puede propagarse rápidamente a la órbita.", f: "—" }
+  ],
+  "seno nasal": [
+    { e: "Seno nasal", o: "Espacios aéreos pares que se extienden desde las narinas hasta las coanas, separados por el tabique nasal y rodeados por los cornetes nasales (superior, medio e inferior).", f: "Filtra partículas, calienta y humidifica el aire que viaja hacia los pulmones, recibe el drenaje de los senos paranasales y del conducto lagrimal, y aloja el sentido del olfato." },
+    { e: "Importancia clínica", o: "Rinitis y pólipos nasales: La inflamación de la mucosa o los pólipos bloquean el flujo aéreo y el drenaje de los senos paranasales, generando congestión y pérdida del olfato (anosmia).", f: "—" }
+  ],
+  "seno paranasal": [
+    { e: "Seno paranasal", o: "Conjunto de cuatro pares de cavidades llenas de aire excavadas en los huesos del cráneo que rodean la nariz: frontales, maxilares, etmoidales y esfenoidales, todos comunicados con las fosas nasales.", f: "Aligeran el peso del cráneo, actúan como cajas de resonancia para la voz, producen moco protector y acondicionan (calientan y humidifican) el aire inspirado." },
+    { e: "Importancia clínica", o: "Sinusitis (rinosinusitis): La infección viral, bacteriana o inflamación alérgica bloquea sus orificios de drenaje provocando presión facial, cefalea, congestión y secreción nasal.", f: "—" }
   ],
 };
