@@ -121,5 +121,7 @@
   else document.addEventListener('DOMContentLoaded', aplicar);
 
   var tb = document.querySelector('tbody');
-  if (tb) new MutationObserver(function () { aplicar(); }).observe(tb, { childList: true });
+  if (tb) new MutationObserver(function () { aplicar(); }).observe(tb, { childList: true, subtree: true });
+
+  window.addEventListener('config:cambio', aplicar);
 })();

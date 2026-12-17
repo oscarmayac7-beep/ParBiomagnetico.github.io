@@ -177,6 +177,7 @@ window.CONFIG = (function () {
 
     function cerrar() {
       document.removeEventListener('keydown', tecla);
+      document.body.classList.remove('cfg-abierto');
       fondo.remove();
     }
     function tecla(e) { if (e.key === 'Escape') cerrar(); }
@@ -186,6 +187,7 @@ window.CONFIG = (function () {
     document.addEventListener('keydown', tecla);
 
     document.body.appendChild(fondo);
+    document.body.classList.add('cfg-abierto');
     caja.setAttribute('tabindex', '-1');
     caja.focus();
   }

@@ -965,7 +965,6 @@ const sistemaDe = (par1, par2) => infoPar1(par1, par2)[1];
       `<td class="num">${num}</td><td class="clasif"><span class="${clasifClass(clasif)}">${esc(clasif)}</span></td>` +
       `<td class="par-a">${esc(p1)}</td>` +
       `<td class="par-b">${esc(p2 || '')}</td>` +
-      `<td class="ubicacion"></td>` +
       `<td class="name">${href
         ? `<a href="padecimientos/${esc(href)}">${esc(name)}</a>`
         : `<span>${esc(name)}</span>`}</td>` +
@@ -977,6 +976,7 @@ const sistemaDe = (par1, par2) => infoPar1(par1, par2)[1];
       `<td class="f-act">${esc(dato.fu || '—')}</td>` +
       `<td class="img-par"></td>` +
       `<td class="p-que">${esc(dato.pm || 'Básicos')}</td>` +
+      `<td class="ubicacion"></td>` +
       `<td class="anat"></td>`;
     return tr;
   }

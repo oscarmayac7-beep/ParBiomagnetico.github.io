@@ -190,25 +190,40 @@
 
   function asegurarCeldas(tabla) {
     Array.prototype.forEach.call(tabla.querySelectorAll('tbody tr:not(.section-row)'), function (tr) {
-      if (tr.querySelector('td.img-par')) return;
-      var fa = document.createElement('td');
-      fa.className = 'f-alta';
-      fa.textContent = tr.dataset.fa || '—';
-      var fu = document.createElement('td');
-      fu.className = 'f-act';
-      fu.textContent = tr.dataset.fu || '—';
-      var pm = document.createElement('td');
-      pm.className = 'p-que';
-      pm.textContent = tr.dataset.pm || '';
-      var img = document.createElement('td');
-      img.className = 'img-par';
-      var anat = document.createElement('td');
-      anat.className = 'anat';
-      tr.appendChild(fa);
-      tr.appendChild(fu);
-      tr.appendChild(img);
-      tr.appendChild(pm);
-      tr.appendChild(anat);
+      if (tr.querySelector('td.img-par') && tr.querySelector('td.anat') && tr.querySelector('td.ubicacion')) return;
+      if (!tr.querySelector('td.f-alta')) {
+        var fa = document.createElement('td');
+        fa.className = 'f-alta';
+        fa.textContent = tr.dataset.fa || '—';
+        tr.appendChild(fa);
+      }
+      if (!tr.querySelector('td.f-act')) {
+        var fu = document.createElement('td');
+        fu.className = 'f-act';
+        fu.textContent = tr.dataset.fu || '—';
+        tr.appendChild(fu);
+      }
+      if (!tr.querySelector('td.img-par')) {
+        var img = document.createElement('td');
+        img.className = 'img-par';
+        tr.appendChild(img);
+      }
+      if (!tr.querySelector('td.p-que')) {
+        var pm = document.createElement('td');
+        pm.className = 'p-que';
+        pm.textContent = tr.dataset.pm || '';
+        tr.appendChild(pm);
+      }
+      if (!tr.querySelector('td.ubicacion')) {
+        var ubica = document.createElement('td');
+        ubica.className = 'ubicacion';
+        tr.appendChild(ubica);
+      }
+      if (!tr.querySelector('td.anat')) {
+        var anat = document.createElement('td');
+        anat.className = 'anat';
+        tr.appendChild(anat);
+      }
     });
   }
 

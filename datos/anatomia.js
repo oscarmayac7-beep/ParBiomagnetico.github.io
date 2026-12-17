@@ -58,7 +58,8 @@ window.ANATOMIA = {
     { e: "Válvulas cardíacas", o: "Entre aurículas y ventrículos; a la salida de grandes vasos", f: "Impiden el reflujo sanguíneo" }
   ],
   "occipital": [
-    { e: "Hueso occipital", o: "Base y parte posterior del cráneo", f: "Protege el cerebelo y el bulbo raquídeo; articula con C1" }
+    { e: "Occipital", o: "Hueso occipital: Hueso impar y simétrico que forma la parte posterior e inferior del cráneo (nuca) y rodea el foramen magno (por donde sale la médula espinal). Lóbulo occipital: El más pequeño y posterior de los cuatro lóbulos cerebrales,…", f: "El hueso brinda protección rígida a la fosa posterior y sirve de anclaje a los músculos cervicales posteriores; el lóbulo occipital es el centro principal del procesamiento visual consciente." },
+    { e: "Importancia clínica", o: "Traumatismos occipitales y migraña con aura: Un golpe en la nuca puede generar contusiones por contragolpe en los lóbulos frontales; las alteraciones eléctricas en el lóbulo occipital suelen manifestarse como destellos o zigzags luminosos (*aura visual*).", f: "—" }
   ],
   "páncreas": [
     { e: "Páncreas (glándula mixta)", o: "Retroperitoneal (salvo la cola), a la altura de L1-L2, del duodeno al bazo", f: "Secreción exocrina (enzimas y bicarbonato) y endocrina (insulina, glucagón)" },
@@ -77,7 +78,8 @@ window.ANATOMIA = {
     { e: "Funciones", o: "Bicarbonato pancreático, moco alcalino, enzimas y bilis", f: "Digestión química intensiva y absorción de hierro y calcio" }
   ],
   "bulbo": [
-    { e: "Médula oblongada", o: "Continúa la médula espinal hacia el puente", f: "Centros de respiración, presión arterial y reflejos vitales" }
+    { e: "Bulbo", o: "Porción más inferior y caudal del tronco encefálico, situada en la fosa craneal posterior justo encima del foramen magno. Se continúa hacia arriba con el puente (protuberancia) y hacia abajo con la médula espinal.", f: "Regula funciones autónomas vitales para la supervivencia: ritmo respiratorio, frecuencia cardíaca, presión arterial y reflejos protectores (tos, estornudo, deglución y vómito)." },
+    { e: "Importancia clínica", o: "Vulnerabilidad vital: Lesiones graves, compresión por herniación o infartos bulbares comprometen de inmediato la respiración y la estabilidad cardiovascular, constituyendo emergencias médicas críticas.", f: "—" }
   ],
   "cabeza de páncreas": [
     { e: "Cabeza del páncreas", o: "Porción derecha, encajada en el marco duodenal; retroperitoneal, a la altura de L2", f: "Recolecta el jugo pancreático antes de su salida al intestino" },
@@ -86,7 +88,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Cáncer de cabeza de páncreas (60-70 % de los adenocarcinomas), pancreatitis del surco, cirugía de Whipple", f: "Comprime la vía biliar y produce ictericia obstructiva indolora" }
   ],
   "mastoides": [
-    { e: "Apófisis mastoides", o: "Porción petrosa del hueso temporal", f: "Inserción muscular y neumatización del oído medio" }
+    { e: "Mastoides", o: "Prominencia ósea cónica de la porción mastoidea del hueso temporal, palpable inmediatamente por detrás y debajo del pabellón auricular. Contiene cavidades llenas de aire denominadas celdillas mastoideas, comunicadas con el oído medio.", f: "Actúa como sitio de inserción para músculos potentes del cuello (especialmente el esternocleidomastoideo) y contribuye a equilibrar la presión aérea del oído medio." },
+    { e: "Importancia clínica", o: "Mastoiditis: Complicación de una otitis media no tratada en la que la infección se extiende a las celdillas mastoideas, provocando dolor, enrojecimiento y protrusión de la oreja hacia adelante.", f: "—" }
   ],
   "parietal": [
     { e: "Lóbulo parietal", o: "Región superoposterior del hemisferio, detrás de la cisura de Rolando y encima de la de Silvio", f: "Giro poscentral y lobulillos parietales superior e inferior" },
@@ -106,7 +109,8 @@ window.ANATOMIA = {
     { e: "Huesos del carpo", o: "Radio y cúbito → metacarpos", f: "Movilidad y estabilidad de la mano" }
   ],
   "oído": [
-    { e: "Oído externo, medio e interno", o: "Pabellón auricular → nervio vestibulococlear", f: "Audición y equilibrio" }
+    { e: "Oído", o: "Órgano sensorial par alojado en el hueso temporal (en su porción petrosa), dividido en tres compartimentos: oído externo (oreja y conducto auditivo), oído medio (tímpano, martillo, yunque y estribo) y oído interno (cóclea y sistema vestibular).", f: "Responsable de dos sentidos esenciales: la audición (captación, amplificación y transducción del sonido en impulsos nerviosos) y el equilibrio (detección de posición y aceleración cefálica)." },
+    { e: "Importancia clínica", o: "Otitis, hipoacusia y vértigo: Infecciones, daño neurosensorial por ruido o trastornos vestibulares (como vértigo posicional paroxístico benigno) alteran la audición o generan mareo e inestabilidad.", f: "—" }
   ],
   "vejiga": [
     { e: "Vejiga urinaria", o: "Uréteres → uretra", f: "Almacena la orina hasta la micción" }
@@ -139,7 +143,8 @@ window.ANATOMIA = {
     { e: "Hueso sacro", o: "Columna lumbar → cóccix", f: "Transmite la carga del tronco a la pelvis" }
   ],
   "temporal (izq.)": [
-    { e: "Hueso temporal", o: "Lateral del cráneo", f: "Protege el oído y articula con la mandíbula" }
+    { e: "Temporal (izq.)", o: "Región lateral izquierda del cráneo y del hemisferio cerebral izquierdo, situada por debajo de la cisura de Silvio izquierda. En la mayoría de las personas aloja el área de Wernicke.", f: "Predomina en la comprensión del lenguaje hablado y escrito, el procesamiento semántico, la memoria verbal y el reconocimiento auditivo de palabras." },
+    { e: "Importancia clínica", o: "Afasia de Wernicke: Lesiones vasculares o tumorales en el lóbulo temporal izquierdo provocan un habla fluida pero carente de sentido, acompañada de gran dificultad para comprender lo que otros dicen.", f: "—" }
   ],
   "cardias": [
     { e: "Cardias (unión esofagogástrica)", o: "Esófago abdominal → estómago; a la altura de T11, bajo el diafragma", f: "Puerta de entrada al estómago: regula el paso coordinado del bolo alimenticio" },
@@ -202,7 +207,8 @@ window.ANATOMIA = {
     { e: "Médula suprarrenal", o: "Células cromafines (ganglio simpático modificado)", f: "Adrenalina y noradrenalina para la respuesta al estrés" }
   ],
   "temporal": [
-    { e: "Hueso temporal", o: "Lateral del cráneo", f: "Protege el oído y articula con la mandíbula" }
+    { e: "Temporal", o: "Hueso temporal: Hueso par irregular ubicado en la parte inferior y lateral del cráneo, que aloja el oído medio e interno y forma la articulación temporomandibular.…", f: "El lóbulo temporal procesa la audición, la comprensión del lenguaje (área de Wernicke, habitualmente en el lado izquierdo), la memoria (hipocampo) y las emociones (amígdala)." },
+    { e: "Importancia clínica", o: "Fracturas de peñasco y epilepsia temporal: Los traumatismos del hueso temporal pueden provocar parálisis facial o salida de líquido cefalorraquídeo por el oído; las lesiones del lóbulo temporal son causa frecuente de crisis epilépticas focales.", f: "—" }
   ],
   "uretra": [
     { e: "Uretra", o: "Vejiga → exterior", f: "Conduce la orina durante la micción" }
@@ -244,7 +250,8 @@ window.ANATOMIA = {
     { e: "Trocánter mayor del fémur", o: "Cara lateral del fémur proximal", f: "Inserción de glúteos y rotadores; movimiento de cadera" }
   ],
   "sien": [
-    { e: "Región temporal", o: "Hueso temporal, lateral del cráneo", f: "Protección del lóbulo temporal y paso de la arteria temporal" }
+    { e: "Sien", o: "Región lateral plana o ligeramente hundida del cráneo situada entre la frente (detrás del borde externo del ojo), el arco cigomático (por abajo) y el pabellón auricular (por atrás). En profundidad coincide con el pterion, punto de unión de los huesos frontal,…", f: "Aloja el músculo temporal (potente músculo masticatorio) y el recorrido superficial de la arteria temporal superficial." },
+    { e: "Importancia clínica", o: "Vulnerabilidad del pterion (hematoma epidural): Es la zona más delgada de la pared lateral del cráneo; un golpe en la sien puede fracturarla y desgarrar la arteria meníngea media, provocando un hematoma epidural grave.", f: "—" }
   ],
   "deltoides": [
     { e: "Músculo deltoides", o: "Clavícula, acromion y escápula → húmero", f: "Abducción y rotación del brazo" }
@@ -275,7 +282,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Litiasis ureteral y cólico nefrítico; reflujo vesicoureteral", f: "El mecanismo valvular intramural evita el reflujo" }
   ],
   "bulbo raquídeo": [
-    { e: "Médula oblongada", o: "Continúa la médula espinal hacia el puente", f: "Centros de respiración, presión arterial y reflejos vitales" }
+    { e: "Bulbo raquídeo", o: "Estructura cónica de unos 3 cm de longitud ubicada entre el puente (por arriba) y la médula espinal (por abajo), inmediatamente por delante del cerebelo y formando el suelo inferior del cuarto ventrículo.…", f: "Controla los centros cardiorrespiratorio y vasomotor, sirve de estación de relevo y cruce de vías motoras y sensitivas entre el cerebro y la médula, e integra reflejos de la faringe, laringe y lengua." },
+    { e: "Importancia clínica", o: "Síndrome bulbar lateral (de Wallenberg): Infarto de la arteria cerebelosa posteroinferior (PICA) que causa vértigo, disfagia, ronquera, pérdida sensitiva térmica/dolorosa cruzada y síndrome de Horner.", f: "—" }
   ],
   "bursa": [
     { e: "Bursa sinovial", o: "Entre tendón y hueso", f: "Reduce la fricción en el movimiento" }
@@ -289,7 +297,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Laceraciones y heridas faciales", f: "Referencia para la exploración de la órbita" }
   ],
   "cerebelo": [
-    { e: "Cerebelo", o: "Fosa posterior, bajo el occipital", f: "Coordinación motora y equilibrio" }
+    { e: "Cerebelo", o: "Órgano impar situado en la fosa craneal posterior, por detrás del puente y del bulbo raquídeo y por debajo de los lóbulos occipitales (separado de ellos por la tienda del cerebelo). Consta de dos hemisferios cerebelosos unidos por el vermis central,…", f: "Coordina la precisión, fluidez y armonía de los movimientos voluntarios, regula el tono muscular, mantiene el equilibrio y la postura corporal, y participa en el aprendizaje motor." },
+    { e: "Importancia clínica", o: "Ataxia cerebelosa: Las lesiones cerebelosas (por infarto, tumores, alcohol o traumatismos) producen marcha inestable, falta de coordinación al realizar movimientos dirigidos (*dismetría*), temblor de intención y habla arrastrada (*disartria*).", f: "—" }
   ],
   "cervical": [
     { e: "Columna cervical", o: "C1 a C7", f: "Sostiene el cráneo y permite el movimiento del cuello" }
@@ -326,10 +335,12 @@ window.ANATOMIA = {
     { e: "Pericardio", o: "Envuelve el corazón", f: "Protección y lubricación cardíaca" }
   ],
   "pre auricular": [
-    { e: "Región preauricular", o: "Delante del pabellón auricular", f: "Referencia anatómica y ganglios linfáticos" }
+    { e: "Pre auricular", o: "Zona topográfica situada inmediatamente por delante del trago y del pabellón auricular, sobre la porción posterior del arco cigomático, la articulación temporomandibular (ATM) y el borde posterior de la glándula parótida.", f: "Referencia anatómica superficial para palpar la cápsula de la ATM, el pulso de la arteria temporal superficial y los ganglios linfáticos preauriculares." },
+    { e: "Importancia clínica", o: "Adenopatía preauricular y disfunción de ATM: Los ganglios de esta zona se inflaman en conjuntivitis virales o infecciones oculares; el dolor profundo preauricular al masticar suele originarse en la ATM.", f: "—" }
   ],
   "arco cigomático": [
-    { e: "Arco cigomático", o: "Temporal + cigomático", f: "Protección y participación en la masticación" }
+    { e: "Arco cigomático", o: "Puente óseo horizontal situado en la parte lateral de la cara y cráneo (por delante de la oreja y sobre la mejilla), formado por la unión de la apófisis temporal del hueso cigomático (por delante) y la apófisis cigomática del hueso temporal (por detrás).", f: "Protege el tendón del músculo temporal y da origen al músculo masetero, actuando como estructura de soporte y palanca en la masticación." },
+    { e: "Importancia clínica", o: "Fracturas del arco cigomático: Frecuentes ante golpes laterales en la cara; pueden provocar hundimiento lateral de la mejilla y dificultad para abrir la boca (trismo) por compresión de la apófisis coronoides mandibular.", f: "—" }
   ],
   "arco del pie": [
     { e: "Arco plantar", o: "Tarso y metatarsos", f: "Soporte y amortiguación del paso" }
@@ -424,7 +435,8 @@ window.ANATOMIA = {
     { e: "Músculo tensor de la fascia lata", o: "Ilion → tibia", f: "Abducción y flexión de la cadera" }
   ],
   "amígdala cerebral": [
-    { e: "Amígdala cerebral", o: "Lóbulo temporal", f: "Procesamiento de emociones y memoria" }
+    { e: "Amígdala cerebral", o: "Estructura bilateral de sustancia gris con forma de almendra situada profundamente en la porción anteromedial del lóbulo temporal, justo por delante y encima del extremo anterior (cabeza) del hipocampo, formando parte central del sistema límbico.", f: "Centro clave para el procesamiento emocional, en particular la detección de amenazas, la respuesta de miedo y alerta, la memoria emocional y la valoración afectiva de los estímulos sociales." },
+    { e: "Importancia clínica", o: "Trastornos de ansiedad, estrés postraumático y epilepsia: La hiperactividad amigdalina se asocia con respuestas exageradas de miedo y ansiedad; en la epilepsia del lóbulo temporal puede ser foco de crisis acompañadas de sensaciones de miedo súbito o *déjà vu*.", f: "—" }
   ],
   "aquiles": [
     { e: "Tendón de Aquiles", o: "Gemelos y sóleo → calcáneo", f: "Flexión plantar del pie" }
@@ -951,5 +963,61 @@ window.ANATOMIA = {
   "seno paranasal": [
     { e: "Seno paranasal", o: "Conjunto de cuatro pares de cavidades llenas de aire excavadas en los huesos del cráneo que rodean la nariz: frontales, maxilares, etmoidales y esfenoidales, todos comunicados con las fosas nasales.", f: "Aligeran el peso del cráneo, actúan como cajas de resonancia para la voz, producen moco protector y acondicionan (calientan y humidifican) el aire inspirado." },
     { e: "Importancia clínica", o: "Sinusitis (rinosinusitis): La infección viral, bacteriana o inflamación alérgica bloquea sus orificios de drenaje provocando presión facial, cefalea, congestión y secreción nasal.", f: "—" }
+  ],
+  "cisura de silvio": [
+    { e: "Cisura de silvio", o: "Surco más largo y profundo de la cara lateral del cerebro; se extiende desde la base del encéfalo hacia atrás y arriba, separando el lóbulo temporal (por debajo) de los lóbulos frontal y parietal (por encima).…", f: "Delimita los lóbulos cerebrales laterales y sirve de eje anatómico para la red perisilviana del lenguaje (áreas de Broca y Wernicke) en el hemisferio dominante." },
+    { e: "Importancia clínica", o: "Eventos cerebrovasculares y afasias: La oclusión o hemorragia de la arteria cerebral media en esta cisura afecta el lenguaje y la movilidad/sensibilidad contralateral.", f: "—" }
+  ],
+  "conducto oído": [
+    { e: "Conducto oído", o: "Canal tubular ligeramente curvo (unos 2.5 cm de largo) excavado en el hueso temporal que se extiende desde la concha del pabellón auricular (oreja) hasta la membrana timpánica. Su tercio externo es cartilaginoso y sus dos tercios internos son óseos.", f: "Conduce y amplifica las ondas sonoras hacia el tímpano; sus glándulas ceruminosas producen cerumen para lubricar, atrapar polvo y proteger contra infecciones." },
+    { e: "Importancia clínica", o: "Otitis externa («oído de nadador») y tapones de cerumen: La humedad o traumatismos locales favorecen infecciones bacterianas dolorosas; la acumulación de cera causa hipoacusia conductiva reversible.", f: "—" }
+  ],
+  "lóbulo de oreja": [
+    { e: "Lóbulo de oreja", o: "Porción inferior, blanda y colgante del pabellón auricular (oreja), compuesta por piel y tejido adiposo y conectivo vascularizado (carece de cartílago en su interior).", f: "No interviene directamente en la captación acústica, aunque contribuye a la estética facial y a la termorregulación cutánea periférica." },
+    { e: "Importancia clínica", o: "Laceraciones, queloides y signo de Frank: Zona común de cicatrices hipertróficas o queloides tras perforaciones; el pliegue diagonal en el lóbulo (signo de Frank) se ha estudiado como posible marcador cutáneo asociado a riesgo cardiovascular en adultos.", f: "—" }
+  ],
+  "oído (der.)": [
+    { e: "Oído (der.)", o: "Órgano auditivo y vestibular del lado derecho, contenido dentro del hueso temporal derecho y conectado con la nasofaringe a través de la trompa de Eustaquio derecha.", f: "Capta estímulos sonoros y de aceleración del lado derecho, permitiendo junto con el oído izquierdo la localización espacial del sonido (audición binaural)." },
+    { e: "Importancia clínica", o: "Evaluación unilateral: El dolor, supuración, zumbido (acúfeno) o pérdida auditiva exclusiva del oído derecho orienta a patología local derecha (otitis, tapón de cerumen o lesión cocleovestibular ipsilateral).", f: "—" }
+  ],
+  "oreja": [
+    { e: "Oreja", o: "Estructura cartilaginosa elástica par, cubierta de piel, situada en la cara lateral del cráneo sobre la región temporal. Presenta relieves característicos: hélix, antihélix, trago, antitrago, concha y lóbulo.", f: "Recoge y canaliza las ondas sonoras hacia el conducto auditivo externo y ayuda a identificar si un sonido proviene de adelante, atrás, arriba o abajo." },
+    { e: "Importancia clínica", o: "Otohematoma y pericondritis: Traumatismos directos pueden acumular sangre entre el cartílago y el pericondrio, con riesgo de deformidad estética («oreja en coliflor») si no se drena oportunamente.", f: "—" }
+  ],
+  "retromastoides": [
+    { e: "Retromastoides", o: "Espacio topográfico situado por detrás de la apófisis mastoides del hueso temporal, en la zona de transición hacia el hueso occipital y la región posterior de la nuca. En profundidad se relaciona con el seno venoso sigmoideo y músculos suboccipitales.", f: "Sirve de anclaje muscular cervical posterior y referencia topográfica craneal para abordajes neuroquirúrgicos de la fosa posterior. *(En biomagnetismo médico se emplea como punto de rastreo detrás de la mastoides).*" },
+    { e: "Importancia clínica", o: "Trombosis del seno sigmoideo y cefaleas cervicales: Infecciones mastoideas severas pueden extenderse hacia atrás afectando el seno venoso; la tensión muscular local suele desencadenar dolor irradiado hacia la oreja o la nuca.", f: "—" }
+  ],
+  "sien (der.)": [
+    { e: "Sien (der.)", o: "Región lateral derecha de la cabeza ubicada entre el canto externo del ojo derecho y la oreja derecha, sobre el músculo temporal y el pterion del lado derecho.", f: "Protege las ramas vasculares temporales derechas y aloja la inserción superior del músculo temporal derecho para la masticación." },
+    { e: "Importancia clínica", o: "Arteritis temporal y migraña unilateral: El dolor pulsátil, sensibilidad al tacto o engrosamiento arterial en la sien derecha puede asociarse a cefalea vascular o arteritis de células gigantes en adultos mayores.", f: "—" }
+  ],
+  "temporal (der.)": [
+    { e: "Temporal (der.)", o: "Región lateral derecha del cráneo y del hemisferio cerebral derecho, por debajo de la cisura de Silvio derecha y encima del oído derecho.", f: "En la mayoría de las personas (hemisferio no dominante), el lóbulo temporal derecho se especializa en la memoria visual y espacial, el reconocimiento de rostros, la música y la prosodia (tono emocional del habla)." },
+    { e: "Importancia clínica", o: "Prosopagnosia y epilepsia derecha: Su afectación puede dificultar reconocer caras familiares o alterar la percepción musical y la entonación emocional.", f: "—" }
+  ],
+  "temporo lateral": [
+    { e: "Temporo lateral", o: "Porción externa y lateral del lóbulo temporal (formada por los giros temporales superior, medio e inferior), situada por debajo de la cisura de Silvio y visible en la superficie lateral del cerebro.", f: "Integra el procesamiento auditivo complejo, la percepción del habla, el reconocimiento visual de objetos de alto nivel y el almacenamiento de memoria semántica (conceptos y conocimientos generales)." },
+    { e: "Importancia clínica", o: "Agnosia auditiva y deterioro semántico: Lesiones en esta región alteran la capacidad de interpretar sonidos conocidos, palabras o identificar objetos visualmente.", f: "—" }
+  ],
+  "yunque": [
+    { e: "Yunque", o: "Huesecillo medio de la cadena osicular situada en la cavidad del oído medio (dentro del hueso temporal). Tiene forma de muela o yunque, articulándose lateralmente con el martillo y medialmente con el estribo.", f: "Transmite y amplifica mecánicamente las vibraciones sonoras desde el martillo hacia el estribo para llevarlas al oído interno (ventana oval)." },
+    { e: "Importancia clínica", o: "Otosclerosis y luxación osicular: La fijación o desarticulación del yunque tras infecciones crónicas o traumatismos craneales interrumpe la conducción del sonido generando hipoacusia conductiva.", f: "—" }
+  ],
+  "área visual": [
+    { e: "Área visual", o: "Se localiza en la parte más posterior del lóbulo occipital, principalmente alrededor y dentro de las paredes de la cisura calcarina en la cara medial de ambos hemisferios cerebrales (área 17 de Brodmann o V1),…", f: "Recibe y procesa la información visual procedente de la retina (a través del cuerpo geniculado lateral del tálamo) para construir la percepción consciente de formas, colores, luz, movimiento y profundidad." },
+    { e: "Importancia clínica", o: "Hemianopsia homónima y ceguera cortical: Un infarto en la arteria cerebral posterior que dañe la corteza visual de un hemisferio provoca pérdida de visión en el campo visual opuesto;…", f: "—" }
+  ],
+  "cuarto ventrículo": [
+    { e: "Cuarto ventrículo", o: "Cavidad llena de líquido cefalorraquídeo (LCR) con forma de tienda o rombo situada en la fosa craneal posterior, entre el puente y el bulbo raquídeo (por delante) y el cerebelo (por detrás).…", f: "Permite la circulación, drenaje y producción parcial (a través de su plexo coroideo) del líquido cefalorraquídeo, amortiguando el tronco encefálico y el cerebelo." },
+    { e: "Importancia clínica", o: "Hidrocefalia obstructiva: Tumores o malformaciones en la fosa posterior (como el meduloblastoma o la malformación de Chiari) pueden bloquear la salida del cuarto ventrículo, acumulando líquido y elevando peligrosamente la presión intracraneal.", f: "—" }
+  ],
+  "región occipital": [
+    { e: "Región occipital", o: "Región superficial y profunda posterior del cráneo situada por detrás de la región parietal y por encima de la nuca baja (región suboccipital). Incluye piel gruesa cabelluda, aponeurosis epicraneal, el vientre occipital del músculo occipitofrontal,…", f: "Protege el polo posterior del encéfalo y el cerebelo, sirve de inserción muscular para mantener la postura de la cabeza y proporciona la inervación sensitiva del cuero cabelludo posterior." },
+    { e: "Importancia clínica", o: "Neuralgia occipital y cefalea tensional: La irritación o compresión de los nervios occipitales por tensión muscular cervical provoca dolor punzante o urente que nace en la nuca y se irradia hacia la coronilla o detrás de los ojos.", f: "—" }
+  ],
+  "temporoccipital": [
+    { e: "Temporoccipital", o: "Zona de transición cortical y craneal situada en la parte posteroinferior y lateral del cerebro, donde convergen la porción posterior del lóbulo temporal y la porción anterior y lateral del lóbulo occipital (sobre la unión de los huesos temporal y occipital).", f: "Integra el procesamiento visual complejo con la memoria y el lenguaje: es fundamental para el reconocimiento de rostros (área fusiforme facial), la lectura rápida de palabras, el reconocimiento de objetos y la percepción del movimiento." },
+    { e: "Importancia clínica", o: "Prosopagnosia y alexia: Lesiones en la corteza temporooccipital (especialmente en el giro fusiforme o su conexión con la vía visual) pueden impedir reconocer caras familiares o provocar dificultad adquirida para leer.", f: "—" }
   ],
 };
