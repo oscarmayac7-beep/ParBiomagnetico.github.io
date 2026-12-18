@@ -629,13 +629,18 @@ html[data-tema="noche"] td.clasif[data-c="O"]::before  { color: #cbd5e1; }
 .cfg-fondo {
 	position: fixed;
 	inset: 0;
-	z-index: 100000;
+	z-index: 2147483000;
 	display: flex;
 	align-items: center;
 	justify-content: center;
 	padding: 1rem;
 	background: rgba(4, 16, 31, .55);
+	pointer-events: auto;
 }
+body.cfg-abierto ul.acel,
+body.cfg-abierto ul.acel > li { z-index: auto !important; }
+body.cfg-abierto .menu-lat,
+body.cfg-abierto .menu-sup { z-index: 1 !important; }
 .cfg-caja {
 	width: min(430px, 100%);
 	max-height: 90vh;
