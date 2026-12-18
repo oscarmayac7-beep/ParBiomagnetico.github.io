@@ -112,13 +112,23 @@
     return;
   }
 
+  var ETIQUETAS = { o: 'Origen / Destino', f: 'Función anatómica' };
   filas.forEach(function (x) {
     var tr = document.createElement('tr');
     ['e', 'o', 'f'].forEach(function (k) {
       var td = document.createElement('td');
       td.textContent = x[k] || '';
+      if (ETIQUETAS[k]) td.setAttribute('data-k', ETIQUETAS[k]);
       tr.appendChild(td);
     });
     tb.appendChild(tr);
+  });
+})();
+
+(function () {
+  var volver = document.getElementById('ana-volver');
+  if (!volver) return;
+  volver.addEventListener('click', function (e) {
+    if (history.length > 1) { e.preventDefault(); history.back(); }
   });
 })();

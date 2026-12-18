@@ -106,7 +106,8 @@ window.ANATOMIA = {
     { e: "Cuello de la vesícula", o: "Continúa en el conducto cístico", f: "Punto de salida de la bilis hacia la vía biliar" }
   ],
   "muñeca": [
-    { e: "Huesos del carpo", o: "Radio y cúbito → metacarpos", f: "Movilidad y estabilidad de la mano" }
+    { e: "Muñeca", o: "Región articular distal que une el antebrazo (radio y cúbito) con la mano a través de dos hileras de 8 huesos carpianos (escafoides, semilunar, piramidal, pisiforme, trapecio, trapezoide, grande y ganchoso).", f: "Permite los movimientos de flexión, extensión, desviación radial y cubital, orientando la mano para agarrar y manipular objetos con precisión." },
+    { e: "Importancia clínica", o: "Fractura de Colles y síndrome del túnel carpiano: Caídas con la mano extendida suelen fracturar el radio distal o el escafoides; la compresión del nervio mediano en la cara anterior causa hormigueo y debilidad en la mano.", f: "—" }
   ],
   "oído": [
     { e: "Oído", o: "Órgano sensorial par alojado en el hueso temporal (en su porción petrosa), dividido en tres compartimentos: oído externo (oreja y conducto auditivo), oído medio (tímpano, martillo, yunque y estribo) y oído interno (cóclea y sistema vestibular).", f: "Responsable de dos sentidos esenciales: la audición (captación, amplificación y transducción del sonido en impulsos nerviosos) y el equilibrio (detección de posición y aceleración cefálica)." },
@@ -259,7 +260,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Vulnerabilidad del pterion (hematoma epidural): Es la zona más delgada de la pared lateral del cráneo; un golpe en la sien puede fracturarla y desgarrar la arteria meníngea media, provocando un hematoma epidural grave.", f: "—" }
   ],
   "deltoides": [
-    { e: "Músculo deltoides", o: "Clavícula, acromion y escápula → húmero", f: "Abducción y rotación del brazo" }
+    { e: "Deltoides", o: "Músculo triangular, grueso y superficial que envuelve y da la forma redondeada al hombro. Nace en la clavícula, el acromion y la espina de la escápula, y converge en la tuberosidad deltoidea en la cara lateral del húmero.", f: "Sus tres porciones (anterior, media y posterior) permiten abducir (elevar lateralmente), flexionar y extender el brazo, además de estabilizar la cabeza humeral." },
+    { e: "Importancia clínica", o: "Sitio de inyección intramuscular y nervio axilar: Su vientre medio es un sitio habitual de vacunación; la luxación de hombro puede lesionar el nervio axilar que lo inerva, atrofiando el músculo y aplanando el contorno del hombro.", f: "—" }
   ],
   "ganglios mesentéricos": [
     { e: "Ganglios mesentéricos", o: "Entre las hojas del mesenterio, a lo largo de los vasos mesentéricos; 100-150 nódulos", f: "Drenaje linfático del intestino delgado" },
@@ -291,7 +293,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Síndrome bulbar lateral (de Wallenberg): Infarto de la arteria cerebelosa posteroinferior (PICA) que causa vértigo, disfagia, ronquera, pérdida sensitiva térmica/dolorosa cruzada y síndrome de Horner.", f: "—" }
   ],
   "bursa": [
-    { e: "Bursa sinovial", o: "Entre tendón y hueso", f: "Reduce la fricción en el movimiento" }
+    { e: "Bursa", o: "Pequeño saco fibroso lleno de una fina capa de líquido sinovial, ubicado entre huesos, tendones, ligamentos y piel en zonas de alta fricción articular (especialmente la bursa subacromial/subdeltoidea en el hombro y la bursa olecraniana en el codo).", f: "Actúa como un cojín amortiguador que reduce la fricción y el desgaste mecánico durante el movimiento repetitivo de las articulaciones." },
+    { e: "Importancia clínica", o: "Bursitis: Inflamación dolorosa de la bursa por sobreuso, traumatismos, gota o infecciones, que limita el rango de movimiento articular y genera hinchazón local.", f: "—" }
   ],
   "calcáneo": [
     { e: "Calcáneo", o: "Hueso del tarso, en el talón", f: "Soporte del peso e inserción del tendón de Aquiles" }
@@ -336,7 +339,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Reabsorción ósea y patología periapical: Tras la pérdida dental prolongada, el proceso alveolar se reabsorbe dificultando la colocación de implantes o prótesis.", f: "—" }
   ],
   "palma": [
-    { e: "Palma de la mano", o: "Cara anterior de la mano", f: "Prensión y sensibilidad táctil" }
+    { e: "Palma", o: "Cara anterior o ventral de la mano, situada entre el pliegue de la muñeca y la base de los dedos. Posee piel gruesa, glándulas sudoríparas abundantes, la aponeurosis palmar resistente y las eminencias tenar (pulgar) e hipotenar (meñique).", f: "Resiste la fricción durante el agarre firme de objetos, alberga miles de receptores táctiles de alta precisión y protege los tendones flexores, arterias y nervios profundos." },
+    { e: "Importancia clínica", o: "Contractura de Dupuytren y callosidades: El engrosamiento de la aponeurosis palmar puede retraer progresivamente los dedos hacia la palma; los cortes profundos palmares requieren reparación microquirúrgica.", f: "—" }
   ],
   "pericardio": [
     { e: "Pericardio", o: "Envuelve el corazón", f: "Protección y lubricación cardíaca" }
@@ -370,7 +374,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Inestabilidad atlanto-occipital: Lesiones traumáticas severas o artritis reumatoide en este nivel ponen en riesgo directo al bulbo raquídeo.", f: "—" }
   ],
   "codo": [
-    { e: "Articulación del codo", o: "Húmero + radio y cúbito", f: "Flexoextensión y pronosupinación" }
+    { e: "Codo", o: "Complejo articular en bisagra que une el brazo con el antebrazo, formado por tres huesos: el extremo distal del húmero y los extremos proximales del radio y el cúbito.", f: "Permite los movimientos de flexión y extensión del antebrazo, así como la pronosupinación (rotación de la palma hacia arriba o abajo) junto con la articulación radiocubital proximal." },
+    { e: "Importancia clínica", o: "Epicondilitis («codo de tenista» / «de golfista»): Inflamación por sobreuso de las inserciones tendinosas en los epicóndilos lateral o medial del húmero, muy frecuente en actividades manuales o deportivas.", f: "—" }
   ],
   "1ra. costilla": [
     { e: "Primera costilla", o: "T1 → esternón", f: "Protección y mecánica respiratoria" }
@@ -1127,5 +1132,137 @@ window.ANATOMIA = {
   "vago (izq.)": [
     { e: "Vago (izq.)", o: "Nervio vago del lado izquierdo, que desciende por el cuello izquierdo entre la arteria carótida común izquierda y la vena yugular interna izquierda, pasando por delante del arco aórtico en el tórax.", f: "Da origen al nervio laríngeo recurrente izquierdo (que rodea el arco aórtico y sube a la laringe) y participa en la regulación del nódulo auriculoventricular cardíaco y la motilidad gástrica anterior." },
     { e: "Importancia clínica", o: "Estimulación del nervio vago izquierdo: Es el lado preferido en medicina para implantar estimuladores vagales (tratamiento de epilepsia refractaria y depresión) porque tiene menor efecto directo sobre el ritmo cardíaco que el vago derecho.", f: "—" }
+  ],
+  "acromium": [
+    { e: "Acromium", o: "Prominencia ósea plana y triangular que constituye la extensión lateral y superior de la espina de la escápula (omóplato). Se articula con el extremo lateral de la clavícula formando la articulación acromioclavicular y forma el techo óseo de la articulación de…", f: "Protege la articulación glenohumeral y los tendones del manguito rotador desde arriba, y sirve de sitio de inserción para los músculos deltoides y trapecio." },
+    { e: "Importancia clínica", o: "Síndrome de pinzamiento subacromial: La forma curva o la presencia de espolones óseos en el acromion puede estrechar el espacio subacromial y comprimir el tendón del supraespinoso, causando dolor al elevar el brazo.", f: "—" }
+  ],
+  "arteria axilar": [
+    { e: "Arteria axilar", o: "Gran vaso arterial que continúa a la arteria subclavia al cruzar el borde lateral de la primera costilla y recorre la profundidad de la axila hasta el borde inferior del músculo redondo mayor, donde pasa a llamarse arteria braquial.", f: "Es la principal fuente de irrigación arterial oxigenada para todo el miembro superior, además de irrigar las paredes de la axila, la región escapular y parte de la mama." },
+    { e: "Importancia clínica", o: "Traumatismos y luxaciones de hombro: Su estrecha relación con el plexo braquial y la cabeza humeral la expone a lesiones en luxaciones glenohumerales graves o heridas penetrantes en la axila.", f: "—" }
+  ],
+  "axila": [
+    { e: "Axila", o: "Espacio piramidal situado bajo la articulación del hombro, entre la pared lateral del tórax y la parte superior del brazo. Contiene grasa, ganglios linfáticos axilares, la arteria y vena axilares y los fascículos del plexo braquial.", f: "Permite el paso seguro de vasos sanguíneos y nervios desde el cuello y el tórax hacia el brazo, y facilita el drenaje linfático de la extremidad superior y la glándula mamaria." },
+    { e: "Importancia clínica", o: "Adenopatías axilares: La inflamación o aumento de tamaño de los ganglios axilares es un signo clave en infecciones del brazo y en la evaluación diagnóstica del cáncer de mama.", f: "—" }
+  ],
+  "biceps": [
+    { e: "Biceps", o: "Músculo anterior y superficial del brazo formado por dos cabezas (cabeza larga, que nace en el tubérculo supraglenoideo de la escápula, y cabeza corta, en la apófisis coracoides) que se unen para insertarse en la tuberosidad del radio en el antebrazo.", f: "Es un potente supinador del antebrazo (girar la palma hacia arriba) y flexor del codo; también colabora ligeramente en la flexión del hombro." },
+    { e: "Importancia clínica", o: "Tendinitis bicipital y rotura de la cabeza larga: La fricción en el surco bicipital provoca dolor en la cara anterior del hombro; su rotura completa produce una deformidad visible conocida como signo de «Popeye».", f: "—" }
+  ],
+  "braquial": [
+    { e: "Braquial", o: "La región braquial corresponde al brazo propiamente dicho (entre el hombro y el codo). El músculo braquial anterior se sitúa en el compartimento anterior profundo del brazo, debajo del bíceps, extendiéndose desde la mitad inferior del húmero hasta el cúbito.", f: "El músculo braquial es el flexor más potente y puro del codo, actuando de forma independiente a la posición de giro (pronación o supinación) del antebrazo." },
+    { e: "Importancia clínica", o: "Lesión nerviosa y contractura: Al estar inervado por el nervio musculocutáneo, su debilidad afecta la flexión del codo; en traumatismos graves del codo puede sufrir calcificación heterotópica (*miositis osificante*).", f: "—" }
+  ],
+  "bursa (der./izq.)": [
+    { e: "Bursa (der./izq.)", o: "Bolsas sinoviales pares situadas simétricamente en las articulaciones de los hombros (subacromiales) y codos (olecranianas) de ambos miembros superiores.", f: "Amortiguan de manera bilateral el deslizamiento tendinoso en los movimientos de elevación del brazo y apoyo del codo." },
+    { e: "Importancia clínica", o: "Evaluación comparativa: La bursitis unilateral suele deberse a traumatismo o sobrecarga mecánica del brazo dominante, mientras que la afectación bilateral puede sugerir procesos inflamatorios sistémicos (como artritis reumatoide).", f: "—" }
+  ],
+  "cúbito": [
+    { e: "Cúbito", o: "Hueso largo situado en el lado medial (interno, del lado del meñique) del antebrazo, paralelo al radio. Su extremo proximal presenta el olécranon (la prominencia dura del codo) y la escotadura troclear que se articula con el húmero.", f: "Estabiliza la articulación del codo, sirve de eje fijo alrededor del cual gira el radio durante la pronosupinación y da inserción a músculos flexores y extensores del antebrazo." },
+    { e: "Importancia clínica", o: "Fractura de olécranon y del bastonazo: Golpes directos al proteger la cara suelen fracturar la diáfisis cubital; las caídas sobre la mano o codo pueden fracturar el olécranon afectando la extensión del brazo.", f: "—" }
+  ],
+  "dedo anular": [
+    { e: "Dedo anular", o: "Cuarto dedo de la mano, situado entre el dedo medio y el meñique. Está formado por tres falanges (proximal, media y distal) articuladas con el cuarto metacarpiano.", f: "Contribuye a la fuerza de prensión (agarre de fuerza) junto con el meñique y el dedo medio, y aporta estabilidad a la palma." },
+    { e: "Importancia clínica", o: "Contractura de Dupuytren y avulsión tendinosa: Es el dedo más frecuentemente afectado por el engrosamiento fibroso de la fascia palmar (Dupuytren); también presenta riesgo de lesiones por anillos atrapados (*ring avulsion*).", f: "—" }
+  ],
+  "dedo índice": [
+    { e: "Dedo índice", o: "Segundo dedo de la mano, ubicado entre el pulgar y el dedo medio. Posee tres falanges y un músculo extensor propio (*extensor indicis*) que le permite moverse con gran independencia.", f: "Es esencial para la pinza fina de precisión junto con el pulgar (escribir, abotonar, manipular objetos pequeños) y para señalar o explorar texturas." },
+    { e: "Importancia clínica", o: "Síndrome del túnel carpiano y artrosis: Su sensibilidad (junto al pulgar y medio) suele alterarse cuando se comprime el nervio mediano en la muñeca.", f: "—" }
+  ],
+  "dedo medio": [
+    { e: "Dedo medio", o: "Tercer dedo y el más largo de la mano, situado en el eje central entre el índice y el anular, alineado con el tercer metacarpiano.", f: "Forma el eje mecánico central de la mano para el equilibrio de agarre y contribuye tanto a la fuerza de empuñamiento como a la precisión digital." },
+    { e: "Importancia clínica", o: "Dedo en gatillo y radiculopatía C7: Puede sufrir atrapamiento de su tendón flexor en la base palmar; el hormigueo exclusivo en el dedo medio orienta hacia irritación de la raíz nerviosa cervical C7.", f: "—" }
+  ],
+  "deltoides (der.)": [
+    { e: "Deltoides (der.)", o: "Músculo triangular superficial que recubre la articulación del hombro derecho, extendiéndose desde la cintura escapular derecha hasta el tercio medio del húmero derecho.", f: "Ejecuta la elevación, flexión y extensión del brazo derecho, siendo particularmente solicitado en personas diestras para levantar cargas o realizar actividades por encima de la cabeza." },
+    { e: "Importancia clínica", o: "Tendinopatía y dolor referido: La sobrecarga repetitiva en el lado derecho genera dolor lateral en el hombro que suele empeorar al dormir sobre ese costado o elevar el brazo.", f: "—" }
+  ],
+  "dorso de la mano": [
+    { e: "Dorso de la mano", o: "Cara posterior o superior de la mano, opuesta a la palma. Presenta piel fina y móvil, una prominente red venosa dorsal, escaso tejido subcutáneo y el paso superficial de los tendones extensores de los dedos.", f: "Permite el deslizamiento libre de los tendones extensores al abrir la mano y constituye una vía de drenaje venoso superficial esencial." },
+    { e: "Importancia clínica", o: "Acceso venoso e infecciones: Es el sitio más común para canalizar vías intravenosas periféricas; debido a su piel delgada y laxa, las infecciones o golpes en la mano suelen manifestarse aquí con marcada inflamación (edema).", f: "—" }
+  ],
+  "hombro": [
+    { e: "Hombro", o: "Región proximal de unión entre el tronco y el brazo, integrada por la articulación glenohumeral (cabeza del húmero y cavidad glenoidea de la escápula), las articulaciones acromioclavicular y esternoclavicular, y el manguito rotador.", f: "Es la articulación con mayor rango de movilidad del cuerpo humano, permitiendo colocar la mano en casi cualquier posición tridimensional en el espacio." },
+    { e: "Importancia clínica", o: "Luxación y síndrome del manguito rotador: Su gran movilidad sacrifica estabilidad ósea, convirtiéndola en la articulación que se luxa con mayor frecuencia y en una zona muy propensa a desgarros tendinosos.", f: "—" }
+  ],
+  "hombro (izq.,der.)": [
+    { e: "Hombro (izq.,der.)", o: "Complejos articulares pares situados simétricamente en la parte superolateral derecha e izquierda del tronco superior.", f: "Aseguran el alcance bilateral, la simetría postural de la cintura escapular y el balanceo armónico de ambos brazos durante la marcha." },
+    { e: "Importancia clínica", o: "Asimetría postural y capsulitis adhesiva: El ascenso o caída de un hombro puede reflejar escoliosis o contracturas musculares; el «hombro congelado» puede afectar inicialmente un lado y años después el contralateral.", f: "—" }
+  ],
+  "húmero": [
+    { e: "Húmero", o: "Hueso largo más grande y robusto del miembro superior; forma el esqueleto del brazo entre el hombro (cabeza humeral) y el codo (tróclea y capítulo). Presenta el surco radial en su cara posterior.", f: "Soporta las inserciones de los principales músculos del brazo y del hombro, y transmite la fuerza mecánica entre la cintura escapular y el antebrazo." },
+    { e: "Importancia clínica", o: "Fractura de la diáfisis humeral: Puede lesionar al nervio radial que rodea el hueso en el surco radial, provocando incapacidad para extender la muñeca y los dedos («mano péndula o caída»).", f: "—" }
+  ],
+  "índice": [
+    { e: "Índice", o: "Segundo dedo de la mano ubicado en el lado radial, entre el pulgar y el dedo medio; cuenta con tres falanges articuladas y gran movilidad independiente.", f: "Indispensable para la pinza de precisión, la manipulación fina de herramientas, la escritura y la exploración táctil de alta discriminación." },
+    { e: "Importancia clínica", o: "Tenosinovitis y lesiones traumáticas: Frecuente en heridas laborales por su protagonismo al manipular objetos; su sensibilidad palmar depende del nervio mediano.", f: "—" }
+  ],
+  "infraaxilar": [
+    { e: "Infraaxilar", o: "Zona topográfica lateral del tórax situada inmediatamente por debajo de la axila, sobre los arcos costales laterales (entre las líneas axilar anterior y posterior).", f: "Protege lateralmente la parrilla costal y los pulmones subyacentes; sirve de referencia clínica para la auscultación pulmonar lateral y el drenaje torácico." },
+    { e: "Importancia clínica", o: "Dolor pleurítico y accesos quirúrgicos: Zona donde se colocan habitualmente las sondas o tubos de drenaje torácico en casos de neumotórax o derrame pleural.", f: "—" }
+  ],
+  "inserción deltoides": [
+    { e: "Inserción deltoides", o: "Relieve óseo rugoso en forma de «V» situado en la cara lateral del tercio medio de la diáfisis del húmero, donde se fijan las fibras tendinosas convergentes del músculo deltoides.", f: "Actúa como punto de palanca distal para que la contracción del deltoides eleve y abduzca todo el peso del brazo." },
+    { e: "Importancia clínica", o: "Dolor referido del hombro: Con mucha frecuencia, el dolor causado por lesiones del manguito rotador o bursitis subacromial se percibe exactamente en la inserción del deltoides.", f: "—" }
+  ],
+  "muñeca (arriba)": [
+    { e: "Muñeca (arriba)", o: "Superficie posterior o dorsal de la muñeca, donde discurren los tendones extensores de la muñeca y los dedos bajo el retináculo extensor, y donde se proyecta la tabaquera anatómica en el lado radial.", f: "Permite la extensión de la muñeca y la apertura completa de los dedos; la cápsula dorsal estabiliza los huesos del carpo." },
+    { e: "Importancia clínica", o: "Quiste sinovial (ganglión dorsal): Es el lugar más común de aparición de estos quistes benignos llenos de líquido articular, visibles como un bulto blando o firme al flexionar la muñeca.", f: "—" }
+  ],
+  "muñeca (izq.,der.)": [
+    { e: "Muñeca (izq.,der.)", o: "Complejos articulares radiocarpianos pares ubicados en el extremo distal de ambos antebrazos.", f: "Posibilitan la coordinación bimanual fina, la simetría en la toma de pulso y la estabilidad de ambas manos durante el trabajo manual." },
+    { e: "Importancia clínica", o: "Artritis reumatoide: Enfermedad inflamatoria que típicamente afecta las muñecas de manera bilateral y simétrica, provocando rigidez matutina y deformidad progresiva.", f: "—" }
+  ],
+  "nudo braquial": [
+    { e: "Nudo braquial", o: "Término topográfico/descriptivo utilizado en biomagnetismo y anatomía funcional para referirse a la convergencia y entrecruzamiento principal del plexo braquial en la transición entre la base del cuello, la clavícula y la axila.", f: "Reúne y redistribuye las fibras nerviosas motoras y sensitivas provenientes de la médula cervical (C5–T1) antes de formar los nervios periféricos del brazo." },
+    { e: "Importancia clínica", o: "Compresión neurovascular: Puntos de tensión o atrapamiento en esta zona (como en el síndrome del opérculo torácico) producen hormigueo, frialdad o debilidad irradiada hacia todo el brazo y los dedos.", f: "—" }
+  ],
+  "palma (der)": [
+    { e: "Palma (der)", o: "Superficie anterior de la mano derecha, conformada por los músculos intrínsecos, arcos arteriales palmares y terminaciones de los nervios mediano y cubital derechos.", f: "En la mayoría de la población (diestros), concentra la mayor destreza motora fina, fuerza de escritura y manipulación de herramientas." },
+    { e: "Importancia clínica", o: "Eritema palmar y sobreuso: El enrojecimiento bilateral o unilateral de las palmas puede reflejar cambios hormonales o hepáticos; en la mano derecha son más frecuentes las lesiones por esfuerzo repetitivo.", f: "—" }
+  ],
+  "palma (izq)": [
+    { e: "Palma (izq)", o: "Superficie anterior de la mano izquierda, estructuralmente simétrica a la derecha y rica en terminaciones sensitivas táctiles y sudoríparas.", f: "Brinda soporte, estabilidad y agarre complementario en tareas bimanuales (o función dominante en personas zurdas)." },
+    { e: "Importancia clínica", o: "Sensibilidad diagnóstica: El hormigueo o pérdida de fuerza en la palma izquierda debe evaluarse diferenciando causas locales (túnel carpiano, cuello) frente a dolor irradiado de origen torácico si se acompaña de opresión en el pecho.", f: "—" }
+  ],
+  "palma mano": [
+    { e: "Palma mano", o: "Conjunto anatómico anterior de la mano que incluye el esqueleto metacarpiano, los arcos arteriales superficial y profundo, los tendones flexores y los músculos intrínsecos (lumbricales e interóseos).", f: "Permite conformar la concavidad de la mano para sostener líquidos, realizar agarres cilíndricos o esféricos y ejecutar movimientos finos de los dedos." },
+    { e: "Importancia clínica", o: "Infecciones de espacios palmares: Debido a los tabiques fibrosos cerrados, una infección punzante profunda en la palma puede extenderse rápidamente a través de las vainas tendinosas.", f: "—" }
+  ],
+  "plexo axilar": [
+    { e: "Plexo axilar", o: "Porción del plexo braquial que atraviesa la profundidad de la fosa axilar, rodeando estrechamente a la arteria axilar donde se organiza en fascículos (lateral, medial y posterior) antes de emitir los nervios terminales del brazo.", f: "Da origen a los principales nervios que controlan la sensibilidad y el movimiento de todo el brazo, antebrazo y mano: mediano, cubital, radial, musculocutáneo y axilar." },
+    { e: "Importancia clínica", o: "Bloqueo axilar: Es un sitio clásico de anestesia regional para cirugías de antebrazo y mano; también es vulnerable en traumatismos o compresión prolongada con muletas mal ajustadas.", f: "—" }
+  ],
+  "plexo braquial": [
+    { e: "Plexo braquial", o: "Compleja red nerviosa formada por la unión de las ramas anteriores de las raíces espinales C5, C6, C7, C8 y T1, que se extiende desde la base lateral del cuello, pasa por detrás de la clavícula y atraviesa la axila hacia el brazo.", f: "Es la única fuente de inervación motora y sensitiva de prácticamente todo el miembro superior (hombro, brazo, antebrazo y mano)." },
+    { e: "Importancia clínica", o: "Lesiones del plexo braquial: Tracciones bruscas del brazo o traumatismos obstétricos pueden provocar parálisis parciales del brazo (como la parálisis de Erb-Duchenne en C5–C6 o de Klumpke en C8–T1).", f: "—" }
+  ],
+  "plexo muñeca": [
+    { e: "Plexo muñeca", o: "Término topográfico que refiere a la convergencia de las ramas terminales nerviosas (nervio mediano en el túnel carpiano, nervio cubital en el canal de Guyon y ramas superficiales del nervio radial) junto con los vasos radial y cubital al cruzar la muñeca haci…", f: "Conduce las órdenes motoras finas hacia los músculos intrínsecos de la mano y recoge toda la sensibilidad táctil, térmica y dolorosa de los dedos y la palma." },
+    { e: "Importancia clínica", o: "Atrapamientos nerviosos: La compresión en el túnel carpiano (nervio mediano) o en el canal de Guyon (nervio cubital) genera hormigueo, dolor nocturno y pérdida de destreza digital.", f: "—" }
+  ],
+  "pulgar": [
+    { e: "Pulgar", o: "Primer dedo de la mano, situado en posición lateral (radial). A diferencia de los demás dedos, solo posee dos falanges (proximal y distal) y una articulación en silla de montar en su base (trapeciometacarpiana).", f: "Es capaz de realizar el movimiento de oposición (tocar la punta de los otros dedos), lo que otorga a la mano humana aproximadamente el 40–50 % de su capacidad funcional total." },
+    { e: "Importancia clínica", o: "Rizartrosis y tenosinovitis de De Quervain: El desgaste articular en la base del pulgar y la inflamación de sus tendones son causas muy frecuentes de dolor en la muñeca y dificultad para abrir frascos o escribir.", f: "—" }
+  ],
+  "pulso radial": [
+    { e: "Pulso radial", o: "Punto arterial superficial situado en la cara anterior y lateral (lado del pulgar) de la muñeca, en el llamado canal del pulso entre el tendón del músculo braquiorradial y el flexor radial del carpo.", f: "Permite evaluar de manera rápida y no invasiva la frecuencia cardíaca, el ritmo y la calidad de la perfusión arterial periférica." },
+    { e: "Importancia clínica", o: "Signo vital clínico: Es el sitio más utilizado en medicina para tomar el pulso en pacientes conscientes y para realizar la extracción de sangre para gasometría arterial.", f: "—" }
+  ],
+  "radio": [
+    { e: "Radio", o: "Hueso largo situado en el lado lateral (externo, del lado del pulgar) del antebrazo, paralelo al cúbito. Su extremo proximal (cabeza radial) se articula con el húmero y su extremo distal, más ancho, forma la mayor parte de la articulación de la muñeca.", f: "Gira alrededor del cúbito para permitir la pronación y supinación de la mano y soporta cerca del 80 % de la carga mecánica transmitida desde la muñeca hacia el brazo." },
+    { e: "Importancia clínica", o: "Fractura de radio distal (fractura de Colles): Es una de las fracturas más comunes en seres humanos, especialmente al apoyar la mano extendida durante una caída.", f: "—" }
+  ],
+  "retroaxilar": [
+    { e: "Retroaxilar", o: "Zona topográfica situada en la parte posterior de la axila, delimitada por los músculos dorsal ancho, redondo mayor y subescapular, en relación con el borde lateral de la escápula.", f: "Forma el soporte muscular posterior del hombro y la axila, permitiendo la extensión, aducción y rotación interna del brazo (movimiento de llevar el brazo hacia atrás)." },
+    { e: "Importancia clínica", o: "Contracturas y ganglios posteriores: Zona frecuente de puntos gatillo miofasciales por esfuerzo de tracción o postura; también puede albergar linfadenopatías posteriores.", f: "—" }
+  ],
+  "supraespinoso": [
+    { e: "Supraespinoso", o: "Músculo profundo del manguito rotador alojado en la fosa supraespinosa (por encima de la espina de la escápula). Su tendón pasa por debajo del acromion para insertarse en la parte superior del troquíter del húmero.", f: "Inicia la abducción (elevación lateral) del brazo (primeros 15–30 grados) y mantiene centrada y estable la cabeza del húmero dentro de la cavidad glenoidea." },
+    { e: "Importancia clínica", o: "Lesión más común del manguito rotador: Por su paso estrecho bajo el acromion y una zona de escasa irrigación, es el tendón del hombro que con más frecuencia sufre tendinitis, pinzamiento o roturas.", f: "—" }
+  ],
+  "tendón triceps": [
+    { e: "Tendón triceps", o: "Fuerte y gruesa banda tendinosa situada en la cara posterior del codo, formada por la unión de las tres cabezas del músculo tríceps braquial, que se inserta firmemente en la parte posterior y superior del olécranon del cúbito.", f: "Transmite la fuerza del tríceps para ejecutar la extensión del codo (estirar el brazo) y estabiliza el codo durante ejercicios de empuje." },
+    { e: "Importancia clínica", o: "Tendinitis tricipital y rotura: El sobreuso deportivo (levantamiento de pesas, lanzamientos) causa dolor posterior en el codo; una rotura completa impide extender el antebrazo contra gravedad.", f: "—" }
   ],
 };
