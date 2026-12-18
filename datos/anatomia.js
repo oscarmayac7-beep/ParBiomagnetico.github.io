@@ -137,7 +137,8 @@ window.ANATOMIA = {
     { e: "Cicatriz umbilical", o: "Resto del cordón umbilical", f: "Punto de referencia abdominal; cicatriz fibrosa" }
   ],
   "plexo cervical": [
-    { e: "Plexo cervical", o: "Ramas anteriores de C1-C4", f: "Inervación de cuello, diafragma (nervio frénico) y piel" }
+    { e: "Plexo cervical", o: "Red nerviosa formada por la unión de las ramas anteriores de los nervios espinales C1 a C4, situada profundamente en la parte lateral del cuello, por debajo del músculo esternocleidomastoideo.", f: "Inerva sensitivamente la piel del cuello, parte posterior del cráneo y hombro; motoramente inerva músculos profundos del cuello y origina el nervio frénico (C3–C5), vital para contraer el diafragma y respirar." },
+    { e: "Importancia clínica", o: "Bloqueo del plexo cervical: Utilizado en anestesia regional para cirugías de cuello (como endarterectomía carotídea) sin necesidad de anestesia general.", f: "—" }
   ],
   "sacro": [
     { e: "Hueso sacro", o: "Columna lumbar → cóccix", f: "Transmite la carga del tronco a la pelvis" }
@@ -168,7 +169,8 @@ window.ANATOMIA = {
     { e: "Pleura visceral y parietal", o: "Reviste el pulmón y la cavidad torácica", f: "Lubricación y presión negativa para la respiración" }
   ],
   "tiroides": [
-    { e: "Glándula tiroides", o: "Cuello, delante de la tráquea", f: "Secreta T3 y T4; regula el metabolismo" }
+    { e: "Tiroides", o: "Glándula endocrina con forma de mariposa, situada en la parte anterior e inferior del cuello por delante y a los lados de la tráquea (debajo del cartílago tiroides). Consta de dos lóbulos unidos por un istmo central.", f: "Produce las hormonas tiroxina (T4) y triyodotironina (T3), que regulan el metabolismo basal, la energía, la temperatura corporal, el ritmo cardíaco y el desarrollo cerebral; también secreta calcitonina." },
+    { e: "Importancia clínica", o: "Hipotiroidismo, hipertiroidismo y bocio: Alteraciones hormonales frecuentes que modifican el peso, la energía y la frecuencia cardíaca; el aumento de tamaño glandular (bocio o nódulos) requiere evaluación por ultrasonido.", f: "—" }
   ],
   "útero": [
     { e: "Cuerpo y cuello uterinos", o: "Trompas → vagina", f: "Implantación y gestación; menstruación" }
@@ -192,7 +194,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Hernia hiatal (deslizamiento tipo I y paraesofágica tipo II) y ERGE", f: "El ascenso de la unión gastroesofágica favorece el reflujo ácido" }
   ],
   "nervio vago": [
-    { e: "Nervio vago (X par craneal)", o: "Bulbo raquídeo → vísceras torácicas y abdominales", f: "Función parasimpática: digestión, frecuencia cardíaca y respiración" }
+    { e: "Nervio vago", o: "Nervio craneal mixto más largo y extenso del cuerpo; nace en el bulbo raquídeo, desciende por ambos lados del cuello dentro de la vaina carotídea y continúa hacia el tórax y el abdomen.", f: "Principal nervio del sistema nervioso parasimpático: disminuye la frecuencia cardíaca, estimula la digestión y secreción glandular, controla la movilidad de la laringe/faringe (voz y deglución) y recoge sensibilidad visceral de órganos torácicos y abdominales." },
+    { e: "Importancia clínica", o: "Síncope vasovagal y disfonía: Su hiperestimulación provoca caída brusca de la frecuencia cardíaca y presión arterial (desmayo); su lesión en cirugía tiroidea o cervical puede causar ronquera por parálisis de cuerda vocal.", f: "—" }
   ],
   "pómulo": [
     { e: "Pómulo", o: "Prominencia facial lateral y superior de la mejilla, situada por debajo y afuera del ojo, formada por el hueso cigomático (malar) y cubierta por piel, grasa malar y músculos faciales.", f: "Define el contorno y proyección del tercio medio facial, protege la órbita ocular lateral e inferior y absorbe impactos laterales." },
@@ -217,7 +220,8 @@ window.ANATOMIA = {
     { e: "Canal vaginal", o: "Útero → vulva", f: "Canal del parto y salida del flujo menstrual" }
   ],
   "atlas": [
-    { e: "Vértebra C1", o: "Base del cráneo → axis (C2)", f: "Sostiene el cráneo y permite el movimiento de la cabeza" }
+    { e: "Atlas", o: "Primera vértebra cervical, situada inmediatamente debajo del cráneo. Tiene forma de anillo óseo (carece de cuerpo vertebral y de apófisis espinosa) y se articula arriba con los cóndilos del hueso occipital y abajo con el axis (C2).", f: "Sostiene directamente el peso del cráneo («como el titán Atlas») y permite el movimiento de flexión y extensión de la cabeza (asentir / decir «sí»)." },
+    { e: "Importancia clínica", o: "Subluxación y fractura de Jefferson: Traumatismos axiales en la coronilla pueden fracturar este anillo; su desplazamiento compromete gravemente la médula cervical alta y el bulbo raquídeo.", f: "—" }
   ],
   "cóccix": [
     { e: "Hueso cóccix", o: "Extremo inferior del sacro", f: "Inserción de músculos y ligamentos pelvianos" }
@@ -235,7 +239,8 @@ window.ANATOMIA = {
     { e: "Ovario", o: "Pelvis, a ambos lados del útero", f: "Producción de óvulos y hormonas sexuales" }
   ],
   "paratiroides": [
-    { e: "Glándulas paratiroides", o: "Cara posterior de la tiroides", f: "Regulan el calcio y el fósforo sanguíneos" }
+    { e: "Paratiroides", o: "Cuatro (ocasionalmente más) pequeñas glándulas endocrinas del tamaño de una lenteja situadas en la cara posterior de los lóbulos de la glándula tiroides en la parte baja del cuello.", f: "Secretan la hormona paratiroidea (PTH), esencial para mantener en equilibrio los niveles de calcio y fósforo en la sangre, huesos y riñones." },
+    { e: "Importancia clínica", o: "Hiperparatiroidismo e hipoparatiroidismo: El exceso de PTH eleva el calcio en sangre causando cálculos renales y debilidad ósea; su deficiencia (frecuente tras cirugía de tiroides) provoca calambres y hormigueos por calcio bajo (hipocalcemia).", f: "—" }
   ],
   "parótida": [
     { e: "Parótida", o: "Es la glándula salival mayor más grande del cuerpo; se sitúa en la región lateral de la cara, por delante y debajo de la oreja, cubriendo la rama mandibular. Su conducto (de Stenon) desemboca frente al segundo molar superior.", f: "Produce saliva acuosa (serosa) rica en amilasa salival, indispensable para humedecer el alimento y comenzar la digestión de los carbohidratos durante la masticación." },
@@ -301,13 +306,15 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Ataxia cerebelosa: Las lesiones cerebelosas (por infarto, tumores, alcohol o traumatismos) producen marcha inestable, falta de coordinación al realizar movimientos dirigidos (*dismetría*), temblor de intención y habla arrastrada (*disartria*).", f: "—" }
   ],
   "cervical": [
-    { e: "Columna cervical", o: "C1 a C7", f: "Sostiene el cráneo y permite el movimiento del cuello" }
+    { e: "Cervical", o: "Comprende el segmento superior de la columna vertebral y las estructuras blandas del cuello, extendiéndose desde la base del cráneo hasta la primera vértebra torácica (T1).", f: "Sostiene y moviliza la cabeza, protege la médula espinal cervical y sirve de conducto para vasos sanguíneos vitales (carótidas, yugulares y arterias vertebrales), vías respiratorias y digestivas." },
+    { e: "Importancia clínica", o: "Cervicalgia y latigazo cervical: Muy frecuente por malas posturas, tensión muscular o accidentes automovilísticos; puede irradiar dolor o hormigueo hacia los brazos si se irritan las raíces nerviosas.", f: "—" }
   ],
   "costal": [
     { e: "Arcos costales", o: "Costillas → esternón", f: "Protección torácica y mecánica respiratoria" }
   ],
   "esternocleidomastoideo": [
-    { e: "Músculo esternocleidomastoideo", o: "Esternón y clavícula → apófisis mastoides", f: "Rotación y flexión del cuello" }
+    { e: "Esternocleidomastoideo", o: "Músculo superficial, grueso y prominente en la cara anterolateral del cuello. Nace por dos cabezas en el esternón y la clavícula, y asciende oblicuamente hasta insertarse en la apófisis mastoides del hueso temporal.", f: "Al contraerse ambos lados, flexiona el cuello hacia adelante; al contraerse un solo lado, inclina la cabeza hacia ese mismo lado y gira la cara hacia el lado opuesto. También es músculo accesorio de la respiración." },
+    { e: "Importancia clínica", o: "Tortícolis congénita o espasmódica: Su acortamiento o espasmo mantiene la cabeza inclinada y rotada; además, sirve como guía anatómica para ubicar la vena yugular interna y la arteria carótida.", f: "—" }
   ],
   "esternón": [
     { e: "Esternón", o: "Línea media anterior del tórax", f: "Protección y unión de las costillas" }
@@ -351,13 +358,16 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Rotura capsular y hematoma perirrenal", f: "El traumatismo puede producir hemorragia subcapsular" }
   ],
   "carótida": [
-    { e: "Arteria carótida", o: "Cayado aórtico → cabeza y cuello", f: "Riego sanguíneo del encéfalo" }
+    { e: "Carótida", o: "Gran arteria par que asciende por la región anterolateral del cuello dentro de la vaina carotídea (junto a la vena yugular interna y el nervio vago).…", f: "Es la principal vía de suministro de sangre oxigenada al cerebro, ojos, cara y cuero cabelludo. En su bifurcación aloja el seno carotídeo (regula la presión arterial) y el cuerpo carotídeo (detecta niveles de oxígeno)." },
+    { e: "Importancia clínica", o: "Aterosclerosis carotídea y ACV: El estrechamiento por placas de grasa (estenosis carotídea) es una causa mayor de infarto cerebral; además, en esta arteria se palpa el pulso central de emergencia.", f: "—" }
   ],
   "cervicales": [
-    { e: "Columna cervical", o: "C1 a C7", f: "Sostiene el cráneo y permite el movimiento del cuello" }
+    { e: "Cervicales", o: "Grupo de 7 vértebras que forman el esqueleto axial del cuello, caracterizadas por tener una curvatura cóncava posterior (lordosis cervical) y forámenes en sus apófisis transversas para las arterias vertebrales.", f: "Permiten el amplio rango de movimiento de la cabeza, protegen la médula espinal cervical y forman el canal para la vascularización posterior del cerebro." },
+    { e: "Importancia clínica", o: "Espondilosis y rectificación cervical: El desgaste articular o contractura muscular crónica puede rectificar la curvatura normal causando rigidez, mareos y cefalea tensional.", f: "—" }
   ],
   "cervical 1": [
-    { e: "Atlas (C1)", o: "Base del cráneo → axis (C2)", f: "Sostiene el cráneo y permite el movimiento de la cabeza" }
+    { e: "Cervical 1", o: "Primera vértebra del cuello, articulada con el cráneo (occipital) y con C2. Carece de cuerpo vertebral y disco intervertebral superior.", f: "Soporta el cráneo y permite el movimiento de flexión-extensión (decir «sí»)." },
+    { e: "Importancia clínica", o: "Inestabilidad atlanto-occipital: Lesiones traumáticas severas o artritis reumatoide en este nivel ponen en riesgo directo al bulbo raquídeo.", f: "—" }
   ],
   "codo": [
     { e: "Articulación del codo", o: "Húmero + radio y cúbito", f: "Flexoextensión y pronosupinación" }
@@ -476,14 +486,16 @@ window.ANATOMIA = {
     { e: "Escápula", o: "Tórax posterior", f: "Inserción muscular y movilidad del hombro" }
   ],
   "hueco de garganta": [
-    { e: "Fosa supraesternal", o: "Cuello, base del cuello", f: "Referencia anatómica" }
+    { e: "Hueco de garganta", o: "Depresión superficial bien palpable en la línea media de la base anterior del cuello, situada inmediatamente por encima del manubrio del esternón y entre los extremos mediales de ambas clavículas.", f: "Sirve de referencia superficial para acceder a la tráquea cervical y palpar el arco aórtico o la posición central traqueal." },
+    { e: "Importancia clínica", o: "Tiraje supraesternal: El hundimiento marcado de este hueco durante la inspiración es un signo clínico de dificultad respiratoria importante.", f: "—" }
   ],
   "lacrimal": [
     { e: "Lacrimal", o: "Incluye el hueso lagrimal (pequeño hueso par en la pared medial de la órbita) y el aparato lagrimal, cuya glándula principal se ubica en la esquina superolateral de la órbita.", f: "Produce, distribuye y drena la película lagrimal, esencial para nutrir, oxigenar, lubricar y proteger la córnea contra microorganismos y cuerpos extraños." },
     { e: "Importancia clínica", o: "Ojo seco y dacrioadenitis: La producción insuficiente de lágrimas causa ardor, irritación y daño corneal; la inflamación glandular produce dolor y aumento de volumen en el párpado superior externo.", f: "—" }
   ],
   "laringe": [
-    { e: "Laringe", o: "Cuello", f: "Fonación y paso del aire" }
+    { e: "Laringe", o: "Órgano tubular cartilaginoso situado en la línea media anterior del cuello (entre C3 y C6), por debajo del hueso hioides y por encima de la tráquea. Está formado por cartílagos como el tiroides («nuez de Adán»), cricoides, epiglotis y aritenoides.", f: "Permite el paso del aire, protege las vías respiratorias bajas durante la deglución y aloja las cuerdas vocales para generar la voz (fonación)." },
+    { e: "Importancia clínica", o: "Laringitis y cáncer laríngeo: La inflamación viral o irritación por tabaco produce ronquera (disfonía); la dificultad respiratoria alta con estridor exige atención inmediata.", f: "—" }
   ],
   "lóbulo hepático": [
     { e: "Lóbulo derecho e izquierdo del hígado", o: "División del hígado por el ligamento falciforme", f: "Referencia anatómica de la lámina: lóbulo derecho (mayor) y lóbulo izquierdo, con el diafragma seccionado" }
@@ -1019,5 +1031,101 @@ window.ANATOMIA = {
   "temporoccipital": [
     { e: "Temporoccipital", o: "Zona de transición cortical y craneal situada en la parte posteroinferior y lateral del cerebro, donde convergen la porción posterior del lóbulo temporal y la porción anterior y lateral del lóbulo occipital (sobre la unión de los huesos temporal y occipital).", f: "Integra el procesamiento visual complejo con la memoria y el lenguaje: es fundamental para el reconocimiento de rostros (área fusiforme facial), la lectura rápida de palabras, el reconocimiento de objetos y la percepción del movimiento." },
     { e: "Importancia clínica", o: "Prosopagnosia y alexia: Lesiones en la corteza temporooccipital (especialmente en el giro fusiforme o su conexión con la vía visual) pueden impedir reconocer caras familiares o provocar dificultad adquirida para leer.", f: "—" }
+  ],
+  "adenoides": [
+    { e: "Adenoides", o: "Masa de tejido linfoide situada en la pared posterosuperior de la nasofaringe (techo de la garganta detrás de la nariz), cerca de la desembocadura de la trompa de Eustaquio.", f: "Forman parte del anillo linfático de Waldeyer, actuando como primera línea de defensa inmunológica en la infancia al atrapar y combatir virus y bacterias inhalados por la nariz." },
+    { e: "Importancia clínica", o: "Hipertrofia adenoidea: Su agrandamiento en niños obstruye la respiración nasal, provocando respiración bucal, ronquidos, apnea del sueño e infecciones recurrentes del oído medio (otitis).", f: "—" }
+  ],
+  "amígdala palatina": [
+    { e: "Amígdala palatina", o: "Par de masas ovaladas de tejido linfoide alojadas en las fosas amigdalinas (paredes laterales de la orofaringe), situadas entre los pilares palatogloso y palatofaríngeo a los lados del fondo de la boca.", f: "Integran el anillo de Waldeyer; producen linfocitos y anticuerpos para neutralizar patógenos que ingresan por vía oral o nasal." },
+    { e: "Importancia clínica", o: "Amigdalitis (anginas): Inflamación infecciosa viral o bacteriana que causa dolor intenso al tragar (odinofagia), fiebre, enrojecimiento y placas blanquecinas; en casos complicados puede formar un absceso periamigdalino.", f: "—" }
+  ],
+  "amígdala palatina (der./izq.)": [
+    { e: "Amígdala palatina (der./izq.)", o: "Estructuras linfoides pares situadas simétricamente en la pared lateral derecha e izquierda de la orofaringe, visibles al abrir la boca detrás del paladar blando.", f: "Proporcionan vigilancia inmunológica bilateral para la vía aérea y digestiva superior." },
+    { e: "Importancia clínica", o: "Asimetría amigdalina: Aunque ambas suelen inflamarse a la par en infecciones comunes, un aumento de tamaño marcado y unilateral persistente requiere evaluación médica para descartar abscesos o procesos neoplásicos.", f: "—" }
+  ],
+  "angina": [
+    { e: "Angina", o: "En el uso cotidiano y clínico en español, el término anginas se refiere popularmente a las amígdalas palatinas y al estrechamiento posterior de la cavidad oral (istmo de las fauces) que da paso a la orofaringe.", f: "Actúa como puerta inmunológica y de tránsito para el aire y el bolo alimenticio entre la boca y la garganta." },
+    { e: "Importancia clínica", o: "Faringoamigdalitis aguda: Infección frecuente caracterizada por inflamación de la garganta, fiebre y ganglios cervicales sensibles.", f: "—" }
+  ],
+  "carótida (der.)": [
+    { e: "Carótida (der.)", o: "Arteria carótida común derecha que nace del tronco braquiocefálico (a diferencia de la izquierda, que nace directo del cayado aórtico) y asciende por el lado derecho del cuello.", f: "Irriga la hemicara derecha y el hemisferio cerebral derecho mediante sus ramas externa e interna." },
+    { e: "Importancia clínica", o: "Déficit neurológico contralateral: La obstrucción o embolia en la carótida interna derecha produce síntomas en el lado izquierdo del cuerpo (debilidad o pérdida sensitiva) y posible ceguera transitoria del ojo derecho.", f: "—" }
+  ],
+  "cervical 2": [
+    { e: "Cervical 2", o: "Segunda vértebra cervical; su rasgo distintivo es una proyección ósea vertical en su parte anterior llamada apófisis odontoides (diente), que encaja en el arco anterior del atlas (C1).", f: "Actúa como pivote mecánico para permitir el movimiento de rotación de la cabeza (decir «no»)." },
+    { e: "Importancia clínica", o: "Fractura de la odontoides: Lesión seria frecuente en caídas de adultos mayores o accidentes de tráfico, con alto riesgo de compresión medular alta.", f: "—" }
+  ],
+  "cervical 3": [
+    { e: "Cervical 3", o: "Tercera vértebra cervical, situada debajo del axis (C2). Presenta el diseño típico de vértebra cervical: cuerpo pequeño, forámenes transversos (por donde pasan las arterias vertebrales) y apófisis espinosa bífida.", f: "Contribuye a la curvatura lordótica normal del cuello y da salida a la raíz nerviosa C3, clave en la sensibilidad lateral del cuello y junto con C4–C5 en la inervación del diafragma (nervio frénico)." },
+    { e: "Importancia clínica", o: "Compresión radicular C3: Puede causar dolor en la parte lateral del cuello, nuca y región superior del trapecio.", f: "—" }
+  ],
+  "cervical 4": [
+    { e: "Cervical 4", o: "Cuarta vértebra cervical, situada en la zona media del cuello, a la altura aproximada del borde superior del cartílago tiroides.", f: "Da estabilidad y movilidad cervical media; su raíz nerviosa C4 es esencial para la sensibilidad de los hombros y forma el componente principal del nervio frénico que controla la respiración diafragmática." },
+    { e: "Importancia clínica", o: "Lesión medular C4 o superior: Puede paralizar el diafragma y requerir soporte ventilatorio mecánico.", f: "—" }
+  ],
+  "cervical 5": [
+    { e: "Cervical 5", o: "Quinta vértebra cervical, localizada en la región media-inferior del cuello.", f: "Participa en la flexión-extensión cervical y protege la salida de la raíz nerviosa C5, que controla el músculo deltoides (levantar el brazo), el bíceps y la sensibilidad externa del hombro." },
+    { e: "Importancia clínica", o: "Radiculopatía C5: Una hernia discal C4–C5 provoca debilidad para elevar el brazo, disminución del reflejo bicipital y dolor en el hombro.", f: "—" }
+  ],
+  "cervical 6": [
+    { e: "Cervical 6", o: "Sexta vértebra cervical, ubicada cerca de la base del cuello, a nivel del cartílago cricoides.", f: "Soporta gran carga mecánica cervical; su raíz nerviosa C6 inerva la extensión de la muñeca, el bíceps y la sensibilidad del antebrazo lateral y dedo pulgar." },
+    { e: "Importancia clínica", o: "Hernia discal C5–C6: Es uno de los niveles más frecuentes de desgaste cervical; causa hormigueo hacia el pulgar e índice y debilidad al extender la muñeca.", f: "—" }
+  ],
+  "cervical 7": [
+    { e: "Cervical 7", o: "Séptima y última vértebra cervical, de transición hacia la columna torácica. Se distingue fácilmente al palpar la base posterior del cuello por su apófisis espinosa larga y no bífida.", f: "Sirve de anclaje muscular firme para ligamentos nucales y trapecio; su raíz C7 controla el músculo tríceps (extender el codo), la flexión de la muñeca y la sensibilidad del dedo medio." },
+    { e: "Importancia clínica", o: "Hernia discal C6–C7: Nivel muy común de radiculopatía cervical; genera dolor irradiado por detrás del brazo hasta el dedo medio y debilidad del tríceps.", f: "—" }
+  ],
+  "cérvico": [
+    { e: "Cérvico", o: "Término topográfico utilizado en clínica y terapia manual para designar la región cervical o la zona de transición cérvico-dorsal (C7–T1) en la base posterior del cuello.", f: "Transfiere las cargas mecánicas y el movimiento entre la columna cervical móvil y la columna torácica rígida." },
+    { e: "Importancia clínica", o: "Sobrecarga postural: Es una de las zonas donde con mayor frecuencia se acumula tensión muscular, rigidez y puntos gatillo asociados al uso prolongado de pantallas.", f: "—" }
+  ],
+  "cuello": [
+    { e: "Cuello", o: "Segmento anatómico estrecho que conecta la cabeza con el tronco (tórax), delimitado arriba por la base de la mandíbula y del cráneo, y abajo por las clavículas y el manubrio del esternón.", f: "Sirve de corredor compacto para estructuras vitales: vía aérea (laringe, tráquea), vía digestiva (faringe, esófago), grandes vasos (carótidas, yugulares), glándulas (tiroides, paratiroides), nervios (vago, frénico, plexo cervical) y médula espinal." },
+    { e: "Importancia clínica", o: "Traumatismos y masas cervicales: Cualquier inflamación ganglionar, aumento tiroideo o herida penetrante requiere evaluación cuidadosa por la cercanía de grandes vasos y vías respiratorias.", f: "—" }
+  ],
+  "cuello de fémur": [
+    { e: "Cuello de fémur", o: "*(Nota topográfica: Aunque se incluye en esta lista, anatómicamente no se encuentra en el cuello cervical sino en la cadera/muslo proximal).Es el segmento óseo estrecho e inclinado del fémur que une la cabeza femoral (dentro del acetábulo) con el cuerpo del fé…", f: "Transmite el peso del tronco desde la pelvis hacia las piernas y actúa como brazo de palanca para los músculos glúteos durante la marcha." },
+    { e: "Importancia clínica", o: "Fractura de cadera (cuello femoral): Muy común en adultos mayores con osteoporosis tras caídas laterales; puede interrumpir el riego sanguíneo hacia la cabeza femoral provocando necrosis avascular.", f: "—" }
+  ],
+  "elevador escápula": [
+    { e: "Elevador escápula", o: "Músculo largo y acintado situado en la parte posterolateral del cuello; nace en las apófisis transversas de las vértebras C1 a C4 y desciende hasta insertarse en el ángulo superior medial de la escápula (omóplato).", f: "Eleva y rota ligeramente la escápula hacia abajo; cuando la escápula está fija, ayuda a inclinar y extender lateralmente el cuello." },
+    { e: "Importancia clínica", o: "Contractura cervical («tortícolis»): Es uno de los músculos que más se acorta y duele por estrés, malas posturas frente al computador o dormir en posición inadecuada.", f: "—" }
+  ],
+  "epiclavio": [
+    { e: "Epiclavio", o: "Término topográfico que designa la zona situada inmediatamente por encima de la clavícula (fosa supraclavicular), en la base anterolateral del cuello. En profundidad aloja el plexo braquial, la arteria subclavia y la cúpula pulmonar.", f: "Punto de referencia anatómica para palpar ganglios linfáticos supraclaviculares, el pulso subclavio y el trayecto nervioso hacia el brazo." },
+    { e: "Importancia clínica", o: "Ganglio de Virchow: El aumento de tamaño de un ganglio supraclavicular izquierdo suele ser un signo clínico relevante de procesos inflamatorios o neoplásicos torácicos o abdominales.", f: "—" }
+  ],
+  "epiglotis": [
+    { e: "Epiglotis", o: "Lámina de cartílago elástico con forma de hoja situada en la parte superior de la laringe, detrás de la base de la lengua y del hueso hioides, proyectándose sobre la entrada de la glotis.", f: "Actúa como una válvula protectora dinámica: permanece abierta para permitir el paso del aire hacia la tráquea y se pliega hacia atrás al tragar para evitar que alimentos o líquidos entren en la vía aérea (aspiración)." },
+    { e: "Importancia clínica", o: "Epiglotitis aguda: Inflamación infecciosa rápida que puede obstruir gravemente la vía respiratoria causando estridor, babeo y dificultad para respirar (emergencia médica).", f: "—" }
+  ],
+  "esplenio (izq.)": [
+    { e: "Esplenio (izq.)", o: "Músculo plano y ancho situado en la parte posterior y lateral izquierda del cuello (*splenius capitisy *splenius cervicis*), que se origina en el ligamento nucal y vértebras C7–T6 y asciende hasta el hueso occipital y la apófisis mastoides izquierda.", f: "Extiende la cabeza junto con el lado derecho; al contraerse de forma aislada, inclina y gira la cabeza hacia la izquierda." },
+    { e: "Importancia clínica", o: "Contractura unilateral: Su tensión suele causar rigidez cervical izquierda y dolor referido hacia la sien o detrás del ojo izquierdo.", f: "—" }
+  ],
+  "garganta": [
+    { e: "Garganta", o: "Término común que engloba la faringe (tubo muscular que se extiende desde detrás de la nariz y boca hasta el esófago) y la entrada de la laringe, situadas en la parte anterior y media del cuello.", f: "Conduce de forma coordinada el aire hacia los pulmones y los alimentos hacia el esófago, además de participar en la resonancia vocal y la defensa inmunitaria." },
+    { e: "Importancia clínica", o: "Faringitis y reflujo faringolaríngeo: Irritación viral, bacteriana o por ácido gástrico que genera ardor, tos seca y carraspeo frecuente.", f: "—" }
+  ],
+  "hueso hioides": [
+    { e: "Hueso hioides", o: "Pequeño hueso impar en forma de herradura («U») situado en la parte anterior y superior del cuello, justo debajo de la mandíbula y por encima del cartílago tiroides. Es el único hueso del cuerpo humano que no se articula directamente con ningún otro hueso;…", f: "Actúa como anclaje móvil para los músculos de la lengua, el suelo de la boca, la faringe y la laringe, permitiendo hablar y tragar con fluidez." },
+    { e: "Importancia clínica", o: "Fractura del hioides: Relativamente rara por su movilidad, pero de gran relevancia en medicina legal y traumatismos cervicales directos (estrangulación o impactos frontales en el cuello).", f: "—" }
+  ],
+  "nuca": [
+    { e: "Nuca", o: "Región posterior del cuello situada desde la base del hueso occipital hasta la prominencia vertebral C7. Está formada por piel gruesa, ligamento nucal y músculos profundos y superficiales (trapecio, esplenios, semiespinoso y suboccipitales).", f: "Sostiene el cráneo contra la gravedad, mantiene la postura erecta y permite la extensión y rotación cervical posterior." },
+    { e: "Importancia clínica", o: "Rigidez de nuca y cefalea: La rigidez dolorosa al flexionar el cuello es un signo de alarma en infecciones meníngeas (meningitis), mientras que las contracturas musculares originan cefalea tensional común.", f: "—" }
+  ],
+  "tráquea": [
+    { e: "Tráquea", o: "Conducto respiratorio tubular (de unos 10 a 12 cm de largo) que desciende por la línea media anterior del cuello desde la laringe (C6) hacia el tórax, donde se bifurca en los bronquios principales. Está reforzada por anillos cartilaginosos en forma de «C».", f: "Conduce el aire limpio, tibio y húmedo hacia y desde los pulmones; su mucosa ciliada atrapa y expulsa partículas y moco hacia la garganta." },
+    { e: "Importancia clínica", o: "Traqueostomía y compresión traqueal: Es el sitio de acceso de emergencia para asegurar la respiración cuando hay obstrucción laríngea; bocios grandes o tumores pueden desviarla o comprimirla.", f: "—" }
+  ],
+  "vago": [
+    { e: "Vago", o: "Par de nervios craneales (X par) que descienden simétricamente por las regiones laterales del cuello dentro de las vainas carotídeas hacia el tórax y el abdomen.", f: "Coordina la respuesta de relajación, digestión y recuperación del organismo (sistema parasimpático), además de funciones vitales de deglución y fonación." },
+    { e: "Importancia clínica", o: "Disautonomía y reflejo vagal: El desequilibrio en el tono vagal se asocia con mareos ortostáticos, bradicardia o alteraciones digestivas funcionales.", f: "—" }
+  ],
+  "vago (izq.)": [
+    { e: "Vago (izq.)", o: "Nervio vago del lado izquierdo, que desciende por el cuello izquierdo entre la arteria carótida común izquierda y la vena yugular interna izquierda, pasando por delante del arco aórtico en el tórax.", f: "Da origen al nervio laríngeo recurrente izquierdo (que rodea el arco aórtico y sube a la laringe) y participa en la regulación del nódulo auriculoventricular cardíaco y la motilidad gástrica anterior." },
+    { e: "Importancia clínica", o: "Estimulación del nervio vago izquierdo: Es el lado preferido en medicina para implantar estimuladores vagales (tratamiento de epilepsia refractaria y depresión) porque tiene menor efecto directo sobre el ritmo cardíaco que el vago derecho.", f: "—" }
   ],
 };
