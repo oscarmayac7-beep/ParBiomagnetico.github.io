@@ -10,8 +10,8 @@ window.ANATOMIA = {
     { e: "Conductos hepáticos (derecho e izquierdo)", o: "Se unen para formar el conducto hepático común", f: "Transportan la bilis producida por los hepatocitos hacia la vesícula biliar y el duodeno" }
   ],
   "timo": [
-    { e: "Lóbulos tímicos", o: "Epitelio endodérmico de la 3.ª bolsa faríngea", f: "Maduración y selección de linfocitos T" },
-    { e: "Corpúsculos de Hassall", o: "Médula tímica", f: "Diferenciación de células T reguladoras" }
+    { e: "Timo", o: "Órgano linfoide primario bilobulado situado en el mediastino anterior y superior, justo detrás del manubrio del esternón y delante de los grandes vasos cardíacos. Es grande en niños y se atrofia progresivamente (reemplazado por grasa) en la edad adulta.", f: "Es esencial para la maduración y educación de los linfocitos T (células T), pilares de la inmunidad celular adaptativa que permiten al cuerpo defenderse de virus y tumores sin atacar sus propios tejidos." },
+    { e: "Importancia clínica", o: "Timoma y miastenia gravis: Tumores o hiperplasia del timo se asocian frecuentemente con trastornos autoinmunes como la miastenia gravis (debilidad muscular fluctuante).", f: "—" }
   ],
   "hipófisis": [
     { e: "Hipófisis (glándula pituitaria)", o: "Glándula del tamaño de un guisante en la silla turca del esfenoides", f: "Conectada al hipotálamo por el infundíbulo" },
@@ -54,8 +54,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Diverticulosis y diverticulitis; estenosis o cáncer colorrectal izquierdo", f: "Menor calibre y heces más sólidas favorecen la obstrucción temprana" }
   ],
   "corazón": [
-    { e: "Aurículas y ventrículos", o: "Venas cavas y pulmonares → arteria aorta y pulmonar", f: "Bombea la sangre a la circulación pulmonar y sistémica" },
-    { e: "Válvulas cardíacas", o: "Entre aurículas y ventrículos; a la salida de grandes vasos", f: "Impiden el reflujo sanguíneo" }
+    { e: "Corazón", o: "Órgano muscular hueco, cónico y del tamaño aproximado de un puño, situado en el mediastino medio, ligeramente desplazado hacia la izquierda detrás del esternón. Posee cuatro cavidades: dos aurículas (superiores) y dos ventrículos (inferiores).", f: "Actúa como una doble bomba muscular incansable que impulsa sangre desoxigenada hacia los pulmones (circulación pulmonar) y sangre oxigenada hacia todo el cuerpo (circulación sistémica)." },
+    { e: "Importancia clínica", o: "Enfermedad cardiovascular: Insuficiencia cardíaca, arritmias, valvulopatías e infarto agudo de miocardio constituyen la principal causa de morbimortalidad a nivel mundial.", f: "—" }
   ],
   "occipital": [
     { e: "Occipital", o: "Hueso occipital: Hueso impar y simétrico que forma la parte posterior e inferior del cráneo (nuca) y rodea el foramen magno (por donde sale la médula espinal). Lóbulo occipital: El más pequeño y posterior de los cuatro lóbulos cerebrales,…", f: "El hueso brinda protección rígida a la fosa posterior y sirve de anclaje a los músculos cervicales posteriores; el lóbulo occipital es el centro principal del procesamiento visual consciente." },
@@ -114,7 +114,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Otitis, hipoacusia y vértigo: Infecciones, daño neurosensorial por ruido o trastornos vestibulares (como vértigo posicional paroxístico benigno) alteran la audición o generan mareo e inestabilidad.", f: "—" }
   ],
   "vejiga": [
-    { e: "Vejiga urinaria", o: "Uréteres → uretra", f: "Almacena la orina hasta la micción" }
+    { e: "Vejiga", o: "Órgano muscular hueco y elástico (músculo *detrusor*) situado en la parte anterior de la pelvis menor, detrás de la sínfisis del pubis.", f: "Almacena la orina que llega continuamente por los uréteres (capacidad habitual de 300 a 500 ml) y se contrae de forma coordinada para vaciarla a través de la uretra." },
+    { e: "Importancia clínica", o: "Cistitis e incontinencia: Las infecciones urinarias bajas inflaman sus paredes provocando ardor al orinar y urgencia miccional frecuente.", f: "—" }
   ],
   "cola de páncreas": [
     { e: "Cola del páncreas", o: "Extremo izquierdo, intraperitoneal y móvil, en el hipocondrio izquierdo (T12-L1)", f: "Única porción móvil del páncreas, envuelta por el ligamento esplenorrenal" },
@@ -132,7 +133,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Glositis, úlceras y desviación hipoglosa: Cambios de color o textura reflejan carencias nutricionales (hierro, vitamina B12); si al sacarla se desvía hacia un lado, sugiere lesión del nervio hipogloso (XII par).", f: "—" }
   ],
   "nervio inguinal": [
-    { e: "Nervio ilioinguinal", o: "Rama de L1 → región inguinal y genital", f: "Sensibilidad de la ingle y escroto/labios mayores" }
+    { e: "Nervio inguinal", o: "Nervios mixtos originados en la raíz espinal L1 del plexo lumbar que atraviesan la pared abdominal baja y el conducto inguinal para emerger sobre la ingle y los genitales externos.", f: "Proporcionan sensibilidad cutánea a la ingle, la parte interna alta del muslo, el pubis y el escroto o labios mayores, e inervan fibras inferiores de los músculos abdominales." },
+    { e: "Importancia clínica", o: "Neuralgia inguinal: Puede ocurrir por compresión muscular o atrapamiento cicatricial tras una cirugía de hernia inguinal, causando ardor o dolor punzante en la ingle.", f: "—" }
   ],
   "ombligo": [
     { e: "Cicatriz umbilical", o: "Resto del cordón umbilical", f: "Punto de referencia abdominal; cicatriz fibrosa" }
@@ -142,7 +144,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Bloqueo del plexo cervical: Utilizado en anestesia regional para cirugías de cuello (como endarterectomía carotídea) sin necesidad de anestesia general.", f: "—" }
   ],
   "sacro": [
-    { e: "Hueso sacro", o: "Columna lumbar → cóccix", f: "Transmite la carga del tronco a la pelvis" }
+    { e: "Sacro", o: "Hueso grande, triangular y en forma de cuña situado en la base de la columna vertebral, entre L5 (arriba) y el cóccix (abajo), encajado entre ambos huesos ilíacos de la pelvis (articulaciones sacroilíacas).…", f: "Transmite y distribuye el peso del tronco desde la columna hacia la pelvis y las piernas, y forma la pared posterior protectora de la cavidad pélvica." },
+    { e: "Importancia clínica", o: "Sacroileítis: Inflamación de la articulación sacroilíaca que causa dolor profundo en el glúteo y espalda baja, muy común en espondilitis anquilosante o sobrecarga pélvica.", f: "—" }
   ],
   "temporal (izq.)": [
     { e: "Temporal (izq.)", o: "Región lateral izquierda del cráneo y del hemisferio cerebral izquierdo, situada por debajo de la cisura de Silvio izquierda. En la mayoría de las personas aloja el área de Wernicke.", f: "Predomina en la comprensión del lenguaje hablado y escrito, el procesamiento semántico, la memoria verbal y el reconocimiento auditivo de palabras." },
@@ -164,17 +167,20 @@ window.ANATOMIA = {
     { e: "Lóbulo hepático posterior", o: "Cara posterior del hígado", f: "Participa en el drenaje venoso y la función hepática" }
   ],
   "mediastino": [
-    { e: "Mediastino", o: "Entre ambos pulmones", f: "Aloja corazón, timo, tráquea, esófago y grandes vasos" }
+    { e: "Mediastino", o: "Compartimento anatómico central de la cavidad torácica situado entre ambos pulmones (sacos pleurales), delimitado por el esternón delante, la columna torácica detrás, el cuello arriba y el diafragma abajo.", f: "Aloja y protege el corazón, el pericardio, los grandes vasos (aorta, cava), la tráquea, el esófago, el timo, el conducto torácico y nervios vitales (vagos y frénicos)." },
+    { e: "Importancia clínica", o: "Masas mediastínicas y mediastinitis: Tumores, quistes o infecciones profundas en este espacio central pueden comprimir rápidamente la tráquea, el esófago o los grandes vasos.", f: "—" }
   ],
   "pleura": [
-    { e: "Pleura visceral y parietal", o: "Reviste el pulmón y la cavidad torácica", f: "Lubricación y presión negativa para la respiración" }
+    { e: "Pleura", o: "Membrana serosa delgada y continua de doble capa que recubre los pulmones: la pleura visceral (adherida al pulmón) y la pleura parietal (adherida a la pared torácica y diafragma), separadas por el espacio pleural.", f: "Contiene una mínima cantidad de líquido pleural que permite el deslizamiento suave y casi sin fricción de los pulmones durante cada respiración." },
+    { e: "Importancia clínica", o: "Derrame pleural, pleuritis y neumotórax: La entrada de aire (neumotórax) o acumulación de líquido (derrame) colapsa parcial o totalmente el pulmón produciendo falta de aire y dolor punzante.", f: "—" }
   ],
   "tiroides": [
     { e: "Tiroides", o: "Glándula endocrina con forma de mariposa, situada en la parte anterior e inferior del cuello por delante y a los lados de la tráquea (debajo del cartílago tiroides). Consta de dos lóbulos unidos por un istmo central.", f: "Produce las hormonas tiroxina (T4) y triyodotironina (T3), que regulan el metabolismo basal, la energía, la temperatura corporal, el ritmo cardíaco y el desarrollo cerebral; también secreta calcitonina." },
     { e: "Importancia clínica", o: "Hipotiroidismo, hipertiroidismo y bocio: Alteraciones hormonales frecuentes que modifican el peso, la energía y la frecuencia cardíaca; el aumento de tamaño glandular (bocio o nódulos) requiere evaluación por ultrasonido.", f: "—" }
   ],
   "útero": [
-    { e: "Cuerpo y cuello uterinos", o: "Trompas → vagina", f: "Implantación y gestación; menstruación" }
+    { e: "Útero", o: "Órgano muscular hueco con forma de pera invertida situado en el centro de la pelvis menor, entre la vejiga (adelante) y el recto (atrás). Se divide en fondo, cuerpo y cuello uterino (cérvix).", f: "Su capa interna (endometrio) se renueva mensualmente (menstruación) y está diseñada para albergar, nutrir y proteger el desarrollo del feto durante el embarazo, contrayéndose con fuerza durante el parto." },
+    { e: "Importancia clínica", o: "Miomas, endometriosis y cáncer cervicouterino: El control ginecológico regular (Papanicolaou) es fundamental para la prevención y detección temprana.", f: "—" }
   ],
   "válvula iliocecal": [
     { e: "Válvula ileocecal", o: "Unión entre el íleon terminal y el ciego (fosa ilíaca derecha), con dos labios mucosos", f: "Regula el vaciamiento del quimo del íleon al ciego" },
@@ -182,10 +188,12 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Sobrecrecimiento bacteriano (SIBO); invaginación ileocecal; enfermedad de Crohn", f: "Su incompetencia favorece el paso de bacterias colónicas al íleon" }
   ],
   "ano": [
-    { e: "Canal anal y esfínteres", o: "Recto → exterior", f: "Continencia y defecación" }
+    { e: "Ano", o: "Abertura terminal del tubo digestivo situada en la parte posterior del periné, entre ambos glúteos, rodeada por los músculos esfínter anal interno (involuntario) y esfínter anal externo (voluntario).", f: "Controla la continencia fecal y permite la evacuación voluntaria de las heces al relajarse durante la defecación." },
+    { e: "Importancia clínica", o: "Hemorroides, fisuras y fístulas: Patologías muy frecuentes relacionadas con esfuerzo defecatorio, estreñimiento crónico o infecciones de las glándulas anales.", f: "—" }
   ],
   "clítoris": [
-    { e: "Clítoris", o: "Vulva, por delante de la uretra", f: "Órgano eréctil con función sensitiva" }
+    { e: "Clítoris", o: "Órgano eréctil femenino altamente inervado situado en la parte anterior y superior de la vulva, justo debajo de la sínfisis del pubis. Aunque solo su glande es visible externamente,…", f: "Su única función fisiológica conocida es la excitación y el placer sexual femenino, al concentrar miles de terminaciones nerviosas sensitivas." },
+    { e: "Importancia clínica", o: "Sensibilidad y traumatismos: Zona extremadamente sensible a la irritación, infecciones locales o traumatismos pélvicos; su anatomía interna es fundamental en cirugías ginecológicas y reconstructivas.", f: "—" }
   ],
   "hiato esofágico": [
     { e: "Hiato esofágico", o: "Diafragma posterior a la altura de T10, por delante del hiato aórtico", f: "Comunica el tórax y el abdomen para el paso del esófago" },
@@ -203,7 +211,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Traumatismos faciales: Zona expuesta a contusiones y fracturas que pueden generar hematomas periorbitarios («ojo morado») o asimetría facial.", f: "—" }
   ],
   "pulmón": [
-    { e: "Lóbulos pulmonares", o: "Bronquios principales → alveolos", f: "Intercambio gaseoso (hematosis)" }
+    { e: "Pulmón", o: "Órgano respiratorio par, esponjoso y elástico situado dentro de la cavidad torácica a cada lado del mediastino. El pulmón derecho tiene tres lóbulos y el izquierdo dos lóbulos (para dar espacio al corazón).", f: "Realiza el intercambio gaseoso (hematosis) en los alvéolos: capta oxígeno (O2) del aire hacia la sangre y elimina dióxido de carbono (CO2) desde la sangre hacia el exterior." },
+    { e: "Importancia clínica", o: "Neumonía, asma y EPOC: Infecciones o inflamaciones crónicas reducen la capacidad de ventilación e intercambio de oxígeno provocando tos, disnea y fatiga.", f: "—" }
   ],
   "suprarrenal": [
     { e: "Glándula suprarrenal (adrenal)", o: "Retroperitoneal, T11-T12, sobre el polo superior renal, dentro de la fascia de Gerota", f: "Órgano endocrino par" },
@@ -215,20 +224,24 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Fracturas de peñasco y epilepsia temporal: Los traumatismos del hueso temporal pueden provocar parálisis facial o salida de líquido cefalorraquídeo por el oído; las lesiones del lóbulo temporal son causa frecuente de crisis epilépticas focales.", f: "—" }
   ],
   "uretra": [
-    { e: "Uretra", o: "Vejiga → exterior", f: "Conduce la orina durante la micción" }
+    { e: "Uretra", o: "Conducto muscular membranoso que lleva la orina desde el cuello de la vejiga hasta el exterior del cuerpo. En la mujer es corta (unos 4 cm); en el hombre es mucho más larga (unos 18–20 cm) porque atraviesa la próstata y el pene.", f: "Permite la expulsión controlada de la orina en ambos sexos y, en el hombre, también sirve de vía de salida para el semen." },
+    { e: "Importancia clínica", o: "Infecciones urinarias (cistitis/uretritis): Por ser más corta en la mujer, facilita el ascenso de bacterias hacia la vejiga; en el hombre, puede sufrir estrecheces (*estenosis uretral*).", f: "—" }
   ],
   "vagina": [
-    { e: "Canal vaginal", o: "Útero → vulva", f: "Canal del parto y salida del flujo menstrual" }
+    { e: "Vagina", o: "Canal fibromuscular elástico y distensible (de 8 a 10 cm) situado entre la vejiga/uretra (adelante) y el recto (atrás), extendiéndose desde la vulva hasta el cuello del útero.", f: "Sirve como vía de salida del flujo menstrual, órgano receptor durante la relación sexual y canal natural del parto. Posee una microbiota protectora (lactobacilos) que mantiene un pH ácido." },
+    { e: "Importancia clínica", o: "Infecciones vaginales (vaginitis): El desequilibrio de su flora normal favorece infecciones por hongos (candidiasis) o bacterias (vaginosis).", f: "—" }
   ],
   "atlas": [
     { e: "Atlas", o: "Primera vértebra cervical, situada inmediatamente debajo del cráneo. Tiene forma de anillo óseo (carece de cuerpo vertebral y de apófisis espinosa) y se articula arriba con los cóndilos del hueso occipital y abajo con el axis (C2).", f: "Sostiene directamente el peso del cráneo («como el titán Atlas») y permite el movimiento de flexión y extensión de la cabeza (asentir / decir «sí»)." },
     { e: "Importancia clínica", o: "Subluxación y fractura de Jefferson: Traumatismos axiales en la coronilla pueden fracturar este anillo; su desplazamiento compromete gravemente la médula cervical alta y el bulbo raquídeo.", f: "—" }
   ],
   "cóccix": [
-    { e: "Hueso cóccix", o: "Extremo inferior del sacro", f: "Inserción de músculos y ligamentos pelvianos" }
+    { e: "Cóccix", o: "Pequeño hueso triangular situado en el extremo más inferior de la columna vertebral, justo por debajo del sacro, formado por la fusión de 3 a 5 vértebras coccígeas rudimentarias.", f: "Sirve como punto de anclaje para ligamentos y músculos del suelo pélvico (elevador del ano, glúteo mayor) y soporta parte del peso corporal al estar sentado." },
+    { e: "Importancia clínica", o: "Coccigodinia: Dolor persistente en la base de la columna, generalmente tras caídas sentado, partos o permanecer mucho tiempo en superficies duras.", f: "—" }
   ],
   "cresta iliaca": [
-    { e: "Cresta ilíaca", o: "Borde superior del ilion", f: "Inserción muscular y referencia anatómica" }
+    { e: "Cresta iliaca", o: "Borde superior, grueso, curvo y fácilmente palpable del hueso ilíaco (ala del ilion), que forma el límite lateral y superior de la cadera entre las espinas ilíacas anterosuperior y posterosuperior.", f: "Sirve de inserción para los músculos abdominales (oblicuos y transverso), el dorsal ancho y el glúteo medio, protegiendo lateralmente las vísceras abdominales bajas." },
+    { e: "Importancia clínica", o: "Referencia clínica (L4–L5): La línea que une ambas crestas ilíacas señala el nivel vertebral L4–L5 para realizar punciones lumbares; además, es un sitio común para obtener injertos óseos o biopsias de médula ósea.", f: "—" }
   ],
   "diafragma": [
     { e: "Diafragma", o: "Separa tórax y abdomen; se inserta en la xifoides, los seis últimos cartílagos costales y L1-L3", f: "Principal músculo de la respiración" },
@@ -237,7 +250,8 @@ window.ANATOMIA = {
     { e: "Inervación", o: "Nervios frénicos derecho e izquierdo (C3-C5)", f: "Control motor de la respiración" }
   ],
   "ovario": [
-    { e: "Ovario", o: "Pelvis, a ambos lados del útero", f: "Producción de óvulos y hormonas sexuales" }
+    { e: "Ovario", o: "Gónada femenina par con forma de almendra (aprox. 3 cm) situada en la fosa ovárica de la pelvis menor, a cada lado del útero y cerca del extremo distal de la trompa de Falopio.", f: "Cumple dos funciones esenciales: reproductiva (maduración y liberación mensual de óvulos durante la ovulación) y endocrina (producción de estrógenos y progesterona)." },
+    { e: "Importancia clínica", o: "Síndrome de ovario poliquístico (SOP), quistes y torsión: Alteraciones hormonales o quistes grandes pueden causar dolor pélvico, irregularidades menstruales o torsión ovárica aguda.", f: "—" }
   ],
   "paratiroides": [
     { e: "Paratiroides", o: "Cuatro (ocasionalmente más) pequeñas glándulas endocrinas del tamaño de una lenteja situadas en la cara posterior de los lóbulos de la glándula tiroides en la parte baja del cuello.", f: "Secretan la hormona paratiroidea (PTH), esencial para mantener en equilibrio los niveles de calcio y fósforo en la sangre, huesos y riñones." },
@@ -253,7 +267,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Lesiones quísticas o tumorales que bloquean el LCR hacia el acueducto", f: "Pueden generar hipertensión intracraneal" }
   ],
   "trocanter mayor": [
-    { e: "Trocánter mayor del fémur", o: "Cara lateral del fémur proximal", f: "Inserción de glúteos y rotadores; movimiento de cadera" }
+    { e: "Trocanter mayor", o: "Gran prominencia ósea rugosa palpable en la cara lateral externa y superior del fémur (en el costado de la cadera).", f: "Actúa como brazo de palanca esencial para la inserción de los músculos glúteo medio y menor y rotadores externos de la cadera." },
+    { e: "Importancia clínica", o: "Bursitis trocantérica: Inflamación de la bursa situada sobre esta prominencia ósea, causando dolor lateral agudo al caminar o dormir sobre ese costado.", f: "—" }
   ],
   "sien": [
     { e: "Sien", o: "Región lateral plana o ligeramente hundida del cráneo situada entre la frente (detrás del borde externo del ojo), el arco cigomático (por abajo) y el pabellón auricular (por atrás). En profundidad coincide con el pterion, punto de unión de los huesos frontal,…", f: "Aloja el músculo temporal (potente músculo masticatorio) y el recorrido superficial de la arteria temporal superficial." },
@@ -269,7 +284,8 @@ window.ANATOMIA = {
     { e: "Funciones", o: "Filtran bacterias, virus y antígenos y regulan la tolerancia a la microbiota", f: "Defensa inmunológica intestinal" }
   ],
   "interiliaco": [
-    { e: "Región interilíaca", o: "Entre ambas crestas ilíacas", f: "Zona de referencia de la pelvis" }
+    { e: "Interiliaco", o: "Espacio anatómico y topográfico central situado entre ambos huesos ilíacos en la parte posterior de la pelvis, abarcando la zona sobre el sacro y las vértebras lumbares bajas (L4–L5).", f: "Punto de referencia biomecánico donde convergen las fuerzas de carga entre la columna vertebral y ambas alas ilíacas." },
+    { e: "Importancia clínica", o: "Referencia clínica: Utilizada en terapia física y biomagnetismo para explorar tensiones lumbosacras y disfunciones pélvicas posteriores.", f: "—" }
   ],
   "ojo": [
     { e: "Ojo", o: "Órgano sensorial esférico alojado y protegido dentro de la cavidad ósea orbitaria. Se compone de tres capas: externa fibrosa (esclerótica y córnea), media vascular (coroides, cuerpo ciliar e iris) e interna nerviosa (retina).", f: "Capta y enfoca la luz a través de la córnea y el cristalino para proyectar imágenes sobre la retina, donde los fotorreceptores las convierten en señales eléctricas que viajan por el nervio óptico hacia el cerebro." },
@@ -281,7 +297,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Lesión en cirugía esplénica y tumores neuroendocrinos", f: "Puede dañarse al extirpar el bazo" }
   ],
   "recto": [
-    { e: "Recto", o: "Sigma → conducto anal", f: "Almacena las heces antes de la defecación" }
+    { e: "Recto", o: "Porción final del intestino grueso (de 12 a 15 cm de largo), situada en la parte posterior de la pelvis menor delante del sacro y del cóccix, que se continúa abajo con el canal anal.", f: "Actúa como reservorio temporal de las heces; cuando sus paredes se distienden, activan el reflejo que avisa la necesidad de defecar." },
+    { e: "Importancia clínica", o: "Cáncer colorrectal y proctitis: El sangrado rectal, cambio en el ritmo intestinal o sensación de evacuación incompleta requieren valoración médica oportuna (colonoscopia).", f: "—" }
   ],
   "uretero": [
     { e: "Uréter (uretero)", o: "Conducto muscular par de 25-30 cm, retroperitoneal, desde la pelvis renal (L2) sobre el psoas mayor hasta la vejiga", f: "Transporta la orina mediante ondas peristálticas" },
@@ -313,17 +330,20 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Cervicalgia y latigazo cervical: Muy frecuente por malas posturas, tensión muscular o accidentes automovilísticos; puede irradiar dolor o hormigueo hacia los brazos si se irritan las raíces nerviosas.", f: "—" }
   ],
   "costal": [
-    { e: "Arcos costales", o: "Costillas → esternón", f: "Protección torácica y mecánica respiratoria" }
+    { e: "Costal", o: "Conjunto de 12 pares de huesos planos y curvos que forman la pared osteocartilaginosa del tórax, articulándose por detrás con la columna torácica y rodeando lateralmente la cavidad pleural.", f: "Protegen el corazón, los pulmones y los órganos abdominales superiores (hígado, bazo), y actúan como soporte dinámico para la mecánica respiratoria junto con los músculos intercostales." },
+    { e: "Importancia clínica", o: "Fracturas costales y neuralgia intercostal: Traumatismos torácicos pueden fracturar las costillas causando dolor agudo al respirar profundo o riesgo de lesionar la pleura (neumotórax).", f: "—" }
   ],
   "esternocleidomastoideo": [
     { e: "Esternocleidomastoideo", o: "Músculo superficial, grueso y prominente en la cara anterolateral del cuello. Nace por dos cabezas en el esternón y la clavícula, y asciende oblicuamente hasta insertarse en la apófisis mastoides del hueso temporal.", f: "Al contraerse ambos lados, flexiona el cuello hacia adelante; al contraerse un solo lado, inclina la cabeza hacia ese mismo lado y gira la cara hacia el lado opuesto. También es músculo accesorio de la respiración." },
     { e: "Importancia clínica", o: "Tortícolis congénita o espasmódica: Su acortamiento o espasmo mantiene la cabeza inclinada y rotada; además, sirve como guía anatómica para ubicar la vena yugular interna y la arteria carótida.", f: "—" }
   ],
   "esternón": [
-    { e: "Esternón", o: "Línea media anterior del tórax", f: "Protección y unión de las costillas" }
+    { e: "Esternón", o: "Hueso plano e impar situado en la línea media anterior del pecho, formado por tres partes de arriba hacia abajo: manubrio, cuerpo y apófisis xifoides. Se articula con las clavículas y los siete primeros cartílagos costales.", f: "Forma el escudo óseo frontal que protege directamente el corazón, los grandes vasos y el timo, y da estabilidad anterior a la caja torácica." },
+    { e: "Importancia clínica", o: "Esternotomía media y RCP: Es la vía de acceso estándar en cirugía de corazón abierto y el punto de compresión durante la reanimación cardiopulmonar.", f: "—" }
   ],
   "glúteo": [
-    { e: "Músculos glúteos", o: "Ilion y sacro → fémur", f: "Extensión y abducción de la cadera" }
+    { e: "Glúteo", o: "Región muscular posterior y lateral de la cadera formada por tres capas: glúteo mayor (superficial), glúteo medio y glúteo menor (profundos).", f: "El glúteo mayor extiende y rota externamente el muslo (mantenerse erguido, subir escaleras); los glúteos medio y menor estabilizan la pelvis lateralmente al caminar." },
+    { e: "Importancia clínica", o: "Inyección intramuscular y glutealgia: El cuadrante superior externo del glúteo es el sitio seguro de inyección intramuscular para evitar lesionar el nervio ciático.", f: "—" }
   ],
   "retro hepático": [
     { e: "Espacio retrohepático", o: "Detrás del hígado, sobre la vena cava inferior y las venas hepáticas", f: "Aloja la vena cava inferior, las venas hepáticas y la vía biliar" },
@@ -343,7 +363,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Contractura de Dupuytren y callosidades: El engrosamiento de la aponeurosis palmar puede retraer progresivamente los dedos hacia la palma; los cortes profundos palmares requieren reparación microquirúrgica.", f: "—" }
   ],
   "pericardio": [
-    { e: "Pericardio", o: "Envuelve el corazón", f: "Protección y lubricación cardíaca" }
+    { e: "Pericardio", o: "Saco fibroso y seroso de doble capa que envuelve completamente al corazón y a la raíz de los grandes vasos en el mediastino medio. Entre sus capas existe una fina película de líquido pericárdico.", f: "Fija el corazón en su posición, evita su distensión excesiva durante el llenado sanguíneo, lo protege de infecciones vecinas y reduce la fricción con cada latido." },
+    { e: "Importancia clínica", o: "Pericarditis y taponamiento cardíaco: La inflamación causa dolor torácico agudo que mejora al inclinarse hacia adelante; la acumulación excesiva de líquido comprime el corazón impidiendo que se llene correctamente.", f: "—" }
   ],
   "pre auricular": [
     { e: "Pre auricular", o: "Zona topográfica situada inmediatamente por delante del trago y del pabellón auricular, sobre la porción posterior del arco cigomático, la articulación temporomandibular (ATM) y el borde posterior de la glándula parótida.", f: "Referencia anatómica superficial para palpar la cápsula de la ATM, el pulso de la arteria temporal superficial y los ganglios linfáticos preauriculares." },
@@ -378,29 +399,35 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Epicondilitis («codo de tenista» / «de golfista»): Inflamación por sobreuso de las inserciones tendinosas en los epicóndilos lateral o medial del húmero, muy frecuente en actividades manuales o deportivas.", f: "—" }
   ],
   "1ra. costilla": [
-    { e: "Primera costilla", o: "T1 → esternón", f: "Protección y mecánica respiratoria" }
+    { e: "1ra. costilla", o: "Es la costilla más alta, corta, ancha y curva de la caja torácica. Se sitúa en la base del cuello/entrada superior del tórax, articulándose por detrás con la vértebra T1 y por delante con el manubrio del esternón a través del primer cartílago costal.", f: "Delimita el opérculo torácico superior, protege las estructuras vitales que pasan entre el cuello y el brazo (arteria y vena subclavias, plexo braquial) y sirve de inserción a los músculos escalenos anterior y medio." },
+    { e: "Importancia clínica", o: "Síndrome del opérculo torácico: La compresión de los vasos subclavios o del plexo braquial contra la primera costilla produce dolor, hormigueo o frialdad en el brazo y la mano.", f: "—" }
   ],
   "costohepático": [
     { e: "Receso costohepático", o: "Entre las costillas y la cara superior del hígado", f: "Espacio de referencia anatómica donde se proyecta la vía biliar" },
     { e: "Relación con las vías biliares", o: "Hígado → conductos hepáticos → hepático común → colédoco → duodeno", f: "La bilis producida en el hígado se conduce hacia el intestino" }
   ],
   "cuádriceps": [
-    { e: "Músculo cuádriceps", o: "Ilion y fémur → rótula", f: "Extensión de la rodilla" }
+    { e: "Cuádriceps", o: "Es el grupo muscular más grande y potente de la cara anterior del muslo, compuesto por cuatro cabezas: recto femoral, vasto lateral, vasto medial y vasto intermedio, que convergen en el tendón rotuliano.", f: "Es el principal extensor de la rodilla (estirar la pierna), estabiliza la rótula y ayuda a flexionar la cadera (vía recto femoral); esencial para caminar, levantarse de una silla, correr y subir escaleras." },
+    { e: "Importancia clínica", o: "Desgarros y tendinopatía rotuliana: Frecuentes en deportes explosivos; la debilidad del vasto medial suele provocar dolor anterior de rodilla o desalineación de la rótula.", f: "—" }
   ],
   "pectoral": [
-    { e: "Músculos pectorales", o: "Esternón y clavícula → húmero", f: "Aducción y flexión del brazo" }
+    { e: "Pectoral", o: "Comprende la parte anterosuperior del tórax donde se alojan los músculos pectoral mayor (superficial) y pectoral menor (profundo), cubriendo la parrilla costal anterior.", f: "Conecta el tronco con la cintura escapular y el húmero, permitiendo aproximar, rotar internamente y flexionar el brazo, además de colaborar en la inspiración forzada." },
+    { e: "Importancia clínica", o: "Desgarros y tensión postural: El acortamiento del pectoral menor es frecuente en posturas encorvadas («hombros adelantados») y puede comprimir el plexo braquial.", f: "—" }
   ],
   "trapecio": [
     { e: "Músculo trapecio", o: "Occipital y C7 → escápula", f: "Elevación y retracción de la escápula" }
   ],
   "dorsal 4": [
-    { e: "Vértebra dorsal 4 (T4)", o: "Columna torácica", f: "Soporte, protección medular y movilidad del tronco" }
+    { e: "Dorsal 4", o: "Cuarta vértebra torácica, ubicada en la espalda media-alta; su plano horizontal coincide por delante con el ángulo esternal (de Louis), la carina traqueal y el borde del arco aórtico.", f: "Sostiene el 4.º par de costillas y su dermatoma T4 corresponde clásicamente a la altura de los pezones en la cara anterior del tórax." },
+    { e: "Importancia clínica", o: "Nivel sensitivo clínico: Referencia indispensable en neurología para determinar el nivel de una lesión medular torácica o bloqueo anestésico.", f: "—" }
   ],
   "dorsal 5": [
-    { e: "Vértebra dorsal 5 (T5)", o: "Columna torácica", f: "Soporte, protección medular y movilidad del tronco" }
+    { e: "Dorsal 5", o: "Quinta vértebra torácica, localizada en la zona media entre ambas escápulas.", f: "Articula el 5.º par costal y da salida a fibras del nervio esplácnico mayor (origen simpático hacia el estómago y el hígado)." },
+    { e: "Importancia clínica", o: "Dorsalgia postural: Una de las vértebras más sobrecargadas por el encorvamiento crónico de la espalda.", f: "—" }
   ],
   "lumbar 4": [
-    { e: "Vértebra lumbar 4 (L4)", o: "Columna lumbar", f: "Soporte de carga y movilidad del tronco" }
+    { e: "Lumbar 4", o: "Cuarta vértebra lumbar, situada en la parte baja de la espalda; su espacio inferior (L4–L5) coincide aproximadamente con la línea imaginaria que une la parte superior de ambas crestas ilíacas (línea de Tuffier).", f: "Soporta gran carga axial; su raíz L4 controla el músculo tibial anterior (levantar el pie/caminar de talones) y el reflejo rotuliano." },
+    { e: "Importancia clínica", o: "Hernia discal L4–L5: Es una de las hernias de disco más frecuentes; causa lumbalgia con dolor irradiado a la pierna (ciática) y dificultad para caminar sobre los talones.", f: "—" }
   ],
   "ciego": [
     { e: "Ciego", o: "Primera porción sacular del intestino grueso, en la fosa ilíaca derecha; mide 6-7.5 cm", f: "Recibe el íleon por el orificio ileocecal y da origen al apéndice" },
@@ -408,7 +435,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Apendicitis aguda (punto de McBurney); diverticulitis cecal y tumores del ciego", f: "Los tumores cecales se manifiestan con anemia ferropénica" }
   ],
   "espina del homóplato": [
-    { e: "Espina de la escápula", o: "Cara posterior de la escápula", f: "Inserción de músculos del hombro" }
+    { e: "Espina del homóplato", o: "Cresta ósea prominente que cruza transversalmente la cara posterior de la escápula y se prolonga lateralmente hasta formar el acromion sobre el hombro.", f: "Separa los músculos supraespinoso e infraespinoso y da anclaje al trapecio y deltoides posterior." },
+    { e: "Importancia clínica", o: "Referencia clínica: Palpable fácilmente bajo la piel; ayuda a localizar el nivel vertebral T3 y evaluar asimetrías escapulares.", f: "—" }
   ],
   "hiato": [
     { e: "Hiato esofágico", o: "Abertura ovalada en la porción muscular posterior del diafragma, a la altura de T10, ligeramente a la izquierda de la línea media", f: "Permite el paso del esófago del tórax al abdomen" },
@@ -433,13 +461,16 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Traumatismo pancreático, pseudoquistes y dolor «en cinturón» irradiado a la espalda", f: "Su afectación produce dolor epigástrico característico" }
   ],
   "poplíteo": [
-    { e: "Músculo poplíteo", o: "Fémur → tibia", f: "Flexión de la rodilla" }
+    { e: "Poplíteo", o: "La fosa poplítea (corva) es el hueco romboidal situado detrás de la rodilla, por donde pasan la arteria y vena poplíteas y los nervios tibial y peroneo común. El músculo poplíteo se ubica en su suelo profundo.", f: "El músculo «desbloquea» la rodilla rotando el fémur/tibia al iniciar la flexión; la fosa sirve de canal protector para los vasos y nervios hacia la pierna." },
+    { e: "Importancia clínica", o: "Quiste de Baker: Acumulación de líquido sinovial que forma un bulto blando detrás de la rodilla, habitualmente secundario a artrosis o lesión de menisco.", f: "—" }
   ],
   "próstata": [
-    { e: "Glándula prostática", o: "Bajo la vejiga, rodea la uretra", f: "Secreción del líquido seminal" }
+    { e: "Próstata", o: "Glándula masculina impar del tamaño y forma de una nuez, situada en la pelvis menor inmediatamente debajo de la vejiga y por delante del recto, rodeando por completo el inicio de la uretra (uretra prostática).", f: "Secreta el líquido prostático, un fluido ligeramente ácido y nutritivo que representa alrededor del 30 % del volumen del semen y protege/activa a los espermatozoides." },
+    { e: "Importancia clínica", o: "Hiperplasia prostática benigna (HPB) y cáncer: Su crecimiento con la edad comprime la uretra dificultando orinar; el control urológico periódico (antígeno prostático PSA) es esencial a partir de los 45–50 años.", f: "—" }
   ],
   "seno a ventricular": [
-    { e: "Seno ventricular", o: "Cavidad cardíaca", f: "Aloja sangre en el corazón" }
+    { e: "Seno a ventricular", o: "Pequeña estructura especializada del sistema de conducción eléctrica del corazón, situada en el tabique interauricular bajo (en la base de la aurícula derecha, cerca de la válvula tricúspide y del seno coronario).", f: "Recibe el impulso eléctrico del nódulo sinoauricular y le aplica un breve retraso fisiológico (de ~0.1 s), permitiendo que las aurículas se contraigan y llenen por completo los ventrículos antes de que estos se contraigan." },
+    { e: "Importancia clínica", o: "Bloqueos auriculoventriculares (AV): Fallos en su conducción eléctrica retrasan o impiden el paso del latido hacia los ventrículos, pudiendo causar bradicardia severa o requerir la implantación de un marcapasos.", f: "—" }
   ],
   "supraciliar": [
     { e: "Región supraciliar (arco superciliar)", o: "Relieve óseo y cutáneo por encima de las cejas, entre el arco superciliar y la frente", f: "Relacionada con el borde superior de la órbita" },
@@ -447,14 +478,16 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Traumatismos faciales y referencia quirúrgica", f: "Zona de paso de vasos y nervios" }
   ],
   "tensor fascia lata": [
-    { e: "Músculo tensor de la fascia lata", o: "Ilion → tibia", f: "Abducción y flexión de la cadera" }
+    { e: "Tensor fascia lata", o: "Músculo pequeño situado en la parte anterolateral y alta de la cadera, que nace en la espina ilíaca anterosuperior y se continúa hacia abajo con una banda fibrosa larga llamada tracto (cintilla) iliotibial, que llega hasta la tibia externa.", f: "Tensa la fascia lata para estabilizar lateralmente la cadera y la rodilla al permanecer de pie o correr, y ayuda a abducir y flexionar el muslo." },
+    { e: "Importancia clínica", o: "Síndrome de la banda iliotibial: Su sobrecarga o rigidez genera fricción y dolor en la parte externa de la rodilla en corredores y ciclistas.", f: "—" }
   ],
   "amígdala cerebral": [
     { e: "Amígdala cerebral", o: "Estructura bilateral de sustancia gris con forma de almendra situada profundamente en la porción anteromedial del lóbulo temporal, justo por delante y encima del extremo anterior (cabeza) del hipocampo, formando parte central del sistema límbico.", f: "Centro clave para el procesamiento emocional, en particular la detección de amenazas, la respuesta de miedo y alerta, la memoria emocional y la valoración afectiva de los estímulos sociales." },
     { e: "Importancia clínica", o: "Trastornos de ansiedad, estrés postraumático y epilepsia: La hiperactividad amigdalina se asocia con respuestas exageradas de miedo y ansiedad; en la epilepsia del lóbulo temporal puede ser foco de crisis acompañadas de sensaciones de miedo súbito o *déjà vu*.", f: "—" }
   ],
   "aquiles": [
-    { e: "Tendón de Aquiles", o: "Gemelos y sóleo → calcáneo", f: "Flexión plantar del pie" }
+    { e: "Aquiles", o: "Es el tendón más grueso, fuerte y resistente del cuerpo humano, situado en la parte posterior inferior de la pierna (tobillo). Une los músculos gemelos (gastrocnemio) y sóleo con la cara posterior del hueso calcáneo (talón).", f: "Transmite la fuerza de la pantorrilla para realizar la flexión plantar (ponerse de puntillas), indispensable para caminar, correr, saltar y subir escaleras." },
+    { e: "Importancia clínica", o: "Tendinitis y rotura del Aquiles: El sobreuso deportivo genera dolor y rigidez matutina; una rotura completa suele percibirse como un «chasquido o pedrada» en el talón e impide ponerse de puntas.", f: "—" }
   ],
   "caliz renal": [
     { e: "Cálices renales", o: "En el seno renal (retroperitoneal, T12-L3): 7-14 cálices menores y 2-3 mayores", f: "Inicio de las vías urinarias" },
@@ -462,10 +495,12 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Litiasis renal y hidronefrosis", f: "La obstrucción dilata los cálices y la pelvis renal" }
   ],
   "cava": [
-    { e: "Vena cava", o: "Cuerpo → corazón", f: "Retorno venoso al corazón" }
+    { e: "Cava", o: "Gran vaso venoso sin válvulas situado en el mediastino superior y anterior derecho, formado por la unión de las venas braquiocefálicas derecha e izquierda; desciende verticalmente para desembocar en la aurícula derecha del corazón.", f: "Recoge toda la sangre desoxigenada proveniente de la cabeza, el cuello, los miembros superiores y la pared torácica para devolverla al corazón." },
+    { e: "Importancia clínica", o: "Síndrome de la vena cava superior: Su compresión por tumores torácicos o trombosis provoca hinchazón de la cara, cuello y brazos, junto con dilatación de las venas superficiales del pecho.", f: "—" }
   ],
   "conducto espermático": [
-    { e: "Conducto deferente", o: "Epidídimo → uretra", f: "Transporte de espermatozoides" }
+    { e: "Conducto espermático", o: "Estructura tubular en forma de cordón que suspende al testículo dentro del escroto y se extiende a través del conducto inguinal hasta la pelvis. Contiene el conducto deferente, arterias testiculares, plexo venoso pampiniforme, vasos linfáticos y nervios.", f: "Irriga, drena, inerva y sostiene mecánicamente al testículo, además de transportar los espermatozoides hacia la cavidad pélvica." },
+    { e: "Importancia clínica", o: "Torsión testicular y varicocele: El giro del cordón estrangula el riego sanguíneo del testículo (emergencia urológica); la dilatación de sus venas produce varicocele.", f: "—" }
   ],
   "conducto de páncreas": [
     { e: "Conducto pancreático principal (Wirsung)", o: "Nace en la cola, recorre cuerpo y cuello, gira en la cabeza y se une al colédoco", f: "Transporta el jugo pancreático hacia la ampolla hepatopancreática" },
@@ -479,16 +514,19 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Diagnóstico diferencial del dolor en fosa ilíaca izquierda; par Ciego–Contraciego", f: "Contrasta diverticulitis sigmoidea o litiasis ureteral izquierda" }
   ],
   "coronarias": [
-    { e: "Arterias coronarias", o: "Aorta → miocardio", f: "Riego sanguíneo del corazón" }
+    { e: "Coronarias", o: "Par de arterias (coronaria derecha e izquierda) que nacen de la raíz de la aorta (justo por encima de la válvula aórtica) y recorren la superficie externa del corazón (surco coronario e interventricular) ramificándose hacia el miocardio.", f: "Proporcionan el suministro continuo de oxígeno y nutrientes al propio músculo cardíaco (miocardio), siendo su flujo mayor durante la diástole (relajación cardíaca)." },
+    { e: "Importancia clínica", o: "Cardiopatía isquémica e infarto: La obstrucción de una arteria coronaria por placas de grasa y coágulos (trombosis) corta el oxígeno al miocardio provocando angina de pecho o infarto agudo.", f: "—" }
   ],
   "costal anterior": [
-    { e: "Arcos costales anteriores", o: "Costillas → esternón", f: "Protección torácica" }
+    { e: "Costal anterior", o: "Porción frontal de la parrilla costal situada a ambos lados del esternón, donde los arcos costales se unen a los cartílagos costales y están cubiertos por los músculos pectorales.", f: "Protege la cara anterior del corazón y los pulmones, y facilita la elevación del tórax en «asa de bomba» durante la inspiración." },
+    { e: "Importancia clínica", o: "Sensibilidad diagnóstica: Zona frecuente de dolor osteocondral, traumatismos por cinturón de seguridad o irritación de las articulaciones esternocostales.", f: "—" }
   ],
   "empeine": [
     { e: "Empeine", o: "Dorso del pie", f: "Soporte y movimiento del pie" }
   ],
   "escápula": [
-    { e: "Escápula", o: "Tórax posterior", f: "Inserción muscular y movilidad del hombro" }
+    { e: "Escápula", o: "Hueso plano y triangular situado en la parte posterolateral y superior de la espalda, deslizándose sobre las costillas 2.ª a 7.ª. Presenta la espina, el acromion, la apófisis coracoides y la cavidad glenoidea.", f: "Conecta el húmero con la clavícula, sirve de inserción a más de 15 músculos y permite ampliar enormemente el rango de movimiento del hombro." },
+    { e: "Importancia clínica", o: "Escápula alada: Si se lesiona el nervio torácico largo (que inerva el serrato anterior), el borde interno de la escápula sobresale hacia atrás como un ala.", f: "—" }
   ],
   "hueco de garganta": [
     { e: "Hueco de garganta", o: "Depresión superficial bien palpable en la línea media de la base anterior del cuello, situada inmediatamente por encima del manubrio del esternón y entre los extremos mediales de ambas clavículas.", f: "Sirve de referencia superficial para acceder a la tráquea cervical y palpar el arco aórtico o la posición central traqueal." },
@@ -1264,5 +1302,565 @@ window.ANATOMIA = {
   "tendón triceps": [
     { e: "Tendón triceps", o: "Fuerte y gruesa banda tendinosa situada en la cara posterior del codo, formada por la unión de las tres cabezas del músculo tríceps braquial, que se inserta firmemente en la parte posterior y superior del olécranon del cúbito.", f: "Transmite la fuerza del tríceps para ejecutar la extensión del codo (estirar el brazo) y estabiliza el codo durante ejercicios de empuje." },
     { e: "Importancia clínica", o: "Tendinitis tricipital y rotura: El sobreuso deportivo (levantamiento de pesas, lanzamientos) causa dolor posterior en el codo; una rotura completa impide extender el antebrazo contra gravedad.", f: "—" }
+  ],
+  "7ma. costilla": [
+    { e: "7ma. costilla", o: "Es la última de las costillas verdaderas (vertebroesternales). Se articula por detrás con la vértebra T7 y por delante se une directamente al borde inferior del cuerpo del esternón mediante su propio cartílago costal.", f: "Contribuye a la protección inferior del corazón y de las bases pulmonares, y forma parte del borde superior del arco costal que resguarda el hígado y el estómago." },
+    { e: "Importancia clínica", o: "Referencia clínica y fracturas: Su ángulo inferior suele coincidir topográficamente con el ángulo inferior de la escápula; es una zona frecuente de dolor en la costocondritis.", f: "—" }
+  ],
+  "aorta": [
+    { e: "Aorta", o: "Es la arteria más grande del cuerpo humano. Nace del ventrículo izquierdo del corazón, asciende formando la aorta ascendente, se curva hacia la izquierda y atrás en el arco (cayado) aórtico y desciende por el mediastino posterior como aorta torácica antes de a…", f: "Distribuye toda la sangre oxigenada bombeada por el corazón hacia el resto del organismo (coronarias, cerebro, brazos, órganos torácicos, abdominales y piernas)." },
+    { e: "Importancia clínica", o: "Aneurisma y disección aórtica: La dilatación anormal o el desgarro de la pared aórtica (especialmente por hipertensión crónica) es una emergencia cardiovascular grave.", f: "—" }
+  ],
+  "apófisis xifoides": [
+    { e: "Apófisis xifoides", o: "Pequeña porción inferior, plana y puntiaguda (inicialmente cartilaginosa y que suele osificarse en la edad adulta) situada en el extremo distal del esternón, en el centro del ángulo infraesternal («boca del estómago»).", f: "Sirve de sitio de inserción para músculos de la pared abdominal (recto del abdomen), la línea alba y fibras anteriores del diafragma." },
+    { e: "Importancia clínica", o: "Reanimación cardiopulmonar (RCP): Es una referencia anatómica crítica; las compresiones torácicas deben aplicarse por encima de ella para evitar fracturarla o lesionar el hígado subyacente.", f: "—" }
+  ],
+  "borde costal(der.)": [
+    { e: "Borde costal(der.)", o: "Arco cartilaginoso inferior de la parrilla costal derecha formado por la unión de los cartílagos costales de las costillas 7.ª a 10.ª, que delimita el paso entre el tórax y el hipocondrio derecho.", f: "Protege mecánicamente al lóbulo derecho del hígado y a la vesícula biliar, además de brindar anclaje al diafragma y a los músculos abdominales." },
+    { e: "Importancia clínica", o: "Signo de Murphy: El dolor intenso a la palpación profunda justo debajo del borde costal derecho al inspirar es clásico de la colecistitis aguda (inflamación de la vesícula biliar).", f: "—" }
+  ],
+  "botón aórtico": [
+    { e: "Botón aórtico", o: "Prominencia redondeada visible en el contorno superior izquierdo de la silueta cardíaca en una radiografía de tórax, correspondiente a la curva posterior y lateral del arco (cayado) de la aorta antes de descender.", f: "Representa el cambio de dirección anatómico de la aorta para irrigar la mitad inferior del cuerpo." },
+    { e: "Importancia clínica", o: "Calcificación y dilatación: Un botón aórtico prominente o calcificado en la radiografía suele asociarse con envejecimiento vascular, aterosclerosis o hipertensión arterial crónica.", f: "—" }
+  ],
+  "bronquio (der.)": [
+    { e: "Bronquio (der.)", o: "Conducto respiratorio cartilaginoso que nace de la bifurcación de la tráquea y entra en el hilio del pulmón derecho. En comparación con el izquierdo, es más corto, más ancho y más vertical.", f: "Conduce el aire inspirado desde la tráquea hacia los tres lóbulos del pulmón derecho (superior, medio e inferior)." },
+    { e: "Importancia clínica", o: "Aspiración de cuerpos extraños: Por ser más ancho y vertical, los objetos o líquidos aspirados accidentalmente se alojan con mucha mayor frecuencia en el bronquio derecho.", f: "—" }
+  ],
+  "carina": [
+    { e: "Carina", o: "Cresta cartilaginosa en forma de quilla situada en el interior del extremo inferior de la tráquea (a la altura de la vértebra T4–T5 o ángulo esternal de Louis), exactamente en el punto donde se divide en los bronquios principales derecho e izquierdo.", f: "Divide el flujo aéreo hacia ambos pulmones y posee una altísima densidad de receptores sensitivos que desencadenan el reflejo de la tos ante cualquier irritante o cuerpo extraño." },
+    { e: "Importancia clínica", o: "Referencia en broncoscopia e intubación: Permite confirmar la correcta posición del tubo endotraqueal y orientar la exploración endoscópica; su ensanchamiento suele indicar adenopatías o masas mediastínicas.", f: "—" }
+  ],
+  "clavícula media": [
+    { e: "Clavícula media", o: "Porción central en forma de «S» suave de la clavícula, ubicada horizontalmente en la parte superior del pecho y la base del cuello, entre el extremo esternal (medial) y el extremo acromial (lateral).", f: "Actúa como puntal óseo que mantiene el hombro separado del tronco y transmite las fuerzas mecánicas desde el brazo hacia el esqueleto axial." },
+    { e: "Importancia clínica", o: "Fractura más común de la clavícula: Alrededor del 75–80 % de las fracturas claviculares ocurren en su tercio medio, generalmente tras una caída sobre el hombro o con el brazo extendido.", f: "—" }
+  ],
+  "condral": [
+    { e: "Condral", o: "Bandas de cartílago hialino elástico situadas en la parte anterior del tórax que conectan los extremos anteriores de las costillas con el esternón (costillas 1–7) o entre sí formando el reborde costal (costillas 8–10).", f: "Otorgan elasticidad y flexibilidad a la caja torácica para permitir su expansión y retracción durante cada respiración." },
+    { e: "Importancia clínica", o: "Costocondritis (síndrome de Tietze): Inflamación dolorosa de la unión entre la costilla y el cartílago costal, causa muy frecuente de dolor torácico anterior que se reproduce al presionar el pecho.", f: "—" }
+  ],
+  "conducto lactófilo": [
+    { e: "Conducto lactófilo", o: "Red de conductos tubulares ramificados en el interior de la glándula mamaria (en la cara anterior del tórax sobre el músculo pectoral mayor), que convergen desde los lóbulos mamarios hacia el pezón.", f: "Transportan la leche materna desde los alvéolos secretores hacia el seno galactóforo y el exterior del pezón durante la lactancia." },
+    { e: "Importancia clínica", o: "Mastitis y ectasia ductal: La obstrucción o infección de estos conductos produce dolor, enrojecimiento e inflamación mamaria; también son el sitio de origen más frecuente de los carcinomas ductales.", f: "—" }
+  ],
+  "coronario": [
+    { e: "Coronario", o: "Conjunto arterial y venoso que forma una «corona» alrededor del corazón en el surco auriculoventricular y los surcos interventriculares.", f: "Asegura la perfusión metabólica continua del miocardio y el drenaje venoso hacia el seno coronario y la aurícula derecha." },
+    { e: "Importancia clínica", o: "Angiografía y cateterismo: El estudio de los vasos coronarios permite diagnosticar y tratar obstrucciones mediante *stents(angioplastia) o cirugía de derivación (*bypass*).", f: "—" }
+  ],
+  "espina del omóplato": [
+    { e: "Espina del omóplato", o: "Cresta ósea prominente y transversal situada en la cara posterior de la escápula (omóplato) en la espalda alta. Se extiende medialmente desde el borde interno escapular y se ensancha lateralmente para formar el acromion.", f: "Divide la cara posterior de la escápula en las fosas supraespinosa e infraespinosa, y sirve de inserción firme para los músculos trapecio y deltoides posterior." },
+    { e: "Importancia clínica", o: "Referencia postural y escapular: Fácilmente palpable bajo la piel; ayuda a localizar el nivel vertebral torácico T3 y sirve de guía para evaluar la simetría de los hombros.", f: "—" }
+  ],
+  "esternón (timo)": [
+    { e: "Esternón (timo)", o: "Región retroesternal situada inmediatamente por detrás del manubrio y la porción superior del cuerpo del esternón, en el mediastino anterior y superior, donde se proyecta la glándula timo.", f: "El esternón ofrece una barrera ósea protectora frontal para el tejido linfoide tímico, fundamental para la maduración inmunitaria en la infancia." },
+    { e: "Importancia clínica", o: "Patología retroesternal: Masas o aumentos de tamaño del timo (*timomaso hiperplasia tímica) pueden manifestarse detrás del esternón con tos, presión torácica o síntomas autoinmunes (como miastenia gravis).", f: "—" }
+  ],
+  "frente pulmones": [
+    { e: "Frente pulmones", o: "Proyección anatómica de la cara anterior de ambos pulmones sobre la pared frontal del tórax, extendiéndose desde unos 2–3 cm por encima de las clavículas (vértices pulmonares) hasta la 6.ª costilla en la línea medioclavicular.", f: "Representa la zona donde los lóbulos superiores (y el lóbulo medio en el lado derecho) realizan la ventilación anterior del pecho." },
+    { e: "Importancia clínica", o: "Auscultación pulmonar anterior: Permite evaluar ruidos respiratorios, sibilancias o crepitantes en los lóbulos superiores y medio durante el examen físico.", f: "—" }
+  ],
+  "mango esternón": [
+    { e: "Mango esternón", o: "Porción superior, ancha y trapezoidal del esternón, situada en la base anterior del cuello y parte alta del pecho. Presenta la escotadura yugular arriba y se articula con ambas clavículas y la 1.ª costilla.", f: "Protege los grandes vasos del mediastino superior (arco aórtico y vena cava superior) y une el esqueleto de los brazos (cintura escapular) al tórax." },
+    { e: "Importancia clínica", o: "Ángulo esternal (de Louis): Su unión con el cuerpo del esternón forma un reborde palpable clave para contar costillas (marca exactamente la 2.ª costilla).", f: "—" }
+  ],
+  "pecho": [
+    { e: "Pecho", o: "Superficie anterior de la parte superior del tronco, comprendida entre las clavículas y el reborde costal inferior, integrada por piel, tejido mamario, músculos pectorales y el esqueleto esternocostal.", f: "Resguarda las vísceras torácicas vitales (corazón y pulmones) y sirve de base anatómica para la glándula mamaria y la musculatura del hombro." },
+    { e: "Importancia clínica", o: "Dolor torácico: Síntoma de alarma prioritario en medicina que exige diferenciar entre causas cardiovasculares (infarto), pulmonares (embolia, neumonía), digestivas (reflujo) o musculoesqueléticas.", f: "—" }
+  ],
+  "pectoral (der./izq.)": [
+    { e: "Pectoral (der./izq.)", o: "Par de regiones musculares simétricas ubicadas a cada lado de la línea media esternal en la cara anterior del tórax.", f: "Aseguran el equilibrio de fuerza y postura entre ambos brazos y la estabilidad frontal de la caja torácica." },
+    { e: "Importancia clínica", o: "Asimetría muscular o dolor unilateral: Diferencias marcadas en volumen pueden asociarse a uso dominante, lesiones tendinosas o síndrome de Poland (ausencia congénita rara).", f: "—" }
+  ],
+  "pectoral mayor": [
+    { e: "Pectoral mayor", o: "Músculo superficial, grueso y en forma de abanico que cubre la mayor parte de la cara anterior superior del pecho. Nace en la clavícula, el esternón y los cartílagos costales (1–6) y converge en el surco intertubercular del húmero.", f: "Ejecuta la aducción (acercar el brazo al cuerpo), la rotación interna y la flexión del hombro (movimiento de empuje o abrazo)." },
+    { e: "Importancia clínica", o: "Rotura del tendón pectoral: Lesión característica en halterofilia o ejercicios de press de banca con gran carga; genera dolor agudo, hematoma y pérdida del contorno axilar anterior.", f: "—" }
+  ],
+  "pezón (der.)": [
+    { e: "Pezón (der.)", o: "Prominencia pigmentada rodeada por la areola situada en la cara anterior de la mama derecha (habitualmente proyectada sobre el 4.º espacio intercostal derecho en el adulto). Contiene las aberturas de los conductos lactófilos.", f: "Permite la salida de leche materna durante la lactancia y posee alta densidad de terminaciones nerviosas sensitivas." },
+    { e: "Importancia clínica", o: "Signos de alarma mamaria: Cambios recientes como retracción (hundimiento), secreción sanguinolenta o descamación persistente unilateral requieren valoración médica oportuna.", f: "—" }
+  ],
+  "pleura (der.)": [
+    { e: "Pleura (der.)", o: "Saco pleural independiente que envuelve exclusivamente al pulmón derecho dentro del hemitórax derecho.", f: "Garantiza el deslizamiento respiratorio y mantiene la presión negativa necesaria para expandir los tres lóbulos del pulmón derecho." },
+    { e: "Importancia clínica", o: "Evaluación unilateral: Un derrame pleural o neumotórax derecho puede coexistir o originarse por procesos pulmonares, cardíacos o incluso hepáticos subyacentes (hidrotórax hepático).", f: "—" }
+  ],
+  "pulmón (der.)": [
+    { e: "Pulmón (der.)", o: "Pulmón alojado en el hemitórax derecho, ligeramente más grande y pesado que el izquierdo, dividido en tres lóbulos (superior, medio e inferior) por las cisuras oblicua y horizontal.", f: "Aporta aproximadamente el 55 % de la capacidad respiratoria total y realiza el intercambio gaseoso del lado derecho." },
+    { e: "Importancia clínica", o: "Infecciones por aspiración: Debido a la anatomía vertical del bronquio principal derecho, las neumonías por aspiración suelen presentarse con mayor frecuencia en el pulmón derecho.", f: "—" }
+  ],
+  "pulmones": [
+    { e: "Pulmones", o: "Par de órganos esenciales que ocupan la mayor parte del volumen interno del tórax, protegidos por la parrilla costal y apoyados sobre las cúpulas del diafragma.", f: "Mantienen de forma ininterrumpida la oxigenación sanguínea de todo el organismo y colaboran en la regulación del equilibrio ácido-base (pH) corporal." },
+    { e: "Importancia clínica", o: "Insuficiencia respiratoria: Cualquier afección bilateral grave (edema pulmonar, COVID-19, fibrosis o enfisema) compromete rápidamente los niveles de oxígeno en sangre.", f: "—" }
+  ],
+  "subclavia": [
+    { e: "Subclavia", o: "Grandes vasos pares que pasan horizontalmente por debajo de la clavícula y sobre la primera costilla, comunicando el tórax y el mediastino con la región axilar y el brazo.", f: "La arteria subclavia aporta la sangre oxigenada a todo el miembro superior y a la parte posterior del cerebro (vía arteria vertebral); la vena subclavia retorna la sangre venosa del brazo hacia la vena cava superior." },
+    { e: "Importancia clínica", o: "Acceso venoso central y síndrome de robo: La vena subclavia es un sitio frecuente para colocar catéteres centrales; el estrechamiento arterial puede reducir el pulso y la presión arterial del brazo afectado.", f: "—" }
+  ],
+  "subdiagrafmático": [
+    { e: "Subdiagrafmático", o: "Espacio anatómico situado inmediatamente por debajo del músculo diafragma y por encima del hígado, el bazo y el estómago (en la transición toracoabdominal).", f: "Permite el deslizamiento de las vísceras abdominales superiores durante la subida y bajada respiratoria del diafragma." },
+    { e: "Importancia clínica", o: "Absceso subfrénico e irritación frénica: Infecciones o líquido bajo el diafragma (por perforación o cirugía abdominal) pueden irritar el nervio frénico causando dolor referido en el hombro o hipo persistente.", f: "—" }
+  ],
+  "supraescapula": [
+    { e: "Supraescapula", o: "Región superior de la espalda ubicada inmediatamente por encima de la espina de la escápula (omóplato), en relación con el músculo supraespinoso, el trapecio superior y el nervio supraescapular.", f: "Proporciona soporte muscular para elevar la escápula e iniciar la elevación lateral del brazo." },
+    { e: "Importancia clínica", o: "Tensión cervical y atrapamiento nervioso: Zona clásica de acumulación de estrés muscular («nudos en la parte alta de la espalda»); la compresión del nervio supraescapular debilita la abducción y rotación externa del hombro.", f: "—" }
+  ],
+  "torso frente": [
+    { e: "Torso frente", o: "Conjunto anatómico frontal del tronco superior comprendido desde el cuello y las clavículas hasta el reborde costal inferior, formado por piel, pectorales, esternón, costillas y cartílagos costales.", f: "Brinda protección estructural global a los órganos vitales intratorácicos y participa activamente en la respiración y movilidad de los brazos." },
+    { e: "Importancia clínica", o: "Topografía exploratoria: Sirve de mapa para la auscultación cardíaca (focos aórtico, pulmonar, tricuspídeo y mitral), la palpación pulmonar anterior y la colocación de electrodos de electrocardiograma (ECG).", f: "—" }
+  ],
+  "vena coronaria": [
+    { e: "Vena coronaria", o: "Red venosa cardíaca que discurre paralela a las arterias coronarias en la superficie del corazón; la mayoría converge en el seno coronario (en la cara posterior del surco auriculoventricular), que desemboca directamente en la aurícula derecha.", f: "Recoge la sangre desoxigenada que ya nutrió al miocardio para devolverla a la circulación pulmonar y reoxigenarla." },
+    { e: "Importancia clínica", o: "Terapia de resincronización cardíaca: El seno coronario es la vía utilizada en cardiología para introducir electrodos de marcapasos especiales hacia el ventrículo izquierdo.", f: "—" }
+  ],
+  "xifoides": [
+    { e: "Xifoides", o: "Extremo inferior, delgado y de forma variable (puntiagudo, bífido o redondeado) del esternón, palpable en la línea media entre ambos rebordes costales.", f: "Sirve de anclaje tendinoso para el diafragma y la línea media de la musculatura abdominal anterior." },
+    { e: "Importancia clínica", o: "Xifoidalgia: Inflamación o traumatismo local que provoca dolor punzante en la boca del estómago, a menudo confundido con gastritis o dolor cardíaco.", f: "—" }
+  ],
+  "cauda equina": [
+    { e: "Cauda equina", o: "Haz de raíces nerviosas espinales (lumbares bajas, sacras y coccígeas, desde L2 hasta Co1) que descienden verticalmente dentro del saco dural del conducto vertebral, por debajo del final de la médula espinal (cono medular, habitualmente a nivel de L1–L2).", f: "Conduce las órdenes motoras y la sensibilidad hacia los miembros inferiores, el periné, la vejiga, el recto y los órganos pélvicos." },
+    { e: "Importancia clínica", o: "Síndrome de cauda equina: Emergencia neuroquirúrgica causada por una hernia discal masiva, tumor o traumatismo que comprime estas raíces; produce pérdida de sensibilidad en «silla de montar», incontinencia o retención urinaria y debilidad grave en las piernas.", f: "—" }
+  ],
+  "cola de caballo": [
+    { e: "Cola de caballo", o: "Conjunto de raíces nerviosas espinales inferiores que se agrupan dentro del canal lumbar y sacro a partir de L1–L2, recibiendo este nombre por su aspecto de mechón de pelo.", f: "Controla la movilidad y sensibilidad de las piernas y los reflejos de micción, defecación y función sexual." },
+    { e: "Importancia clínica", o: "Punción lumbar segura: Como la médula espinal termina arriba de L2, las punciones lumbares se realizan habitualmente entre L3–L4 o L4–L5 porque las raíces de la cola de caballo flotan en el líquido cefalorraquídeo y se apartan fácilmente de la aguja.", f: "—" }
+  ],
+  "cuadrado": [
+    { e: "Cuadrado", o: "Músculo plano y cuadrilátero situado profundamente en la pared posterior del abdomen/espalda baja, entre la cresta ilíaca (abajo), la 12.ª costilla (arriba) y las apófisis transversas de L1–L4.", f: "Estabiliza la columna lumbar y la pelvis, realiza la inclinación lateral del tronco y fija la 12.ª costilla durante la respiración." },
+    { e: "Importancia clínica", o: "Lumbalgia mecánica: Es una de las causas más frecuentes de dolor lumbar bajo lateral, a menudo desencadenado por esfuerzos asimétricos, malas posturas o cargar peso.", f: "—" }
+  ],
+  "cuadrado lumbar": [
+    { e: "Cuadrado lumbar", o: "Músculo par profundo del dorso bajo, extendido desde el ligamento iliolumbar y la cresta ilíaca hasta el borde inferior de la última costilla y las vértebras lumbares L1–L4.", f: "Al contraerse ambos lados, extiende la columna lumbar; al contraerse un solo lado, inclina el tronco lateralmente o eleva la cadera (marcha)." },
+    { e: "Importancia clínica", o: "Puntos gatillo miofasciales: Su contractura unilateral puede simular una ciática o dolor renal irradiado hacia el glúteo y la cadera.", f: "—" }
+  ],
+  "dorsal": [
+    { e: "Dorsal", o: "Segmento medio de la espalda que comprende las 12 vértebras torácicas (T1–T12), formando una curvatura convexa posterior (cifosis dorsal) y articulándose con los 12 pares de costillas.", f: "Protege la médula espinal torácica, da soporte estructural posterior a la caja torácica (corazón y pulmones) y permite la rotación del tronco." },
+    { e: "Importancia clínica", o: "Dorsalgia e hipercifosis: Muy asociada al sedentarismo, posturas encorvadas o fracturas vertebrales por compresión en pacientes con osteoporosis.", f: "—" }
+  ],
+  "dorsal 1": [
+    { e: "Dorsal 1", o: "Primera vértebra torácica, situada en la transición cérvico-torácica justo debajo de C7; se articula con el primer par de costillas.", f: "Da estabilidad a la base del cuello y su raíz nerviosa T1 participa en el plexo braquial, controlando los músculos intrínsecos de la mano y la sensibilidad interna del antebrazo." },
+    { e: "Importancia clínica", o: "Síndrome de Pancoast / compresión T1: Tumores en el vértice pulmonar o costillas cervicales pueden afectar T1 causando debilidad en la mano y síndrome de Horner.", f: "—" }
+  ],
+  "dorsal 10": [
+    { e: "Dorsal 10", o: "Décima vértebra torácica, situada en la parte baja de la región dorsal; su nivel coincide por delante con el hiato esofágico del diafragma.", f: "Su raíz T10 es clave en clínica porque su dermatoma sensitivo rodea exactamente el ombligo." },
+    { e: "Importancia clínica", o: "Exploración neurológica: Evaluar la sensibilidad en el ombligo permite comprobar rápidamente la integridad del nivel medular T10.", f: "—" }
+  ],
+  "dorsal 11": [
+    { e: "Dorsal 11", o: "Undécima vértebra torácica, situada en la transición hacia la zona lumbar; se articula únicamente con la 11.ª costilla flotante.", f: "Forma parte de la bisagra toracolumbar, absorbiendo fuerzas de flexión y torsión entre el tórax rígido y la región lumbar móvil." },
+    { e: "Importancia clínica", o: "Fracturas de la unión toracolumbar: Es una zona de alto estrés biomecánico en caídas de altura o accidentes automovilísticos.", f: "—" }
+  ],
+  "dorsal 12": [
+    { e: "Dorsal 12", o: "Duodécima y última vértebra torácica, situada justo encima de L1; se articula con la 12.ª costilla flotante y coincide con el paso de la aorta abdominal por el diafragma.", f: "Transmite todo el peso del tórax superior hacia la columna lumbar y su raíz T12 (nervio subcostal) inerva la parte baja de la pared abdominal y la piel superior del glúteo." },
+    { e: "Importancia clínica", o: "Nivel más común de fractura toracolumbar: Por su posición de transición mecánica, es la vértebra torácica que más se fractura por traumatismos u osteoporosis.", f: "—" }
+  ],
+  "dorsal 2": [
+    { e: "Dorsal 2", o: "Segunda vértebra torácica, ubicada en la parte alta de la espalda entre T1 y T3; se articula con el segundo par de costillas.", f: "Protege la médula espinal alta y su raíz T2 inerva la piel de la axila y la cara interna superior del brazo (nervio intercostobraquial)." },
+    { e: "Importancia clínica", o: "Dolor interescapular alto: Frecuente en contracturas del romboides, trapecio o disfunciones posturales cervicales.", f: "—" }
+  ],
+  "dorsal 2,4": [
+    { e: "Dorsal 2,4", o: "Franja vertebral superior de la columna torácica, situada entre los bordes superiores y medios de ambas escápulas.", f: "Sostiene la porción superior de la parrilla costal y emite fibras simpáticas importantes para la regulación del corazón y los pulmones (ganglios torácicos superiores)." },
+    { e: "Importancia clínica", o: "Referencia visceral: El dolor referido de origen cardíaco o pulmonar suele proyectarse hacia el segmento dorsal alto T2–T4.", f: "—" }
+  ],
+  "dorsal 3": [
+    { e: "Dorsal 3", o: "Tercera vértebra torácica, situada aproximadamente al mismo nivel horizontal que la espina de la escápula (omóplato).", f: "Contribuye a la mecánica de la pared torácica superior; su dermatoma rodea el tórax a la altura de la parte alta del pecho y axila." },
+    { e: "Importancia clínica", o: "Referencia topográfica: Muy utilizada en exploración física para alinear las escápulas y evaluar escoliosis torácica alta.", f: "—" }
+  ],
+  "dorsal 4,5": [
+    { e: "Dorsal 4,5", o: "Unión vertebral media-alta situada entre la 4.ª y 5.ª vértebras torácicas, a nivel del mediastino medio y el origen de los grandes vasos.", f: "Punto clave de transición anatómica torácica que protege la parte posterior de la bifurcación traqueal y los bronquios principales." },
+    { e: "Importancia clínica", o: "Síndrome de T4: Disfunción mecánica o compresión de esta zona que puede producir dolor torácico posterior, parestesias o malestar irradiado hacia el pecho o brazos.", f: "—" }
+  ],
+  "dorsal 6": [
+    { e: "Dorsal 6", o: "Sexta vértebra torácica, situada en la mitad media de la región dorsal, ligeramente por encima del ángulo inferior de la escápula.", f: "Su raíz T6 inerva músculos intercostales y su dermatoma rodea la base del pecho cerca de la apófisis xifoides." },
+    { e: "Importancia clínica", o: "Disreflexia autonómica: En pacientes con lesión medular en T6 o superior, estímulos dolorosos bajos (como una vejiga llena) pueden desencadenar crisis hipertensivas graves.", f: "—" }
+  ],
+  "dorsal 7": [
+    { e: "Dorsal 7", o: "Séptima vértebra torácica, situada en la espalda media; coincide horizontalmente con el ángulo inferior de la escápula (omóplato).", f: "Referencia anatómica y mecánica central de la cifosis torácica; protege el mediastino posterior y la aorta torácica descendente." },
+    { e: "Importancia clínica", o: "Osteoporosis y compresión: Junto con T8 y T12, es una de las zonas donde ocurren con más frecuencia fracturas vertebrales en cuña por debilidad ósea.", f: "—" }
+  ],
+  "dorsal 8": [
+    { e: "Dorsal 8", o: "Octava vértebra torácica, situada debajo de T7; coincide por delante con el paso de la vena cava inferior a través del diafragma.", f: "Da soporte a las costillas falsas (8.ª costilla) y emite inervación segmentaria hacia la pared abdominal superior." },
+    { e: "Importancia clínica", o: "Neuralgia intercostal: La irritación de la raíz T8 o su nervio intercostal provoca dolor en banda alrededor de las costillas medias.", f: "—" }
+  ],
+  "dorsal 9": [
+    { e: "Dorsal 9", o: "Novena vértebra torácica, ubicada en la región dorsal baja; coincide aproximadamente con el plano del extremo inferior del esternón (apófisis xifoides).", f: "Contribuye al sostén de la parrilla costal baja y a la protección posterior del hígado, estómago y bazo." },
+    { e: "Importancia clínica", o: "Dolor toracoabdominal: Las alteraciones de la raíz T9 pueden irradiar dolor hacia el epigastrio, confundiéndose a veces con molestias gástricas.", f: "—" }
+  ],
+  "dorso": [
+    { e: "Dorso", o: "Superficie posterior completa del tronco, extendida desde la base del cuello hasta los glúteos, integrada por la columna vertebral, las escápulas, las costillas posteriores y capas profundas y superficiales de músculos (trapecio, dorsal ancho,…", f: "Mantiene la postura erguida, protege la médula espinal y las vísceras desde atrás, y permite los movimientos de extensión, flexión y rotación del tronco y brazos." },
+    { e: "Importancia clínica", o: "Dolor de espalda: Una de las principales causas de consulta médica y discapacidad laboral en todo el mundo, habitualmente de origen postural, muscular o discal.", f: "—" }
+  ],
+  "latisimus": [
+    { e: "Latisimus", o: "Es el músculo más ancho de la espalda; nace en la apófisis espinosa de T7–L5, la fascia toracolumbar y la cresta ilíaca, y converge en un tendón plano que se inserta en el húmero (surco intertubercular).", f: "Ejecuta la extensión, aducción y rotación interna del brazo (movimientos de jalar, trepar o nadar), además de ayudar en la estabilización lumbar y la espiración forzada (tos)." },
+    { e: "Importancia clínica", o: "Contractura y colgajos reconstructivos: Frecuente en deportistas de natación o escalada; en cirugía reconstructiva se utiliza con éxito para reconstruir la mama tras mastectomía.", f: "—" }
+  ],
+  "lumbar": [
+    { e: "Lumbar", o: "Segmento inferior de la espalda situado entre la parrilla costal y el sacro, compuesto por 5 vértebras lumbares grandes y robustas (L1–L5) que forman una curvatura cóncava posterior (lordosis lumbar).", f: "Soporta la mayor parte del peso corporal superior y absorbe las cargas mecánicas durante la marcha, el levantamiento de objetos y la postura erguida." },
+    { e: "Importancia clínica", o: "Lumbalgia y hernias discales: Es la región de la columna que más se degenera y lesiona debido al alto peso y movilidad que soporta.", f: "—" }
+  ],
+  "lumbar 1": [
+    { e: "Lumbar 1", o: "Primera vértebra lumbar, situada justo debajo de T12 en la transición toracolumbar. En la mayoría de los adultos, la médula espinal termina (cono medular) a nivel de L1–L2.", f: "Da soporte de carga inicial a la región lumbar; su raíz L1 contribuye a los nervios iliohipogástrico e ilioinguinal (sensibilidad de la ingle y parte baja del abdomen)." },
+    { e: "Importancia clínica", o: "Fractura toracolumbar: Zona susceptible a fracturas por compresión en traumatismos axiales o caídas.", f: "—" }
+  ],
+  "lumbar 1 ó 2": [
+    { e: "Lumbar 1 ó 2", o: "Espacio intervertebral y segmento alto de la columna lumbar donde culmina el cono medular de la médula espinal y se origina la cauda equina.", f: "Marca la frontera anatómica crítica entre la médula espinal propiamente dicha y las raíces nerviosas libres inferiores." },
+    { e: "Importancia clínica", o: "Límite de punción lumbar: Las punciones diagnósticas o anestesias epidurales/raquídeas se realizan por debajo de L1–L2 para no lesionar la médula espinal.", f: "—" }
+  ],
+  "lumbar 2": [
+    { e: "Lumbar 2", o: "Segunda vértebra lumbar, localizada en la parte alta-media de la zona lumbar.", f: "Su raíz L2 inerva los músculos flexores de la cadera (psoas ilíaco) y recoge la sensibilidad de la cara anterior superior del muslo." },
+    { e: "Importancia clínica", o: "Radiculopatía L2: Su compresión produce debilidad al levantar la rodilla hacia el pecho y dolor o entumecimiento en el muslo anterior alto.", f: "—" }
+  ],
+  "lumbar 3": [
+    { e: "Lumbar 3", o: "Tercera vértebra lumbar, ubicada en el centro de la curvatura lordótica lumbar.", f: "Su raíz L3 contribuye a la fuerza del cuádriceps (extender la rodilla) y la sensibilidad de la cara anteromedial del muslo y la rodilla." },
+    { e: "Importancia clínica", o: "Hernia discal L2–L3 / L3–L4: Puede disminuir el reflejo rotuliano y provocar dolor irradiado hacia la parte frontal de la rodilla.", f: "—" }
+  ],
+  "lumbar 5": [
+    { e: "Lumbar 5", o: "Quinta y última vértebra lumbar; es la más grande y robusta de todas las vértebras móviles y se articula abajo con el sacro (unión lumbosacra L5–S1).", f: "Transfiere todo el peso del tronco a la pelvis; su raíz L5 controla la extensión del dedo gordo del pie y la sensibilidad del dorso del pie y cara lateral de la pantorrilla." },
+    { e: "Importancia clínica", o: "Hernia discal L5–S1: Nivel más común de ciática crónica; provoca dolor que baja por la nalga y la parte posterior/lateral de la pierna hasta el pie.", f: "—" }
+  ],
+  "lumbares 1": [
+    { e: "Lumbares 1", o: "Referencia anatómica a la primera vértebra lumbar (L1) como inicio del bloque vertebral de carga abdominal baja.", f: "Marca el soporte superior de la lordosis lumbar y la protección distal del cono medular." },
+    { e: "Importancia clínica", o: "Seguimiento biomecánico: Evaluada en radiografías y resonancias de columna para valorar alineación y estabilidad toracolumbar.", f: "—" }
+  ],
+  "paravertebral": [
+    { e: "Paravertebral", o: "Grupo de músculos largos y profundos dispuestos simétricamente a ambos lados de las apófisis espinosas a lo largo de toda la columna vertebral, desde el cuello hasta el sacro (incluyendo los erectores espinales).", f: "Mantienen la columna erguida contra la gravedad, estabilizan cada vértebra durante el movimiento y permiten la extensión e inclinación lateral del tronco." },
+    { e: "Importancia clínica", o: "Contractura paravertebral: Es el mecanismo reflejo de defensa más común ante el estrés postural o hernias discales, causando rigidez y dolor en banda a los lados de la columna.", f: "—" }
+  ],
+  "plexo dorsal": [
+    { e: "Plexo dorsal", o: "Término topográfico/funcional que designa la red de ramos dorsales de los nervios espinales torácicos y las cadenas simpáticas paravertebrales que recorren la cara posterior de la columna dorsal.", f: "Inerva motoramente los músculos paravertebrales dorsales y sensitivamente la piel de la espalda media, además de coordinar reflejos autonómicos torácicos." },
+    { e: "Importancia clínica", o: "Dolor neuropático dorsal: La compresión o inflamación en estos ramos nerviosos produce ardor, hormigueo o hipersensibilidad cutánea en la espalda media.", f: "—" }
+  ],
+  "plexo lumbar": [
+    { e: "Plexo lumbar", o: "Red nerviosa profunda formada por las ramas anteriores de las raíces espinales L1 a L4 (con aporte de T12), alojada dentro del espesor del músculo psoas mayor en la parte posterior del abdomen/región lumbar.", f: "Da origen a los principales nervios del muslo anterior y medial, destacando el nervio femoral (cuádriceps) y el nervio obturador (aductores), además de nervios sensitivos inguinales." },
+    { e: "Importancia clínica", o: "Plexopatía lumbar: Lesiones o hematomas en el músculo psoas pueden comprimir el plexo causando debilidad para extender la rodilla y dolor en la ingle y muslo anterior.", f: "—" }
+  ],
+  "anexo": [
+    { e: "Anexo", o: "Conjunto de estructuras pares situadas a cada lado del útero dentro de la cavidad pélvica femenina, que comprende principalmente el ovario, la trompa de Falopio y sus ligamentos de sostén (ligamento ancho, mesovario y mesosalpinx).", f: "Responsables de la producción de óvulos y hormonas sexuales femeninas, así como de la captación del óvulo y el transporte hacia el útero para la fecundación." },
+    { e: "Importancia clínica", o: "Anexitis (Enfermedad Pélvica Inflamatoria) y quistes: Las infecciones ascendentes pueden inflamar los anexos causando dolor pélvico bajo y riesgo de infertilidad o embarazo ectópico.", f: "—" }
+  ],
+  "art. sacroiliaca": [
+    { e: "Art. sacroiliaca", o: "Articulación par, fuerte y de movilidad muy limitada que une las caras laterales del hueso sacro con ambos huesos ilíacos de la pelvis, reforzada por potentes ligamentos sacroilíacos.", f: "Transmite el peso y las fuerzas mecánicas desde la columna vertebral superior hacia la pelvis y las extremidades inferiores, actuando como amortiguador al caminar." },
+    { e: "Importancia clínica", o: "Sacroileítis: Su inflamación o disfunción produce dolor profundo en la parte baja de la espalda y glúteo, pudiendo irradiarse hacia el muslo y confundirse con ciática.", f: "—" }
+  ],
+  "conducto deferente": [
+    { e: "Conducto deferente", o: "Tubo muscular grueso y par (de unos 45 cm de largo) que asciende desde la cola del epidídimo en el escroto, atraviesa el conducto inguinal hacia la pelvis, rodea la vejiga y se une al conducto de la vesícula seminal para formar el conducto eyaculador.", f: "Transporta activamente los espermatozoides desde el epidídimo hasta la uretra prostática durante la eyaculación mediante contracciones peristálticas rápidas." },
+    { e: "Importancia clínica", o: "Vasectomía: Procedimiento quirúrgico anticonceptivo definitivo que consiste en cortar y sellar ambos conductos deferentes para impedir el paso de espermatozoides.", f: "—" }
+  ],
+  "conducto eferente": [
+    { e: "Conducto eferente", o: "Conjunto de 10 a 15 pequeños túbulos sinuosos situados en el interior de la parte superior del testículo que conectan la red testicular (rete testis) con la cabeza del epidídimo.", f: "Conducen los espermatozoides recién producidos hacia el epidídimo mediante cilios y contracciones musculares suaves, mientras reabsorben gran parte del líquido testicular." },
+    { e: "Importancia clínica", o: "Obstrucción y quistes: La obstrucción en esta zona microscópica puede ser causa de azoospermia obstructiva (infertilidad masculina) o formación de espermatoceles.", f: "—" }
+  ],
+  "cresta iliaca (der./izq.)": [
+    { e: "Cresta iliaca (der./izq.)", o: "Par de rebordes óseos superiores situados simétricamente en los flancos derecho e izquierdo de la cintura pélvica.", f: "Proporcionan simetría estructural a la pelvis y anclaje bilateral a la musculatura del tronco y la cadera." },
+    { e: "Importancia clínica", o: "Dismetría pélvica: Evaluar la altura comparativa de ambas crestas ilíacas ayuda a detectar diferencias en la longitud de las piernas, inclinaciones pélvicas o escoliosis.", f: "—" }
+  ],
+  "cresta iliaca anterosuperior": [
+    { e: "Cresta iliaca anterosuperior", o: "Prominencia ósea anterior y palpable en el extremo frontal de la cresta ilíaca, a los lados de la parte baja del abdomen.", f: "Punto de inserción del ligamento inguinal y de los músculos sartorio y tensor de la fascia lata, fundamentales para la flexión de la cadera." },
+    { e: "Importancia clínica", o: "Medición de extremidades y meralgia parestésica: Referencia para medir la longitud real de las piernas; la compresión del nervio femorocutáneo lateral junto a ella produce ardor o entumecimiento en el muslo externo.", f: "—" }
+  ],
+  "cresta ilíaca anterosuperior": [
+    { e: "Cresta ilíaca anterosuperior", o: "Relieve óseo anterolateral del hueso ilíaco donde termina anteriormente la cresta ilíaca, fácilmente identificable en la exploración de la cadera.", f: "Actúa como pilar anterior de la pelvis ósea y anclaje ligamentoso inguinal." },
+    { e: "Importancia clínica", o: "Avulsión deportiva: En adolescentes atletas (corredores o futbolistas), la contracción brusca del sartorio puede arrancar este fragmento óseo.", f: "—" }
+  ],
+  "cresta isquiática (der./izq.)": [
+    { e: "Cresta isquiática (der./izq.)", o: "Par de prominencias óseas rugosas y redondeadas situadas en la parte más inferior y posterior de cada hueso isquion (lo que comúnmente se siente bajo los glúteos al sentarse).", f: "Soportan todo el peso del tronco al estar sentado y sirven de origen a los potentes músculos isquiotibiales (parte posterior del muslo)." },
+    { e: "Importancia clínica", o: "Bursitis isquiática («trasero de tejedor»): La presión prolongada en superficies duras o el sobreuso en corredores inflama la bursa o los tendones isquiotibiales en este punto.", f: "—" }
+  ],
+  "cuerpo cavernoso": [
+    { e: "Cuerpo cavernoso", o: "Par de cilindros de tejido eréctil esponjoso situados en la parte dorsal y lateral del pene (y en menor tamaño formando el cuerpo interno del clítoris), envueltos por una membrana fibrosa resistente llamada *túnica albugínea*.", f: "Durante la excitación sexual, sus espacios sinusoidales se llenan de sangre arterial a presión, produciendo la erección y rigidez." },
+    { e: "Importancia clínica", o: "Disfunción eréctil y enfermedad de Peyronie: Alteraciones vasculares impiden su llenado normal; la fibrosis de la túnica albugínea genera curvaturas dolorosas del pene.", f: "—" }
+  ],
+  "epidimo": [
+    { e: "Epidimo", o: "Conducto enrollado muy fino (de unos 6 metros desplegado) en forma de coma, adherido al borde posterior y superior de cada testículo dentro del escroto. Se divide en cabeza, cuerpo y cola.", f: "Permite la maduración, adquisición de movilidad y almacenamiento de los espermatozoides antes de pasar al conducto deferente." },
+    { e: "Importancia clínica", o: "Epididimitis: Inflamación habitualmente bacteriana que produce dolor intenso, hinchazón y enrojecimiento en la parte posterior del escroto.", f: "—" }
+  ],
+  "esfínter uretral": [
+    { e: "Esfínter uretral", o: "Anillos musculares que rodean la uretra a la salida de la vejiga: el esfínter interno (músculo liso involuntario en el cuello vesical) y el esfínter externo (músculo esquelético voluntario integrado en el suelo pélvico).", f: "Mantienen cerrada la uretra para garantizar la continencia urinaria y se relajan coordinadamente durante la micción para permitir el vaciado de la vejiga." },
+    { e: "Importancia clínica", o: "Incontinencia urinaria: El debilitamiento del esfínter externo (tras partos o cirugías de próstata) produce escapes involuntarios de orina al toser, reír o hacer esfuerzo.", f: "—" }
+  ],
+  "iliaco": [
+    { e: "Iliaco", o: "El ilion es el hueso más grande y superior de la pelvis (forma el ala de la cadera). El músculo ilíaco ocupa su cara interna (fosa ilíaca) y se une al psoas mayor para insertarse en el fémur.", f: "El hueso brinda soporte y protección a las vísceras pélvicas y abdominales bajas; el músculo ilíaco es un potente flexor de la cadera." },
+    { e: "Importancia clínica", o: "Tensión del iliopsoas: Su acortamiento por estar mucho tiempo sentado produce dolor lumbar bajo y rigidez en la ingle.", f: "—" }
+  ],
+  "inguinal": [
+    { e: "Inguinal", o: "Región inferior y lateral del abdomen donde el tronco se une con el muslo (ingle), atravesada oblicuamente por el conducto inguinal (por donde pasan el cordón espermático en el hombre o el ligamento redondo en la mujer).", f: "Permite la transición vascular, nerviosa y reproductiva entre la cavidad pélvica/abdominal y las estructuras genitales y del muslo." },
+    { e: "Importancia clínica", o: "Hernia inguinal: Es la hernia abdominal más frecuente; ocurre cuando parte del intestino o grasa protruye a través de una zona débil de la pared inguinal.", f: "—" }
+  ],
+  "interiliaco, sacro": [
+    { e: "Interiliaco, sacro", o: "Unión topográfica central entre el espacio interilíaco (borde posterior de ambos huesos ilíacos) y la cara posterior del hueso sacro.", f: "Zona de estabilidad ligamentosa posterior que sostiene la pelvis al permanecer de pie o caminar." },
+    { e: "Importancia clínica", o: "Dolor lumbosacro: Frecuente en sobrecargas posturales, embarazo o inflamación de las articulaciones sacroilíacas.", f: "—" }
+  ],
+  "interiliaco,sacro": [
+    { e: "Interiliaco,sacro", o: "Referencia anatómica combinada de la transición posterior entre los huesos ilíacos y el sacro en la línea media baja de la espalda.", f: "Protege el canal sacro posterior y sirve de inserción a la fascia toracolumbar y al músculo erector de la columna." },
+    { e: "Importancia clínica", o: "Evaluación focal: Permite diferenciar el dolor mecánico lumbar bajo de la sacroileítis inflamatoria.", f: "—" }
+  ],
+  "isquión": [
+    { e: "Isquión", o: "Porción inferior y posterior del hueso coxal de la pelvis, situada debajo del ilion y detrás del pubis. Junto con estos dos huesos delimita el agujero obturador.", f: "Soporta el peso corporal en posición sentada y presta inserción a músculos clave de la cadera y el muslo posterior." },
+    { e: "Importancia clínica", o: "Fracturas pélvicas: En caídas o accidentes graves, su lesión requiere descartar daño en la uretra o en el nervio ciático vecino.", f: "—" }
+  ],
+  "isquión interior": [
+    { e: "Isquión interior", o: "Superficie medial (interna) del hueso isquion, orientada hacia la cavidad pélvica menor y la fosa isquioanal. En su espina isquiática se inserta el ligamento sacroespinoso y cerca discurre el nervio pudendo (canal de Alcock).", f: "Forma parte de la pared lateral de la pelvis menor y da anclaje a músculos del suelo pélvico (elevador del ano y obturador interno)." },
+    { e: "Importancia clínica", o: "Atrapamiento del nervio pudendo: La compresión del nervio en la cara interna del isquion causa dolor pélvico crónico que empeora al sentarse.", f: "—" }
+  ],
+  "ligmanento sexual": [
+    { e: "Ligmanento sexual", o: "Término topográfico descriptivo (frecuente en biomagnetismo) que alude a los ligamentos de sostén pélvico-genital: el ligamento suspensorio del pene/clítoris (une el órgano eréctil a la sínfisis del pubis) y el ligamento redondo del útero.", f: "Mantienen la posición, el ángulo y la estabilidad anatómica de los órganos reproductores externos e internos durante el movimiento y la actividad sexual." },
+    { e: "Importancia clínica", o: "Dolor en el ligamento redondo: Muy común durante el embarazo debido al estiramiento rápido provocado por el crecimiento del útero.", f: "—" }
+  ],
+  "línea arcuata": [
+    { e: "Línea arcuata", o: "Reborde óseo liso y redondeado en la cara interna del hueso ilion que, junto con el promontorio sacro y el borde superior del pubis, define la abertura superior de la pelvis (estrecho pélvico superior).", f: "Separa anatómicamente la pelvis mayor (falsa) (que contiene intestinos) de la pelvis menor (verdadera) (que aloja la vejiga, recto y órganos reproductores)." },
+    { e: "Importancia clínica", o: "Obstetricia: Su diámetro es fundamental para determinar si la cabeza fetal puede descender de manera segura durante el parto vaginal.", f: "—" }
+  ],
+  "nervio inguinal (der.)": [
+    { e: "Nervio inguinal (der.)", o: "Nervio ilioinguinal del lado derecho, que desciende por la fosa ilíaca derecha y emerge en la ingle derecha.", f: "Recoge la sensibilidad de la región inguinal derecha y parte superior del pubis/genitales derechos." },
+    { e: "Importancia clínica", o: "Diagnóstico diferencial: El dolor irradiado por el nervio inguinal derecho debe distinguirse de una hernia inguinal derecha, cólico renal derecho o apendicitis.", f: "—" }
+  ],
+  "nervio inigual (der.)": [
+    { e: "Nervio inigual (der.)", o: "*(Nota: Corrección ortográfica de «nervio inigual»).Corresponde al nervio inguinal derecho, rama sensitivomotora de L1 que recorre el canal inguinal derecho.", f: "Mantiene la inervación sensitiva y el tono muscular protector del cuadrante inferior derecho abdominal." },
+    { e: "Importancia clínica", o: "Compresión nerviosa: Su irritación provoca dolor neuropático localizado que mejora al flexionar ligeramente la cadera derecha.", f: "—" }
+  ],
+  "ovario (izq.,der.)": [
+    { e: "Ovario (izq.,der.)", o: "Par de glándulas reproductoras femeninas alojadas simétricamente en la cavidad pélvica izquierda y derecha.", f: "Alternan o comparten la ovulación mensual y sostienen el equilibrio hormonal del ciclo menstrual, la salud ósea y cardiovascular." },
+    { e: "Importancia clínica", o: "Dolor unilateral (Mittelschmerz): Muchas mujeres perciben una ligera molestia pasajera en el lado izquierdo o derecho a mitad del ciclo durante la ovulación.", f: "—" }
+  ],
+  "pene-timo o pene-pene": [
+    { e: "Pene-timo o pene-pene", o: "Órgano genital externo masculino situado por delante y debajo de la sínfisis del pubis. Está formado por dos cuerpos cavernosos dorsales y un cuerpo esponjoso ventral que aloja la uretra.", f: "Permite la micción (salida de la orina) y la cópula / eyaculación (depósito del semen durante la reproducción). *(Nota: Los términos «pene-timo» o «pene-pene» corresponden a denominaciones de pares de rastreo en biomagnetismo,…" },
+    { e: "Importancia clínica", o: "Fimosis, disfunción eréctil e ITS: Evaluación urológica clave para salud urinaria, vascular y reproductiva.", f: "—" }
+  ],
+  "piso pélvico": [
+    { e: "Piso pélvico", o: "Conjunto de músculos (principalmente el elevador del ano y el coccígeo), fascias y ligamentos que forman una «hamaca» resistente en el fondo de la pelvis ósea.", f: "Sostiene los órganos pélvicos (vejiga, útero/próstata y recto) contra la gravedad, controla los esfínteres urinario y anal, y participa en la función sexual y el parto." },
+    { e: "Importancia clínica", o: "Prolapso e incontinencia: Su debilitamiento por partos, edad o esfuerzo crónico causa escapes de orina o descenso de órganos pélvicos; se fortalece con ejercicios de Kegel.", f: "—" }
+  ],
+  "plexo lumbosacro": [
+    { e: "Plexo lumbosacro", o: "Gran red nerviosa situada en la pared posterior de la pelvis y la zona lumbar, formada por la unión del plexo lumbar (L1–L4) y el plexo sacro (L4–S4).", f: "Origina casi todos los nervios que dan movimiento y sensibilidad a la pelvis, glúteos y miembros inferiores, destacando el nervio ciático (el nervio más largo y grueso del cuerpo) y el nervio femoral." },
+    { e: "Importancia clínica", o: "Ciática y plexopatías: Su compresión por hernias discales, tumores pélvicos o espasmo del músculo piriforme produce dolor eléctrico que baja por el glúteo y la pierna.", f: "—" }
+  ],
+  "pudendo": [
+    { e: "Pudendo", o: "El nervio pudendo nace de las raíces sacras S2–S4, rodea la espina isquiática y atraviesa el periné para inervar los genitales externos y el ano.", f: "Es el principal nervio sensitivo de los genitales externos y periné, y controla motoramente los esfínteres voluntarios anal y uretral." },
+    { e: "Importancia clínica", o: "Neuralgia del pudendo y bloqueo obstétrico: Su irritación provoca dolor pélvico urente al sentarse; el bloqueo del pudendo se usa como anestesia local durante el parto.", f: "—" }
+  ],
+  "rama isquión": [
+    { e: "Rama isquión", o: "Puente óseo inferior del hueso coxal que se proyecta hacia adelante y arriba desde la tuberosidad isquiática para unirse con la rama inferior del pubis, delimitando el borde inferior del agujero obturador.", f: "Forma el arco subpúbico, sirve de inserción a los músculos aductores del muslo y fija la raíz de los cuerpos cavernosos." },
+    { e: "Importancia clínica", o: "Fracturas de pelvis y lesión uretral: En traumatismos de alta energía, una fractura desplazada de esta rama puede lesionar la uretra bulbar o membranosa.", f: "—" }
+  ],
+  "saco de douglas": [
+    { e: "Saco de douglas", o: "Es el punto más bajo y profundo de la cavidad peritoneal, situado en la pelvis femenina exactamente entre el útero (adelante) y el recto (atrás). *(En el hombre su equivalente es el fondo de saco rectovesical).*", f: "Permite la expansión y el deslizamiento fisiológico sin fricción entre el recto y el útero/vagina." },
+    { e: "Importancia clínica", o: "Detección de líquido libre: Por efecto de la gravedad, es el primer sitio donde se acumula sangre, pus o líquido en casos de embarazo ectópico roto, infección pélvica o ascitis, detectable fácilmente por ecografía.", f: "—" }
+  ],
+  "suelo pélvico": [
+    { e: "Suelo pélvico", o: "Sinónimo anatómico de piso pélvico; diafragma fibromuscular inferior que cierra la salida de la pelvis ósea desde el pubis hasta el cóccix.", f: "Sostiene las vísceras intrapélvicas, mantiene la continencia y colabora en la estabilidad del tronco (core profundo) junto con el diafragma y el transverso abdominal." },
+    { e: "Importancia clínica", o: "Rehabilitación pélvica: La fisioterapia de suelo pélvico es el tratamiento de primera línea para la incontinencia urinaria y el dolor pélvico crónico.", f: "—" }
+  ],
+  "suprapúbico": [
+    { e: "Suprapúbico", o: "Zona abdominal baja y central situada inmediatamente por encima de la sínfisis del pubis (debajo del ombligo). En profundidad se proyecta la vejiga urinaria (especialmente cuando está llena) y el útero en la mujer.", f: "Referencia clínica clave para la exploración vesical y ginecológica externa." },
+    { e: "Importancia clínica", o: "Retención urinaria y cistitis: El dolor o abultamiento suprapúbico («globo vesical») indica infección urinaria o imposibilidad para vaciar la vejiga; en urgencias permite punciones o sondajes suprapúbicos.", f: "—" }
+  ],
+  "testículo": [
+    { e: "Testículo", o: "Gónada masculina par y ovoide alojada fuera de la cavidad abdominal dentro del escroto, lo que le permite mantenerse entre 2 y 3 °C por debajo de la temperatura corporal.", f: "Produce espermatozoides en los túbulos seminíferos (función reproductiva) y secreta testosterona en las células de Leydig (hormona clave para la masa muscular, voz, libido y densidad ósea)." },
+    { e: "Importancia clínica", o: "Torsión testicular, orquitis y cáncer: Cualquier dolor testicular súbito intenso o bulto duro indoloro requiere atención urológica urgente.", f: "—" }
+  ],
+  "testículo (der.)": [
+    { e: "Testículo (der.)", o: "Gónada masculina alojada en el hemiescroto derecho. En la mayoría de los hombres se sitúa ligeramente más alto que el testículo izquierdo.", f: "Contribuye en conjunto con el izquierdo a la producción hormonal de testosterona y a la espermatogénesis." },
+    { e: "Importancia clínica", o: "Evaluación unilateral: El aumento de volumen o dolor localizado únicamente en el lado derecho permite orientar el diagnóstico hacia hidrocele, quiste de epidídimo o torsión derecha.", f: "—" }
+  ],
+  "trompa": [
+    { e: "Trompa", o: "Par de conductos musculares delgados (de 10 a 12 cm) que se extienden desde las esquinas superiores del útero hacia los ovarios, terminando en flecos móviles llamados fimbrias.", f: "Captan el óvulo recién liberado por el ovario y constituyen el lugar normal donde ocurre la fecundación; luego transportan el embrión hacia la cavidad uterina." },
+    { e: "Importancia clínica", o: "Embarazo ectópico y salpingitis: Si una trompa está dañada o cicatrizada por infecciones previas, el embrión puede implantarse en ella causando un embarazo ectópico (emergencia médica).", f: "—" }
+  ],
+  "vagina (testículo)": [
+    { e: "Vagina (testículo)", o: "*(Nota topográfica: En ciertos listados de biomagnetismo se anota «vagina (testículo)» para indicar la equivalencia anatómica del punto de rastreo según el sexo del paciente).En la mujer corresponde al canal vaginal; en el hombre,…", f: "Estructuras homólogas en la función reproductiva, hormonal y de continuidad anatómica del periné inferior." },
+    { e: "Importancia clínica", o: "Atención diferenciada: La exploración clínica y el diagnóstico siempre se realizan de acuerdo con la anatomía genital correspondiente.", f: "—" }
+  ],
+  "aductor": [
+    { e: "Aductor", o: "Grupo muscular situado en el compartimento medial (interno) del muslo, integrado principalmente por el aductor largo, aductor corto, aductor mayor, grácil y pectíneo. Se extienden desde el hueso pubis/isquion hasta la línea áspera del fémur.", f: "Ejecutan la aducción de la cadera (acercan la pierna hacia la línea media del cuerpo), estabilizan la pelvis al caminar o correr y colaboran en la flexión y rotación del muslo." },
+    { e: "Importancia clínica", o: "Pubalgia y desgarros inguinales: Muy frecuentes en deportes con cambios bruscos de dirección (como fútbol o tenis), provocando dolor intenso en la cara interna del muslo y la ingle.", f: "—" }
+  ],
+  "aductor menor": [
+    { e: "Aductor menor", o: "Músculo corto y triangular situado en la parte alta y profunda de la cara interna del muslo, por detrás del aductor largo y por delante del aductor mayor. Nace en el pubis y se inserta en el tercio superior del fémur.", f: "Aduce (cierra) y flexiona ligeramente el muslo en la articulación de la cadera, además de estabilizar la pelvis en apoyo monopodal." },
+    { e: "Importancia clínica", o: "Distensión inguinal: Su cercanía al nervio obturador hace que las sobrecargas o inflamaciones locales puedan irradiar molestias hacia la rodilla interna.", f: "—" }
+  ],
+  "aquiles inferior": [
+    { e: "Aquiles inferior", o: "Porción más distal del tendón de Aquiles, exactamente donde sus fibras se insertan en la tuberosidad posterior del calcáneo en el talón, flanqueada por la bursa retrocalcánea.", f: "Absorbe el impacto mecánico directo del talón contra el suelo y transmite la tracción final para el despegue del pie." },
+    { e: "Importancia clínica", o: "Tendinopatía insercional y deformidad de Haglund: Dolor e inflamación en la parte baja del talón que empeora con el roce del calzado rígido.", f: "—" }
+  ],
+  "aquiles sup": [
+    { e: "Aquiles sup", o: "Región proximal del tendón calcáneo en el tercio medio-inferior posterior de la pierna, justo debajo del relieve muscular de los gemelos.", f: "Asegura la transmisión elástica y continua de energía durante la zancada y la marcha." },
+    { e: "Importancia clínica", o: "Tendinopatía de la porción media: Zona de menor irrigación sanguínea del tendón, lo que la hace vulnerable a inflamación crónica y roturas.", f: "—" }
+  ],
+  "aquiles superior": [
+    { e: "Aquiles superior", o: "Porción proximal o alta del tendón de Aquiles, situada en la transición donde el músculo gastrocnemio (gemelos) y el sóleo se transforman en tejido tendinoso fibroso.", f: "Concentra y canaliza la fuerza contráctil de los músculos de la pantorrilla hacia el tendón calcáneo." },
+    { e: "Importancia clínica", o: "Lesión de la unión miotendinosa: Es una zona propensa a microdesgarros y a la llamada «pierna del tenista» tras arranques o saltos explosivos.", f: "—" }
+  ],
+  "cabeza cuello femur": [
+    { e: "Cabeza cuello femur", o: "Cabeza femoral: Extremo proximal esférico del fémur que encaja dentro del acetábulo de la pelvis formando la cadera. Cuello femoral: Segmento óseo estrecho e inclinado que une la cabeza con la diáfisis femoral.", f: "Soportan todo el peso del tronco en bipedestación y permiten los amplios movimientos de flexión, extensión, rotación y abducción de la cadera." },
+    { e: "Importancia clínica", o: "Fractura de cadera y necrosis avascular: Muy frecuentes en adultos mayores con osteoporosis; la fractura del cuello puede cortar la irrigación arterial hacia la cabeza femoral.", f: "—" }
+  ],
+  "cabeza de peroné": [
+    { e: "Cabeza de peroné", o: "Prominencia ósea redondeada situada en la cara lateral (externa) de la rodilla, inmediatamente por debajo de la meseta tibial externa.", f: "Se articula con la tibia lateral y sirve de inserción para el ligamento colateral lateral de la rodilla y el tendón del bíceps femoral." },
+    { e: "Importancia clínica", o: "Lesión del nervio peroneo común: Este nervio rodea directamente el cuello justo debajo de la cabeza del peroné; un golpe o yeso apretado puede lesionarlo causando «pie caído».", f: "—" }
+  ],
+  "cadera": [
+    { e: "Cadera", o: "Articulación esférica profunda (enartrosis) que une el hueso coxal (acetábulo) de la pelvis con la cabeza del fémur, reforzada por una cápsula fibrosa gruesa y potentes ligamentos.", f: "Soporta el peso corporal en reposo y movimiento, y permite movilidad en los tres ejes (flexión/extensión, abducción/aducción y rotaciones) con gran estabilidad." },
+    { e: "Importancia clínica", o: "Artrosis de cadera (coxartrosis) y displasia: El desgaste del cartílago produce dolor inguinal que irradia hacia el muslo y rigidez progresiva para caminar o vestirse.", f: "—" }
+  ],
+  "ciático": [
+    { e: "Ciático", o: "Es el nervio más largo y grueso del cuerpo humano. Nace del plexo lumbosacro (L4–S3), sale de la pelvis por la escotadura ciática mayor, desciende por el centro de la nalga y la cara posterior del muslo hasta dividirse en los nervios tibial y peroneo común en…", f: "Controla motoramente casi todos los músculos posteriores del muslo, toda la pierna y el pie, y recoge su sensibilidad cutánea." },
+    { e: "Importancia clínica", o: "Ciática: Dolor intenso, ardor o descarga eléctrica que nace en la espalda baja o glúteo y baja por la pierna hasta el pie, habitualmente por una hernia discal lumbar o espasmo del músculo piriforme.", f: "—" }
+  ],
+  "cruris": [
+    { e: "Cruris", o: "En anatomía clínica, el término latino cruris designa específicamente el segmento del miembro inferior situado entre la rodilla y el tobillo (la pierna propiamente dicha), formado por la tibia, el peroné y sus compartimentos musculares.", f: "Permite el soporte vertical del peso corporal y la propulsión del pie durante la marcha y la carrera." },
+    { e: "Importancia clínica", o: "Síndrome compartimental y fracturas: Los golpes de alta energía o fracturas tibiales pueden elevar peligrosamente la presión dentro de sus compartimentos musculares.", f: "—" }
+  ],
+  "cuádriceps (izq).": [
+    { e: "Cuádriceps (izq).", o: "Grupo muscular cuádriceps femoral del muslo anterior izquierdo, formado por las cuatro porciones musculares que convergen en la rótula izquierda.", f: "Ejecuta la extensión y estabilidad de la rodilla izquierda durante la bipedestación y la marcha." },
+    { e: "Importancia clínica", o: "Asimetría muscular: Comparar su volumen y fuerza con el derecho permite detectar atrofia por lesión ligamentosa, cirugía de rodilla o compresión radicular L3–L4 izquierda.", f: "—" }
+  ],
+  "escotadura ciática": [
+    { e: "Escotadura ciática", o: "Aberturas curvas en el borde posterior del hueso coxal (entre el ilion y el isquion) convertidas en forámenes por los ligamentos sacroespinoso y sacrotuberoso.", f: "Permiten la salida del nervio ciático, el músculo piriforme, vasos glúteos y el nervio pudendo desde la pelvis hacia el glúteo y el muslo." },
+    { e: "Importancia clínica", o: "Síndrome piriforme: La compresión o irritación del nervio ciático a su paso por la escotadura ciática mayor produce dolor glúteo irradiado hacia la pierna.", f: "—" }
+  ],
+  "fémur": [
+    { e: "Fémur", o: "Es el hueso más largo, pesado y resistente del cuerpo humano. Forma el esqueleto del muslo, articulándose arriba con la pelvis (cadera) y abajo con la tibia y la rótula (rodilla).", f: "Soporta todo el peso del cuerpo en posición erguida, sirve de palanca para los músculos más potentes del cuerpo y almacena médula ósea en su interior." },
+    { e: "Importancia clínica", o: "Fractura femoral: Las fracturas de la diáfisis requieren impactos de alta energía y conllevan riesgo de sangrado importante o embolia grasa.", f: "—" }
+  ],
+  "femur posterior": [
+    { e: "Femur posterior", o: "Región posterior del muslo ubicada sobre la línea áspera del fémur, cubierta por los músculos isquiotibiales (bíceps femoral, semitendinoso y semimembranoso) y recorrida profundamente por el nervio ciático.", f: "Ejecuta la flexión de la rodilla y la extensión de la cadera, frenando y controlando la pierna durante la carrera." },
+    { e: "Importancia clínica", o: "Desgarro de isquiotibiales: Una de las lesiones musculares más habituales en velocistas y futbolistas.", f: "—" }
+  ],
+  "gemelo": [
+    { e: "Gemelo", o: "Músculo superficial y voluminoso de la pantorrilla (cara posterior de la pierna), compuesto por dos cabezas (medial y lateral) que nacen en los cóndilos del fémur y se unen al tendón de Aquiles.", f: "Ejecuta la flexión plantar del tobillo (impulso al caminar, correr o saltar) y colabora en la flexión de la rodilla." },
+    { e: "Importancia clínica", o: "Calambres y rotura fibrilar («pedrada»): Muy propenso a calambres nocturnos y desgarros agudos en actividades de aceleración súbita.", f: "—" }
+  ],
+  "glúteo (izq.)": [
+    { e: "Glúteo (izq.)", o: "Musculatura glútea del lado izquierdo situada sobre la cara posterior externa del ilion izquierdo y cubriendo la emergencia del nervio ciático izquierdo.", f: "Estabiliza la hemipelvis izquierda y propulsa la pierna izquierda durante la marcha." },
+    { e: "Importancia clínica", o: "Dolor unilateral: El dolor profundo en el glúteo izquierdo puede originarse en contractura del piriforme, sacroileítis izquierda o ciática L5–S1.", f: "—" }
+  ],
+  "glúteo (sup)": [
+    { e: "Glúteo (sup)", o: "Porción alta de la región glútea situada justo debajo de la cresta ilíaca, en relación con los músculos glúteo medio, glúteo menor y el paquete vasculonervioso glúteo superior.", f: "Permite la abducción de la cadera y mantiene nivelada la pelvis al apoyar una sola pierna." },
+    { e: "Importancia clínica", o: "Zona segura de punción: Corresponde al cuadrante superoexterno clásico utilizado para inyecciones intramusculares profundas.", f: "—" }
+  ],
+  "gluteo medio": [
+    { e: "Gluteo medio", o: "Músculo grueso y abanico situado en la cara lateral de la cadera, debajo del glúteo mayor y encima del glúteo menor, extendido desde el ilion hasta el trocánter mayor del fémur.", f: "Es el principal abductor de la cadera y el estabilizador clave que evita que la pelvis caiga hacia el lado contrario cuando levantamos un pie al caminar." },
+    { e: "Importancia clínica", o: "Marcha de Trendelenburg: Su debilidad o lesión del nervio glúteo superior provoca cojera con caída de la pelvis hacia el lado opuesto.", f: "—" }
+  ],
+  "glúteo menor": [
+    { e: "Glúteo menor", o: "Es el más pequeño y más profundo de los tres músculos glúteos, ubicado directamente debajo del glúteo medio en la cara externa del hueso ilíaco hasta el trocánter mayor.", f: "Colabora con el glúteo medio en la abducción y rotación interna del muslo, manteniendo la cabeza femoral centrada en el acetábulo." },
+    { e: "Importancia clínica", o: "Síndrome de dolor trocantérico: Su tendinopatía suele provocar dolor lateral en la cadera que empeora al acostarse sobre ese lado.", f: "—" }
+  ],
+  "lateral corrector": [
+    { e: "Lateral corrector", o: "*(Nota topográfica: Denominación empleada en terapia manual y biomagnetismo para alinear la banda externa del miembro inferior).Anatómicamente corresponde a la zona lateral de la rodilla/muslo donde actúan el tracto iliotibial y el retináculo patelar lateral.", f: "Estabiliza lateralmente la rodilla y mantiene la alineación centrada de la rótula durante la flexoextensión." },
+    { e: "Importancia clínica", o: "Síndrome de la banda iliotibial: La fricción repetitiva en esta zona lateral causa dolor externo de rodilla muy común en corredores («rodilla del corredor»).", f: "—" }
+  ],
+  "ligamento ext. rodilla": [
+    { e: "Ligamento ext. rodilla", o: "Fuerte cordón fibroso situado en la cara lateral (externa) de la rodilla, extendido desde el epicóndilo lateral del fémur hasta la cabeza del peroné.", f: "Estabiliza la rodilla impidiendo que se abra o doble hacia adentro (estabilidad frente al varo)." },
+    { e: "Importancia clínica", o: "Esguince de LCL: Se lesiona ante golpes directos en la cara interna de la rodilla que empujan la articulación hacia afuera.", f: "—" }
+  ],
+  "ligamento int. de rótula": [
+    { e: "Ligamento int. de rótula", o: "Banda fibrosa de refuerzo situada en la cara medial (interna) de la rótula, que conecta el borde interno patelar con el fémur y el vasto medial.", f: "Es el principal estabilizador que evita que la rótula se luxe hacia afuera durante la flexión inicial de la rodilla." },
+    { e: "Importancia clínica", o: "Luxación lateral de rótula: Es la estructura que con mayor frecuencia se desgarra cuando la rótula se sale de su sitio hacia el lado externo.", f: "—" }
+  ],
+  "ligamento int. rótula": [
+    { e: "Ligamento int. rótula", o: "Estructura ligamentosa patelofemoral medial ubicada en el borde interno de la rótula dentro de la cápsula anterior de la rodilla.", f: "Mantiene el deslizamiento centrado de la rótula sobre la tróclea femoral." },
+    { e: "Importancia clínica", o: "Síndrome patelofemoral: Su laxitud o sobrecarga favorece el desgaste del cartílago detrás de la rótula (*condromalacia rotuliana*).", f: "—" }
+  ],
+  "ligamento int. rodilla": [
+    { e: "Ligamento int. rodilla", o: "Banda fibrosa ancha y plana ubicada en la cara medial (interna) de la rodilla, extendida desde el cóndilo medial del fémur hasta la tibia proximal (adherida al menisco interno).", f: "Evita que la rodilla se abra o colapse hacia adentro (estabilidad frente al valgo)." },
+    { e: "Importancia clínica", o: "Esguince de rodilla más común: Frecuente en deportes de contacto tras impactos en la cara externa de la rodilla.", f: "—" }
+  ],
+  "maleolo externo": [
+    { e: "Maleolo externo", o: "Prominencia ósea dura y puntiaguda situada en la cara externa (lateral) del tobillo, formada por el extremo inferior del peroné. Se proyecta ligeramente más abajo y atrás que el maléolo interno.", f: "Forma la pared externa de la mortaja del tobillo, impidiendo el desplazamiento lateral del astrágalo y dando anclaje a los ligamentos laterales." },
+    { e: "Importancia clínica", o: "Esguince y fractura de tobillo: Es la estructura ósea que se lesiona con mayor frecuencia al torcerse el tobillo hacia adentro (*inversión*).", f: "—" }
+  ],
+  "maleolo interno": [
+    { e: "Maleolo interno", o: "Prominencia ósea gruesa y redondeada en la cara interna (medial) del tobillo, formada por el extremo distal de la tibia.", f: "Estabiliza la cara interna del tobillo y sirve de inserción al resistente ligamento deltoideo." },
+    { e: "Importancia clínica", o: "Fractura bimaleolar o de tobillo: Su fractura suele requerir valoración ortopédica rigurosa para asegurar la alineación de la articulación.", f: "—" }
+  ],
+  "nervio femoral": [
+    { e: "Nervio femoral", o: "Es la rama terminal más grande del plexo lumbar (L2–L4). Desciende por la pelvis, pasa bajo el ligamento inguinal por el triángulo de Scarpa (lateral a la arteria femoral) y se divide hacia el muslo anterior.", f: "Controla motoramente el cuádriceps (extender la rodilla) y flexores de cadera, y recoge la sensibilidad de la cara anterior del muslo y medial de la pierna (nervio safeno)." },
+    { e: "Importancia clínica", o: "Neuropatía femoral: Su compresión o lesión causa incapacidad para extender la rodilla, pérdida del reflejo rotuliano y tropiezos frecuentes.", f: "—" }
+  ],
+  "pata de ganso": [
+    { e: "Pata de ganso", o: "Zona de inserción tendinosa común en forma de abanico («pata de ganso») situada en la cara anteromedial (interna) superior de la tibia, unos centímetros debajo de la rodilla. Reúne los tendones de los músculos sartorio, grácil y semitendinoso.", f: "Estabiliza dinámicamente la cara interna de la rodilla y colabora en su flexión y rotación interna." },
+    { e: "Importancia clínica", o: "Bursitis anserina: Inflamación muy común que provoca dolor localizado en la parte interna y baja de la rodilla, sobre todo al subir escaleras o levantarse de una silla.", f: "—" }
+  ],
+  "peroné": [
+    { e: "Peroné", o: "Hueso largo, fino y delgado situado en la cara lateral (externa) de la pierna, paralelo a la tibia.", f: "No soporta casi peso corporal directo, pero actúa como puntal estabilizador del tobillo (formando el maléolo externo) y sirve de inserción a numerosos músculos de la pierna." },
+    { e: "Importancia clínica", o: "Fractura de peroné e injerto óseo: Frecuente en torceduras graves de tobillo; su parte central se utiliza con éxito como injerto óseo vascularizado en cirugía reconstructiva.", f: "—" }
+  ],
+  "plexo rodilla": [
+    { e: "Plexo rodilla", o: "Red periarticular de finas ramas nerviosas (de los nervios femoral, ciático, tibial y obturador) y arteriales (arterias geniculares) que rodean la cápsula de la rodilla.", f: "Coordina la propiocepción (percepción de la posición de la rodilla), la sensibilidad articular y el riego sanguíneo de los meniscos, ligamentos y cápsula." },
+    { e: "Importancia clínica", o: "Bloqueo de nervios geniculados: En artrosis severa de rodilla que no responde a analgésicos, pueden bloquearse estas ramas para aliviar el dolor crónico.", f: "—" }
+  ],
+  "plexo tobillo": [
+    { e: "Plexo tobillo", o: "Convergencia de ramas nerviosas terminales (tibial, peroneo profundo, peroneo superficial, sural y safeno) alrededor de los maléolos del tobillo en su camino hacia el pie.", f: "Proporciona toda la sensibilidad y control motor fino del pie y los dedos." },
+    { e: "Importancia clínica", o: "Bloqueo del tobillo: Utilizado en anestesia regional para realizar cirugías de pie y dedos de manera segura y localizada.", f: "—" }
+  ],
+  "rama isquiática": [
+    { e: "Rama isquiática", o: "Segmento óseo inferior del isquion que avanza hacia el pubis delimitando el borde inferior del agujero obturador.", f: "Sostiene el periné anterior y presta inserción a los músculos aductores del muslo." },
+    { e: "Importancia clínica", o: "Traumatismos pélvicos: Vulnerable en fracturas del anillo pélvico anterior.", f: "—" }
+  ],
+  "retrotensor fascia lata": [
+    { e: "Retrotensor fascia lata", o: "Región posterior inmediata al músculo tensor de la fascia lata, situada en la parte posterolateral alta de la cadera/muslo, en relación con el borde anterior del glúteo medio.", f: "Colabora en la estabilización lateral de la pelvis y la tensión posterior del tracto iliotibial durante la marcha." },
+    { e: "Importancia clínica", o: "Tensión miofascial: Zona frecuente de puntos gatillo que irradian dolor por el costado externo del muslo.", f: "—" }
+  ],
+  "rodilla": [
+    { e: "Rodilla", o: "Articulación sinovial más grande y compleja del cuerpo, que une el fémur, la tibia y la rótula. Está estabilizada por cuatro ligamentos principales (cruzados anterior/posterior y colaterales medial/lateral) y amortiguada por dos meniscos.", f: "Soporta el peso del cuerpo y permite la flexión y extensión indispensables para caminar, sentarse, agacharse y saltar." },
+    { e: "Importancia clínica", o: "Lesiones de menisco, LCA y artrosis: Altamente vulnerable a torsiones deportivas y desgaste degenerativo con la edad.", f: "—" }
+  ],
+  "rodilla interna": [
+    { e: "Rodilla interna", o: "Cara medial (interna) de la articulación de la rodilla, integrada por el cóndilo femoral medial, la meseta tibial medial, el menisco interno, el ligamento colateral medial y la pata de ganso.", f: "Absorbe aproximadamente el 60–70 % de la carga mecánica que pasa a través de la rodilla al caminar." },
+    { e: "Importancia clínica", o: "Gonartrosis medial: Por soportar mayor carga, es el lado de la rodilla que con más frecuencia sufre desgaste de cartílago y dolor crónico.", f: "—" }
+  ],
+  "rodilla ligamento pancreático": [
+    { e: "Rodilla ligamento pancreático", o: "*(Nota de precisión anatómica: No existe un «ligamento pancreático» en la rodilla; esta denominación suele aparecer por error de transcripción o como referencia combinada en listados de biomagnetismo).En la rodilla los ligamentos principales son los cruzados (…", f: "Los ligamentos de la rodilla estabilizan la articulación impidiendo desplazamientos anormales entre el fémur y la tibia." },
+    { e: "Importancia clínica", o: "Evaluación ortopédica: La inestabilidad o dolor en la rodilla siempre debe explorarse diferenciando lesiones meniscales, ligamentosas o rotulianas.", f: "—" }
+  ],
+  "rótula": [
+    { e: "Rótula", o: "Es el hueso sesamoideo más grande del cuerpo humano, de forma triangular y plana, situado en la cara anterior de la rodilla e incluido dentro del tendón del músculo cuádriceps.", f: "Actúa como una polea biomecánica que aumenta hasta en un 30–50 % la eficiencia y fuerza del cuádriceps al extender la rodilla, además de proteger la articulación frontal." },
+    { e: "Importancia clínica", o: "Condromalacia rotuliana y fractura: El desgaste de su cartílago posterior produce dolor al subir escaleras o estar sentado largo tiempo; los golpes directos pueden fracturarla.", f: "—" }
+  ],
+  "semimembranos o": [
+    { e: "Semimembranos o", o: "Músculo largo y aplanado del compartimento posterior e interno del muslo (uno de los tres isquiotibiales), extendido desde la tuberosidad isquiática hasta la cara posterior y medial de la tibia.", f: "Flexiona la rodilla, extiende la cadera y rota internamente la tibia cuando la rodilla está flexionada." },
+    { e: "Importancia clínica", o: "Quiste de Baker y distensiones: Entre su tendón y el gemelo interno se forma el quiste poplíteo de Baker; es vulnerable a distensiones en deportes de carrera.", f: "—" }
+  ],
+  "semitendinoso": [
+    { e: "Semitendinoso", o: "Músculo posterior e interno del muslo (grupo isquiotibial) caracterizado por su largo tendón distal que forma parte de la pata de ganso en la tibia proximal.", f: "Flexiona la rodilla, extiende la cadera y estabiliza medialmente la rodilla." },
+    { e: "Importancia clínica", o: "Reconstrucción de LCA: Su tendón largo y resistente es el injerto autólogo más utilizado en cirugía para reconstruir el ligamento cruzado anterior roto.", f: "—" }
+  ],
+  "suprapoplíteo": [
+    { e: "Suprapoplíteo", o: "Zona situada en la parte posterior del muslo inmediatamente por encima de la fosa poplítea (corva), delimitada por la separación de los músculos bíceps femoral (afuera) y semimembranoso/semitendinoso (adentro).", f: "Marca el punto donde el nervio ciático suele dividirse en sus dos ramas terminales: nervio tibial y nervio peroneo común." },
+    { e: "Importancia clínica", o: "Bloqueo ciático poplíteo: Es el sitio clásico de anestesia regional ecoguiada para cirugías de pie y tobillo.", f: "—" }
+  ],
+  "tibia": [
+    { e: "Tibia", o: "Es el hueso largo, grueso y resistente situado en la cara anteromedial (interna) de la pierna («espinilla»). Soporta alrededor del 85–90 % del peso corporal entre la rodilla y el tobillo.", f: "Sostiene el peso del cuerpo en bipedestación y forma las superficies articulares principales de la rodilla y el tobillo." },
+    { e: "Importancia clínica", o: "Fractura tibial y periostitis: Por estar cubierta solo por piel en su borde anterior, es muy susceptible a fracturas expuestas y a inflamación por sobreuso en corredores (*periostitis tibial*).", f: "—" }
+  ],
+  "tibia inf.": [
+    { e: "Tibia inf.", o: "Porción distal anterior e interna de la pierna cerca del tobillo.", f: "Sirve de soporte estructural del tobillo y de paso para los tendones tibiales y extensores del pie." },
+    { e: "Importancia clínica", o: "Retardo de consolidación: Es una zona con menor irrigación muscular, por lo que sus fracturas suelen tardar más tiempo en soldar.", f: "—" }
+  ],
+  "tibia inferior": [
+    { e: "Tibia inferior", o: "Tercio inferior de la tibia que se ensancha formando el pilón tibial y el maléolo interno del tobillo.", f: "Distribuye el peso del cuerpo directamente sobre el hueso astrágalo del pie." },
+    { e: "Importancia clínica", o: "Fracturas de pilón tibial: Traumatismos axiales graves con alto riesgo de artrosis postraumática de tobillo.", f: "—" }
+  ],
+  "tibia media": [
+    { e: "Tibia media", o: "Cuerpo central y triangular de la tibia, cuya cresta anterior es fácilmente palpable bajo la piel en la espinilla.", f: "Transmite la carga vertical entre la rodilla y el tobillo y presta inserción a los músculos tibiales anterior y posterior." },
+    { e: "Importancia clínica", o: "Periostitis tibial («shin splints»): Dolor difuso en la cara anteromedial de la espinilla muy habitual en corredores principiantes o con calzado inadecuado.", f: "—" }
+  ],
+  "tibia superior": [
+    { e: "Tibia superior", o: "Extremo superior ancho de la tibia formado por los cóndilos medial y lateral (mesetas tibiales), sobre los que descansan los meniscos y el fémur.", f: "Recibe todo el peso del muslo en la rodilla e incluye la tuberosidad tibial (donde se inserta el tendón rotuliano)." },
+    { e: "Importancia clínica", o: "Enfermedad de Osgood-Schlatter: Dolor e inflamación en la tuberosidad tibial muy común en adolescentes deportistas durante picos de crecimiento.", f: "—" }
+  ],
+  "tobillo": [
+    { e: "Tobillo", o: "Articulación en bisagra formada por la mortaja de la tibia y el peroné encajando sobre la cúpula del hueso astrágalo, reforzada por ligamentos laterales e internos.", f: "Permite la flexión dorsal y plantar del pie y soporta enormes fuerzas dinámicas durante la marcha, el salto y el equilibrio." },
+    { e: "Importancia clínica", o: "Esguince de tobillo: Es la lesión musculoesquelética más frecuente en el deporte y la vida diaria, habitualmente por torcedura hacia adentro.", f: "—" }
+  ],
+  "triángulo de scarpa": [
+    { e: "Triángulo de scarpa", o: "Depresión triangular en la parte anterior y superior del muslo (bajo la ingle), delimitada por el ligamento inguinal (arriba), el músculo sartorio (afuera) y el aductor largo (adentro). De afuera hacia adentro contiene el Nervio,…", f: "Es la principal vía de paso neurovascular entre el abdomen/pelvis y toda la extremidad inferior." },
+    { e: "Importancia clínica", o: "Acceso vascular y pulso femoral: Sitio clave para palpar el pulso central femoral en urgencias y realizar cateterismos cardíacos o vasculares.", f: "—" }
+  ],
+  "trocanter menor": [
+    { e: "Trocanter menor", o: "Prominencia ósea cónica y pequeña situada en la cara posteromedial e inferior del cuello femoral, más profunda e impalpable bajo la piel.", f: "Es el sitio de inserción del potente músculo iliopsoas, principal flexor de la cadera." },
+    { e: "Importancia clínica", o: "Fractura por avulsión: En adolescentes deportistas puede desprenderse por una contracción brusca del psoas durante un sprint o patada.", f: "—" }
+  ],
+  "ulcera varicosa": [
+    { e: "Ulcera varicosa", o: "*(Nota: No es un órgano anatómico, sino una lesión cutánea crónica).Se localiza típicamente en el tercio inferior y cara interna de la pierna, justo por encima del maléolo interno.", f: "Representa la consecuencia de una insuficiencia venosa crónica en la que las válvulas de las venas fallan, estancando la sangre y dificultando la oxigenación de la piel." },
+    { e: "Importancia clínica", o: "Cuidado vascular: Requiere tratamiento con terapia de compresión graduada, curaciones especializadas y valoración angiológica para prevenir infecciones y favorecer su cicatrización.", f: "—" }
   ],
 };
