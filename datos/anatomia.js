@@ -314,7 +314,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Bursitis: Inflamación dolorosa de la bursa por sobreuso, traumatismos, gota o infecciones, que limita el rango de movimiento articular y genera hinchazón local.", f: "—" }
   ],
   "calcáneo": [
-    { e: "Calcáneo", o: "Hueso del tarso, en el talón", f: "Soporte del peso e inserción del tendón de Aquiles" }
+    { e: "Calcáneo", o: "Estructura anatómica correspondiente a la región Pie (Calcaneo).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
   ],
   "ceja": [
     { e: "Ceja (región ciliar)", o: "Región arqueada sobre el borde supraorbitario del hueso frontal, encima de los párpados", f: "Piel, folículos pilosos y músculos frontal, corrugador y orbicular" },
@@ -375,7 +376,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Fracturas del arco cigomático: Frecuentes ante golpes laterales en la cara; pueden provocar hundimiento lateral de la mejilla y dificultad para abrir la boca (trismo) por compresión de la apófisis coronoides mandibular.", f: "—" }
   ],
   "arco del pie": [
-    { e: "Arco plantar", o: "Tarso y metatarsos", f: "Soporte y amortiguación del paso" }
+    { e: "Arco del pie", o: "Estructura anatómica correspondiente a la región Pie (Arco Del Pie).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
   ],
   "cápsula renal": [
     { e: "Cápsula renal (fibrosa)", o: "Membrana de tejido conectivo denso que cubre la corteza y penetra por el hilio", f: "Protección mecánica del parénquima renal" },
@@ -522,7 +524,8 @@ window.ANATOMIA = {
     { e: "Importancia clínica", o: "Sensibilidad diagnóstica: Zona frecuente de dolor osteocondral, traumatismos por cinturón de seguridad o irritación de las articulaciones esternocostales.", f: "—" }
   ],
   "empeine": [
-    { e: "Empeine", o: "Dorso del pie", f: "Soporte y movimiento del pie" }
+    { e: "Empeine", o: "Estructura anatómica correspondiente a la región Pie (Empeine).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
   ],
   "escápula": [
     { e: "Escápula", o: "Hueso plano y triangular situado en la parte posterolateral y superior de la espalda, deslizándose sobre las costillas 2.ª a 7.ª. Presenta la espina, el acromion, la apófisis coracoides y la cavidad glenoidea.", f: "Conecta el húmero con la clavícula, sirve de inserción a más de 15 músculos y permite ampliar enormemente el rango de movimiento del hombro." },
@@ -1862,5 +1865,45 @@ window.ANATOMIA = {
   "ulcera varicosa": [
     { e: "Ulcera varicosa", o: "*(Nota: No es un órgano anatómico, sino una lesión cutánea crónica).Se localiza típicamente en el tercio inferior y cara interna de la pierna, justo por encima del maléolo interno.", f: "Representa la consecuencia de una insuficiencia venosa crónica en la que las válvulas de las venas fallan, estancando la sangre y dificultando la oxigenación de la piel." },
     { e: "Importancia clínica", o: "Cuidado vascular: Requiere tratamiento con terapia de compresión graduada, curaciones especializadas y valoración angiológica para prevenir infecciones y favorecer su cicatrización.", f: "—" }
+  ],
+  "dedo gordo pie": [
+    { e: "Dedo gordo pie", o: "Estructura anatómica correspondiente a la región Pie (Dedo Gordo Pie).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
+  ],
+  "juanete": [
+    { e: "Juanete", o: "Estructura anatómica correspondiente a la región Pie (Juanete).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
+  ],
+  "metatarso": [
+    { e: "Metatarso", o: "Estructura anatómica correspondiente a la región Pie (Metatarso).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
+  ],
+  "planta": [
+    { e: "Planta", o: "Estructura anatómica correspondiente a la región Pie (Planta).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
+  ],
+  "planta del pie": [
+    { e: "Planta del pie", o: "Estructura anatómica correspondiente a la región Pie (Planta Del Pie).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
+  ],
+  "primer ortejo": [
+    { e: "Primer ortejo", o: "Estructura anatómica correspondiente a la región Pie (Primer Ortejo).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
+  ],
+  "retroplantar": [
+    { e: "Retroplantar", o: "Estructura anatómica correspondiente a la región Pie (Retroplantar).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
+  ],
+  "supraempeine": [
+    { e: "Supraempeine", o: "Estructura anatómica correspondiente a la región Pie (Supraempeine).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
+  ],
+  "talón": [
+    { e: "Talón", o: "Estructura anatómica correspondiente a la región Pie (Talon).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
+  ],
+  "tarso": [
+    { e: "Tarso", o: "Estructura anatómica correspondiente a la región Pie (Tarso).", f: "Soporte, relación funcional, biomecánica o regulación según el sistema al que pertenece." },
+    { e: "Importancia clínica", o: "Evaluación semiológica, correlaciones imagenológicas y consideraciones terapéuticas locales o referidas.", f: "—" }
   ],
 };
