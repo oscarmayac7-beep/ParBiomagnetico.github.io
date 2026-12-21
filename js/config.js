@@ -95,15 +95,15 @@ window.CONFIG = (function () {
       '</div>' +
       '<div class="cfg-sec">' +
         '<div class="cfg-tit">Columnas opcionales</div>' +
-        '<label class="cfg-switch"><input type="checkbox" class="cfg-c-nombre"><span>Nombre / Patógeno</span></label>' +
+        '<label class="cfg-switch"><input type="checkbox" class="cfg-c-nombre"><span>Patógeno</span></label>' +
         '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-zona"><span>Zona</span></label>' +
         '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-sistema"><span>Sistema</span></label>' +
         '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-vertebra"><span>Vértebra</span></label>' +
         '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-fuente"><span>Fuente1</span></label>' +
-        '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-falta"><span>Fecha alta</span></label>' +
-        '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-fact"><span>Fecha actualización</span></label>' +
-        '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-pque"><span>¿Por qué se muestra?</span></label>' +
-        '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-img"><span>Img Par-Biomag</span></label>' +
+        '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-falta"><span>Fec. alta</span></label>' +
+        '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-fact"><span>Fec. act.</span></label>' +
+        '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-pque"><span>Por qué?</span></label>' +
+        '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-img"><span>Img</span></label>' +
         '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-anat"><span>Anatomía</span></label>' +
         '<p class="cfg-ayuda">Muestra u oculta las columnas opcionales de las listas. Las columnas adicionales aparecen al final de la tabla.</p>' +
       '</div>' +

@@ -35,7 +35,7 @@ window.BUSQUEDA = (function () {
     }
     ,{
       nombre: 'Equilibrio energético',
-      terminos: 'crisis curativa, equilibrio energético, balance energético, Fatiga, Cansancio, Debilidad, Letargo, Somnolencia, Apatía, Falta de energía, Falta de motivación, Falta de concentración, Falta de memoria, Falta de atención, Falta de claridad mental, Falta de creatividad, Falta de inspiración, Falta de entusiasmo, Falta de pasión, Falta de alegría, Falta de felicidad, Falta de bienestar, Falta de salud'
+      terminos: 'crisis curativa, equilibrio energético, balance energético, Fatiga, Cansancio, Debilidad, Letargo, Somnolencia, Apatía, Falta de energía'
     }
     ,{
       nombre: 'Equilibrio Cardiovascular',
@@ -51,17 +51,20 @@ window.BUSQUEDA = (function () {
     }
         ,{
       nombre: 'Equilibrio articulaciones y huesos',
-      terminos: 'Radiculopatía, endurecimiento de la articulación, líquido sinovial, articulación, túnel carpiano, lumbalgia, dolor de cadera, Espondiolitis, Esclerosis , Cuadriplejía, Trastornos articulares, artritis reumatoide, Reumatismo, exceso de tensión, Artrosis, artrosis, osteoporosis, fracturas, luxaciones, esguinces, tendinitis, bursitis, gota, fibromialgia, escoliosis, lordosis, cifosis, osteopenia, osteomielitis, osteonecrosis, osteoartritis'
+      terminos: 'Epicondilitis, Radiculopatía, endurecimiento de la articulación, líquido sinovial, articulación, túnel carpiano, lumbalgia, dolor de cadera, Espondiolitis, Esclerosis , Cuadriplejía, Trastornos articulares, artritis reumatoide, Reumatismo, exceso de tensión, Artrosis, artrosis, osteoporosis, fracturas, luxaciones, esguinces, tendinitis, bursitis, gota, fibromialgia, escoliosis, lordosis, cifosis, osteopenia, osteomielitis, osteonecrosis, osteoartritis'
     }
-        ,{
+    ,{
       nombre: 'Equilibrio convulsivas',
       terminos: 'convulsivas, epilepsias'
     }
-        ,{
+    ,{
       nombre: 'Equilibrio dermatológico',
       terminos: 'Acné, Dermatitis, Psoriasis, Eczema, Urticaria, Rosácea, Vitiligo, Melasma, Hiperpigmentación, Hipopigmentación, Alopecia, Hirsutismo, Foliculitis, Queratosis pilaris, Verrugas, Lunares, Cáncer de piel'
     }
-    
+    ,{
+      nombre: 'Equilibrio enfoque',
+      terminos: 'Falta de motivación, Falta de concentración, Falta de memoria, Falta de atención, Falta de claridad mental, Falta de creatividad, Falta de inspiración, Falta de entusiasmo, Falta de pasión, Falta de alegría, Falta de felicidad, Falta de bienestar, Falta de salud'
+    }
   ];
 
   

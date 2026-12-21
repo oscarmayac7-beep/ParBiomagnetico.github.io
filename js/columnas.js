@@ -1,6 +1,6 @@
 /* ============================================================
    Columnas opcionales de las listas:
-   Fuente1 · Fecha alta · Fecha actualización · ¿Por qué se muestra? · Img Par-Biomag
+   Fuente1 · Fec. alta · Fec. act. · Por qué? · Img
    Se muestran u ocultan desde Configuración.
    ============================================================ */
 (function () {
