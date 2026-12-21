@@ -1027,7 +1027,14 @@ const sistemaDe = (par1, par2) => infoPar1(par1, par2)[1];
   };
 
   const compararPares = (a, b, conFlujo) => {
-    if (!window.ORDEN_ANATOMICO) return a[1].localeCompare(b[1], 'es');
+    if (!window.ORDEN_ANATOMICO) {
+      var c0 = String(a[1]).localeCompare(String(b[1]), 'es');
+      return c0 || String(a[2] || '').localeCompare(String(b[2] || ''), 'es');
+    }
+    if (window.ORDEN_ANATOMICO.compararPares) {
+      return window.ORDEN_ANATOMICO.compararPares(a[1], a[2] || '', sistemaDe(a[1], a[2]),
+        b[1], b[2] || '', sistemaDe(b[1], b[2]), conFlujo);
+    }
     return window.ORDEN_ANATOMICO.comparar(a[1], sistemaDe(a[1], a[2]), b[1], sistemaDe(b[1], b[2]), conFlujo);
   };
 
@@ -1175,7 +1182,11 @@ const sistemaDe = (par1, par2) => infoPar1(par1, par2)[1];
     } else if (modo === 'par1' || modo === 'par2' || modo === 'nombre') {
       const idx = modo === 'par1' ? 1 : modo === 'par2' ? 2 : 3;
       visibles
-        .sort((a, b) => String(a[idx] || '').localeCompare(String(b[idx] || ''), 'es'))
+        .sort((a, b) => {
+          if (modo === 'par1') return compararPares(a, b, false);
+          const c = String(a[idx] || '').localeCompare(String(b[idx] || ''), 'es');
+          return c || (modo === 'par2' ? compararPares(a, b, false) : 0);
+        })
         .forEach(it => tbody.appendChild(buildRow(it, ++nFila)));
     } else if (modo === 'clasif') {
       const grupos = new Map();
@@ -1190,7 +1201,7 @@ const sistemaDe = (par1, par2) => infoPar1(par1, par2)[1];
       orden.forEach(g => {
         const arr = grupos.get(g);
         if (!arr || !arr.length) return;
-        arr.sort((a, b) => String(a[1] || '').localeCompare(String(b[1] || ''), 'es'));
+        arr.sort((a, b) => compararPares(a, b, false));
         frag.appendChild(sectionRow(CLASIF_TITULOS[g] ? g + ' · ' + CLASIF_TITULOS[g] : g));
         arr.forEach(it => frag.appendChild(buildRow(it, ++nFila)));
       });
@@ -1212,13 +1223,13 @@ const sistemaDe = (par1, par2) => infoPar1(par1, par2)[1];
           const head = sectionRow('');
           head.firstChild.innerHTML = `<a class="v-code" href="Vertebras.html#${codigo}">${codigo}</a> ${esc(partes)}`;
           tbody.appendChild(head);
-          arr.sort((a, b) => String(a[1]).localeCompare(String(b[1]), 'es'))
+          arr.sort((a, b) => compararPares(a, b, false))
             .forEach(it => tbody.appendChild(buildRow(it, ++nFila)));
         });
       }
       if (sinRelacion.length) {
         tbody.appendChild(sectionRow('Sin relación con la columna'));
-        sinRelacion.sort((a, b) => a[1].localeCompare(b[1], 'es'))
+        sinRelacion.sort((a, b) => compararPares(a, b, false))
           .forEach(it => tbody.appendChild(buildRow(it, ++nFila)));
       }
     } else {
@@ -1236,11 +1247,7 @@ const sistemaDe = (par1, par2) => infoPar1(par1, par2)[1];
       orden.forEach(g => {
         const arr = grupos.get(g);
         if (!arr || !arr.length) return;
-        arr.sort((a, b) => {
-          const va = rangoVertebraItem(a), vb = rangoVertebraItem(b);
-          if (va !== vb) return va - vb;
-          return compararPares(a, b, campo === 'sistema');
-        });
+        arr.sort((a, b) => compararPares(a, b, campo === 'sistema'));
         frag.appendChild(sectionRow(g));
         arr.forEach(it => frag.appendChild(buildRow(it, ++nFila)));
       });

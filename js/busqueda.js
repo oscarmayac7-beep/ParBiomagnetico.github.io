@@ -11,7 +11,7 @@ window.BUSQUEDA = (function () {
   var PREDEFINIDAS = [
     {
       nombre: 'Equilibrio vías respiratorias',
-      terminos: 'fiebre, resfriado, garganta, estornudo, irritación, vías respiratorias, Tuberculosis, Amigdalitis, Sinusitis, Faringitis, Epligot, Laringitis, Traquea, Otitis, Rinitis, Disnea, Bronquitis, Neumonitis, Neumon, Asma, Enfisema, Pulmonar, Diafragma, Catarro, Resfriado, Gripe, Influenza, Bronquitis crónica, Bronquiectasias, Neumonía, Neumotórax, Apnea del sueño, Hipoxia, Hipoxemia, Hipercapnia'
+      terminos: 'Rinovirus, Enterovirus, Sincitial, Adenovirus, Coronavirus, Parainfluenza, fiebre, resfriado, garganta, estornudo, irritación, vías respiratorias, Tuberculosis, Amigdalitis, Sinusitis, Faringitis, Epligot, Laringitis, Traquea, Otitis, Rinitis, Disnea, Bronquitis, Neumonitis, Neumon, Asma, Enfisema, Pulmonar, Diafragma, Catarro, Resfriado, Gripe, Influenza, Bronquitis crónica, Bronquiectasias, Neumonía, Neumotórax, Apnea del sueño, Hipoxia, Hipoxemia, Hipercapnia'
     },
 	  {
       nombre: 'Equilibrio ocular',
@@ -65,6 +65,14 @@ window.BUSQUEDA = (function () {
       nombre: 'Equilibrio enfoque',
       terminos: 'Falta de motivación, Falta de concentración, Falta de memoria, Falta de atención, Falta de claridad mental, Falta de creatividad, Falta de inspiración, Falta de entusiasmo, Falta de pasión, Falta de alegría, Falta de felicidad, Falta de bienestar, Falta de salud'
     }
+
+    ,{
+      nombre: 'Equilibrio vacunas',
+      terminos: 'Ébola, VIH, SIDA, Cólera, Vacas Locas, SARS, Gripe Aviar, Gripe A, MERS, Zika, Chikungunya, Dengue, Gripe estacional, VPH, Neumococo, Meningococo, COVID-19, Mpox, Viruela, sarampión'
+    }
+
+
+
   ];
 
   

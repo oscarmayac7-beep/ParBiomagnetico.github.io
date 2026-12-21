@@ -89,11 +89,18 @@
     return c ? c.textContent.trim() : '';
   }
 
+  function par2De(row) {
+    var c = row.querySelector('.par-b');
+    return c ? c.textContent.trim() : '';
+  }
+
   function compararFilas(a, b, conFlujo) {
-    if (window.ORDEN_ANATOMICO) {
-      return window.ORDEN_ANATOMICO.comparar(par1De(a), sistemaDe(a), par1De(b), sistemaDe(b), conFlujo);
+    if (window.ORDEN_ANATOMICO && window.ORDEN_ANATOMICO.compararPares) {
+      return window.ORDEN_ANATOMICO.compararPares(par1De(a), par2De(a), sistemaDe(a),
+        par1De(b), par2De(b), sistemaDe(b), conFlujo);
     }
-    return par1De(a).toLowerCase().localeCompare(par1De(b).toLowerCase(), 'es');
+    var c = par1De(a).toLowerCase().localeCompare(par1De(b).toLowerCase(), 'es');
+    return c || par2De(a).toLowerCase().localeCompare(par2De(b).toLowerCase(), 'es');
   }
 
   function getKey(row, key) {
@@ -162,8 +169,6 @@
     });
     byGroup.forEach(function (arr) {
       arr.sort(function (a, b) {
-        var va = rangoVertebra(a), vb = rangoVertebra(b);
-        if (va !== vb) return va - vb;
         return compararFilas(a, b, groupField === 'sistema');
       });
     });
@@ -293,7 +298,7 @@
       if (!arr.length && conBusqueda) return;
       frag.appendChild(encabezadoHTML('<a class="v-code" href="Vertebras.html#' + v[0] + '">' + v[0] + '</a> ' + v[1]));
       arr.sort(function (a, b) {
-        return par1De(a).toLowerCase().localeCompare(par1De(b).toLowerCase(), 'es');
+        return compararFilas(a, b, false);
       }).forEach(function (r) { frag.appendChild(r); });
     });
 
@@ -369,7 +374,11 @@
       frag.appendChild(buildGrouped(visibleData, 'sistema', SISTEMA_ORDER));
     } else {
       Array.from(visibleData)
-        .sort(function (a, b) { return getKey(a, sortKey).localeCompare(getKey(b, sortKey), 'es'); })
+        .sort(function (a, b) {
+          if (sortKey === 'par1') return compararFilas(a, b, false);
+          var c = getKey(a, sortKey).localeCompare(getKey(b, sortKey), 'es');
+          return c || compararFilas(a, b, false);
+        })
         .forEach(function (r) { frag.appendChild(r); });
     }
 
