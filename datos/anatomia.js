@@ -1928,4 +1928,11 @@ window.ANATOMIA = {
     { e: "Funciones principales", o: "Conducto deferente (peristalsis); arteria testicular (irrigación); plexo pampiniforme (drenaje e intercambio térmico 2-3 °C); músculo cremáster (elevación refleja); linfáticos (drenaje a retroperitoneo)", f: "Mantiene la temperatura óptima de la espermatogénesis y protege el testículo" },
     { e: "Importancia clínica", o: "Varicocele (85-90 % izquierdo); torsión del cordón espermático (desrotación en 4-6 h); hernias inguinales indirectas; hidrocele y quiste del cordón; vasectomía", f: "Urgencia urológica y diagnóstico quirúrgico del escroto" }
   ],
+  "rama mandibular": [
+    { e: "Rama mandibular (ramus mandibulae)", o: "Porción ascendente de la mandíbula, bilateral, en la región parotídeo-maseterina (ángulo/gonion y músculo masetero)", f: "Puente óseo vertical entre el cuerpo mandibular y la base del cráneo a través de la ATM" },
+    { e: "Límites", o: "Inferior: ángulo mandibular (gonion); superior: apófisis coronoides (anterior) y cóndilo mandibular (posterior), separadas por la escotadura mandibular; anterior: borde delgado hacia la línea oblicua; posterior: borde grueso en contacto con la parótida", f: "Palanca ósea de la masticación" },
+    { e: "Relaciones (lateral a medial)", o: "Piel y platisma → parótida, conducto de Stenon y ramos del nervio facial → masetero → hueso de la rama → fosa infratemporal: foramen mandibular, língula de Spix, paquete alveolar inferior, surco milohioideo, pterigoideo medial, temporal y pterigoideo lateral → carótida externa por el borde posterior", f: "Conduce vasos y nervios entre la cara, la infratemporal y el cuello" },
+    { e: "Funciones principales", o: "Cóndilo mandibular (ATM: bisagra y traslación); masetero y pterigoideo medial (elevación); temporal (elevación y retrusión); paquete alveolar inferior (sensibilidad dental, labio inferior y mentón)", f: "Movimientos de apertura/cierre, protrusión, retrusión y lateralidad; trituración de alimentos" },
+    { e: "Importancia clínica", o: "Bloqueo del nervio alveolar inferior (língula de Spix); fracturas de cuello del cóndilo y ángulo mandibular; trastornos temporomandibulares y bruxismo; abscesos odontogénicos hacia el espacio pterigomandibular", f: "Anestesia odontológica, traumatología facial y diagnóstico de dolor masticatorio" }
+  ],
 };

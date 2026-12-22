@@ -27,7 +27,7 @@ window.BUSQUEDA = (function () {
     }
     ,{
       nombre: 'Equilibrio degestivo',
-      terminos: 'reflujo gastroesofágico, diarrea, estreñimiento, gastritis, gastroenteritis, gases, distensión abdominal, colitis, síndrome del intestino irritable, enfermedad inflamatoria intestinal, enfermedad celíaca, intolerancia a la lactosa, enfermedad de Crohn, diverticulitis, hemorroides, acidez estomacal, indigestión, flatulencia, vómito, náusea, dolor abdominal, dolor de estómago, dolor de intestinos, dolor de colon, dolor de recto, dolor de ano, dolor de hígado, dolor de vesícula biliar, dolor de páncreas, dolor de estómago superior, dolor de estómago inferior, dolor de estómago derecho, dolor de estómago izquierdo'
+      terminos: 'amebas, amebiasis, amibiasis, Helicobacter pylori, Streptococcus, Lactobacillus, Prevotella, Veillonella, Rothia, Actinomyces, Neisseria, Haemophilus, Escherichia, Salmonella, Campylobacter, Clostridium, Staphylococcus, cisticercosis, cenurosis, reflujo gastroesofágico, diarrea, estreñimiento, gastritis, gastroenteritis, gases, distensión abdominal, colitis, síndrome del intestino irritable, enfermedad inflamatoria intestinal, enfermedad celíaca, intolerancia a la lactosa, enfermedad de Crohn, diverticulitis, hemorroides, acidez estomacal, indigestión, flatulencia, vómito, náusea, dolor abdominal, dolor de estómago, dolor de intestinos, dolor de colon, dolor de recto, dolor de ano, dolor de hígado, dolor de vesícula biliar, dolor de páncreas, dolor de estómago superior, dolor de estómago inferior, dolor de estómago derecho, dolor de estómago izquierdo'
     }
     ,{
       nombre: 'Equilibrio cefalea o dolor de cabeza',
