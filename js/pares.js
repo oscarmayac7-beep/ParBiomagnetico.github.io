@@ -1155,7 +1155,16 @@ const sistemaDe = (par1, par2) => infoPar1(par1, par2)[1];
   function render() {
     const q = sinAcentos(input.value);
     const modo = sortSel.value;
-    const visibles = filas.filter(it => coincide(it, q));
+    const clasifs = new Set(filas.map(it => String(it[0] || '')));
+    const listasMixtas = clasifs.size > 1;
+    const ocultarR = listasMixtas && window.CONFIG && window.CONFIG.get('ocultarR');
+    const ocultarPs = listasMixtas && window.CONFIG && window.CONFIG.get('ocultarPs');
+    const visibles = filas.filter(it => {
+      const c = String(it[0] || '');
+      if (ocultarR && c === 'R') return false;
+      if (ocultarPs && c === 'Ps') return false;
+      return coincide(it, q);
+    });
 
     tbody.innerHTML = '';
     let nFila = 0;

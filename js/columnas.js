@@ -241,6 +241,7 @@
     });
 
     tabla.classList.toggle('tabla-ancha', extra > 0);
+    tabla.classList.toggle('pat-icono', !!(window.CONFIG && window.CONFIG.get('patogenoModo') === 'icono'));
 
     Array.prototype.forEach.call(tabla.querySelectorAll('tbody tr.section-row'), function (tr) {
       if (tr.cells[0]) tr.cells[0].colSpan = visibles;

@@ -41,13 +41,19 @@ window.MARCADOS = (function () {
 
   function registro(tr) {
     var cls = tr.querySelector('.clasif');
+    var ver = tr.querySelector('.vertebra');
     return {
       p1: sinMarca(tr.querySelector('.par-a')),
       p2: txt(tr.querySelector('.par-b')),
       n: txt(tr.querySelector('.name')),
       c: cls ? (cls.getAttribute('data-c') || txt(cls)) : '',
       z: txt(tr.querySelector('.zona')),
-      s: txt(tr.querySelector('.sistema'))
+      s: txt(tr.querySelector('.sistema')),
+      v: txt(ver) || tr.dataset.vertebra || '',
+      f: tr.dataset.fuente || txt(tr.querySelector('.fuente')) || '',
+      fa: tr.dataset.fa || '',
+      fu: tr.dataset.fu || '',
+      pm: txt(tr.querySelector('td.p-que')) || tr.dataset.pm || ''
     };
   }
 
@@ -218,14 +224,49 @@ window.MARCADOS = (function () {
     campo(M + 8, 'Correo electrónico:', correo, y, 108);
     y -= 28;
 
-    /* Resumen ejecutivo */
-    var clases = {};
-    items.forEach(function (it) { var k = it.c || 'O'; clases[k] = (clases[k] || 0) + 1; });
-    var nEmoRes = emociones().filter(function (m) { return m.c === 'A' || m.c === 'B'; }).length;
-    y = banda('RESUMEN', y);
-    ops.push(t('F1', 9, M + 8, y, 'Pares encontrados: ' + items.length));
-    ops.push(t('F1', 9, M + 190, y, 'Clasificaciones: ' + Object.keys(clases).length));
-    ops.push(t('F1', 9, M + 350, y, 'Emociones: ' + nEmoRes));
+    /* Signos vitales */
+    y = banda('SIGNOS VITALES', y);
+    var signos = [
+      ['Temperatura corporal:', f.cTemp, 'normal 36.0 - 37.5 \u00b0C'],
+      ['Frecuencia card\u00edaca:', f.cFC, 'normal 60 - 100 latidos/min'],
+      ['Frecuencia respiratoria:', f.cFR, 'normal 12 - 20 respiraciones/min'],
+      ['Presi\u00f3n arterial:', f.cPA, 'normal ~120/80 mmHg'],
+      ['Saturaci\u00f3n de ox\u00edgeno (SpO2):', f.cSpO2, 'normal 95 - 100 %'],
+      ['Glucosa en ayunas:', f.cGlucosa, 'normal 70 - 100 mg/dL'],
+      ['Glucosa 2 h posprandial:', f.cGlucosaPP, 'normal < 140 mg/dL']
+    ];
+    signos.forEach(function (sg) {
+      var val = String(sg[1] || '').trim() || '\u2014';
+      salto(18);
+      campo(M + 8, sg[0], val, y, 150);
+      ops.push(t('F1', 7.5, M + 300, y, sg[2]));
+      y -= 15;
+    });
+    var obsSV = String(f.cSVNotas || '').trim();
+    if (obsSV) {
+      var lObs = envolver(obsSV, 96);
+      salto(16 + lObs.length * 11);
+      ops.push(t('F2', 8, M + 8, y, 'Observaciones de los signos vitales:'));
+      y -= 12;
+      lObs.forEach(function (l) {
+        salto(12);
+        ops.push(t('F1', 8.5, M + 22, y, l));
+        y -= 11;
+      });
+    }
+    y -= 10;
+
+    /* Antropometr\u00eda y dolor */
+    y = banda('ANTROPOMETR\u00cdA Y DOLOR', y);
+    var peso = String(f.cPeso || '').trim();
+    var est = String(f.cEstatura || '').trim();
+    var imc = String(f.cIMC || '').trim();
+    var dolor = String(f.cDolor === undefined || f.cDolor === null ? '' : f.cDolor).trim();
+    campo(M + 8, 'Peso corporal:', peso ? peso + ' kg' : '\u2014', y, 96);
+    campo(M + 190, 'Estatura:', est ? est + ' m' : '\u2014', y, 60);
+    campo(M + 330, 'IMC:', imc || '\u2014', y, 32);
+    y -= 18;
+    campo(M + 8, 'Nivel de dolor:', dolor !== '' ? dolor + ' / 10' : '\u2014', y, 96);
     y -= 26;
 
     /* Antecedentes */
@@ -331,11 +372,14 @@ window.MARCADOS = (function () {
     y = banda('PARES ENCONTRADOS (' + items.length + ')', y);
 
     var cols = [
-      { x: M + 4, w: 20, t: '#' },
-      { x: M + 24, w: 172, t: 'Par 1 \u2013 Par 2' },
-      { x: M + 196, w: 158, t: 'Padecimiento' },
-      { x: M + 354, w: 70, t: 'Zona' },
-      { x: M + 424, w: 83, t: 'Sistema' }
+      { x: M + 2, w: 14, t: '#' },
+      { x: M + 16, w: 120, t: 'Par 1 \u2013 Par 2' },
+      { x: M + 140, w: 90, t: 'Padecimiento' },
+      { x: M + 234, w: 36, t: 'Zona' },
+      { x: M + 274, w: 40, t: 'Sistema' },
+      { x: M + 318, w: 28, t: 'V\u00e9rtebra' },
+      { x: M + 350, w: 52, t: 'Fuente' },
+      { x: M + 406, w: 62, t: '\u00bfPor qu\u00e9?' }
     ];
     function cabeceraTabla() {
       ops.push(rect(M, y - 10, ANCHO, 14, '0.93'));
@@ -348,9 +392,6 @@ window.MARCADOS = (function () {
       ops.push(t('F1', 9, M + 4, y - 2, 'No hay pares marcados.'));
       y -= 20;
     } else {
-      var resumen = claves.map(function (k) { return (etiquetas[k] || 'Otros') + ': ' + grupos[k].length; }).join('   \u00b7   ');
-      ops.push(t('F1', 8, M + 4, y - 2, 'Resumen: ' + resumen));
-      y -= 14;
       cabeceraTabla();
 
       var nPar = 0;
@@ -369,12 +410,15 @@ window.MARCADOS = (function () {
           if (nPar % 2 === 0) ops.push(rect(M, y - 10, ANCHO, 12, '0.975'));
           var fila = [
             String(nPar),
-            recortar((it.p1 || '') + ' \u2013 ' + (it.p2 || ''), 42),
-            recortar(it.n || '', 44),
-            recortar(it.z || '', 18),
-            recortar(it.s || '', 20)
+            recortar((it.p1 || '') + ' \u2013 ' + (it.p2 || ''), 34),
+            recortar(it.n || '', 26),
+            recortar(it.z || '', 12),
+            recortar(it.s || '', 12),
+            recortar(it.v || '', 6),
+            recortar(it.f || '', 14),
+            recortar(it.pm || '', 26)
           ];
-          cols.forEach(function (c, i) { ops.push(t('F1', 7.6, c.x, y - 6.5, fila[i])); });
+          cols.forEach(function (c, i) { ops.push(t('F1', 6.8, c.x, y - 6.5, fila[i])); });
           y -= 12;
           ops.push(linea(M, y + 1, W - M, y + 1, 0.3, '0.9'));
         });

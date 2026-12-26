@@ -11,18 +11,23 @@ window.CONFIG = (function () {
     colNombre: true, colZona: true, colSistema: true, colVertebra: true,
     colFuente1: true, colFechaAlta: false, colFechaAct: false,
     colPorQue: false, colImg: false,
-    colAnatomia: true
+    colAnatomia: true,
+    ocultarR: false, ocultarPs: false,
+    patogenoModo: 'nombre'
   };
-  var estado = { ocultarPar1: DEF.ocultarPar1, contraerPar1: DEF.contraerPar1 };
+  var estado = { ocultarPar1: DEF.ocultarPar1, contraerPar1: DEF.contraerPar1,
+    ocultarR: DEF.ocultarR, ocultarPs: DEF.ocultarPs, patogenoModo: DEF.patogenoModo };
 
   function leer() {
     try {
       var g = JSON.parse(localStorage.getItem(CLAVE) || '{}');
       ['ocultarPar1', 'contraerPar1', 'colNombre', 'colZona', 'colSistema',
        'colVertebra', 'colFuente1', 'colFechaAlta',
-       'colFechaAct', 'colPorQue', 'colImg', 'colAnatomia'].forEach(function (k) {
+       'colFechaAct', 'colPorQue', 'colImg', 'colAnatomia',
+       'ocultarR', 'ocultarPs'].forEach(function (k) {
         estado[k] = (k in g) ? !!g[k] : DEF[k];
       });
+      estado.patogenoModo = (g.patogenoModo === 'icono') ? 'icono' : 'nombre';
       if ((g.ver || 1) < 3) {
         estado.colAnatomia = true;
       }
@@ -94,8 +99,19 @@ window.CONFIG = (function () {
         '<p class="cfg-ayuda">Las filas del mismo Par 1 se ocultan; toca el contador <b>N +</b> de la primera fila para expandirlas o volver a contraerlas. Los cambios se aplican al instante en todas las listas.</p>' +
       '</div>' +
       '<div class="cfg-sec">' +
+        '<div class="cfg-tit">Clasificaciones</div>' +
+        '<label class="cfg-switch"><input type="checkbox" class="cfg-ocultar-r"><span>Ocultar Reservorios (R)</span></label>' +
+        '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-ocultar-ps"><span>Ocultar Psicoemocionales (Ps)</span></label>' +
+        '<p class="cfg-ayuda">Aplica en las listas que muestran varias clasificaciones (Mil pares y Básicos).</p>' +
+      '</div>' +
+      '<div class="cfg-sec">' +
         '<div class="cfg-tit">Columnas opcionales</div>' +
         '<label class="cfg-switch"><input type="checkbox" class="cfg-c-nombre"><span>Patógeno</span></label>' +
+        '<div class="cfg-seg" role="group" aria-label="Mostrar Patógeno" style="margin:.4rem 0 .2rem">' +
+          '<button type="button" data-patogeno="nombre">Nombre</button>' +
+          '<button type="button" data-patogeno="icono">Solo icono</button>' +
+        '</div>' +
+        '<p class="cfg-ayuda">«Solo icono» muestra el icono del patógeno; al tocarlo se abre el nombre.</p>' +
         '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-zona"><span>Zona</span></label>' +
         '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-sistema"><span>Sistema</span></label>' +
         '<label class="cfg-switch" style="margin-top:.35rem"><input type="checkbox" class="cfg-c-vertebra"><span>Vértebra</span></label>' +
@@ -116,6 +132,28 @@ window.CONFIG = (function () {
     var checkC = caja.querySelector('.cfg-contraer');
     checkC.checked = !!get('contraerPar1');
     checkC.addEventListener('change', function () { set('contraerPar1', checkC.checked); });
+
+    [['.cfg-ocultar-r', 'ocultarR'], ['.cfg-ocultar-ps', 'ocultarPs']].forEach(function (par) {
+      var c = caja.querySelector(par[0]);
+      if (!c) return;
+      c.checked = !!get(par[1]);
+      c.addEventListener('change', function () { set(par[1], c.checked); });
+    });
+
+    var botonesPat = caja.querySelectorAll('[data-patogeno]');
+    function marcarPat() {
+      var m = get('patogenoModo') === 'icono' ? 'icono' : 'nombre';
+      Array.prototype.forEach.call(botonesPat, function (b) {
+        b.classList.toggle('activo', b.getAttribute('data-patogeno') === m);
+      });
+    }
+    Array.prototype.forEach.call(botonesPat, function (b) {
+      b.addEventListener('click', function () {
+        set('patogenoModo', b.getAttribute('data-patogeno'));
+        marcarPat();
+      });
+    });
+    marcarPat();
 
     [['.cfg-c-nombre', 'colNombre'], ['.cfg-c-zona', 'colZona'],
      ['.cfg-c-sistema', 'colSistema'], ['.cfg-c-vertebra', 'colVertebra'],

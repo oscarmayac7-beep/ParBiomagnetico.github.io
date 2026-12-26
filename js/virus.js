@@ -324,7 +324,20 @@
       });
     }
 
+    var clasificaciones = {};
+    Array.prototype.forEach.call(dataRows, function (x) {
+      var c2 = x.querySelector('td.clasif');
+      var t2 = c2 ? (c2.getAttribute('data-c') || c2.textContent || '').trim() : '';
+      if (t2) clasificaciones[t2] = 1;
+    });
+    var listasMixtas = Object.keys(clasificaciones).length > 1;
     var matches = function (r) {
+      if (listasMixtas && window.CONFIG) {
+        var cl = '';
+        var cc = r.querySelector('td.clasif');
+        if (cc) cl = (cc.getAttribute('data-c') || cc.textContent || '').trim();
+        if ((cl === 'R' && window.CONFIG.get('ocultarR')) || (cl === 'Ps' && window.CONFIG.get('ocultarPs'))) return false;
+      }
       if (!grupos.length) return true;
       var texto = planoTexto(r.textContent) + ' ' + planoTexto(r.dataset.partes || '') +
         ' ' + planoTexto(r.dataset.ref || '');
