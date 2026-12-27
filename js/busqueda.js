@@ -68,7 +68,7 @@ window.BUSQUEDA = (function () {
 
     ,{
       nombre: 'Equilibrio vacunas',
-      terminos: 'Ébola, VIH, SIDA, Cólera, Vacas Locas, SARS, Gripe Aviar, Gripe A, MERS, Zika, Chikungunya, Dengue, Gripe estacional, VPH, Neumococo, Meningococo, COVID-19, Mpox, Viruela, sarampión'
+      terminos: 'Tos ferina, Influenza, Rubéola, Tétanos, Difteria, Ébola, VIH, SIDA, Cólera, Vacas Locas, SARS, Gripe Aviar, Gripe A, MERS, Zika, Chikungunya, Dengue, Gripe estacional, VPH, Neumococo, Meningococo, COVID-19, Mpox, Viruela, sarampión'
     }
 
 
